@@ -1,0 +1,244 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110230623071936529",
+    "created_at": "2026-10-14T04:46:01.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T05:46:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110230623071936529"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1576579650360381440",
+          "start": 3,
+          "username": "sommnolencia"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110230623071936529",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 980
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110042580037607522",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sommnolencia: me debí de haber matado cuando pude"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110230623071936529",
+        "created_at": "2026-10-14T04:46:01.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T05:46:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110230623071936529"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1576579650360381440",
+              "start": 3,
+              "username": "sommnolencia"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110230623071936529",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 980
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110042580037607522",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sommnolencia: me debí de haber matado cuando pude"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1576579650360381440",
+        "conversation_id": "2110042580037607522",
+        "created_at": "2026-10-13T16:18:48.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T17:18:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110042580037607522"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110042580037607522",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 18920,
+          "like_count": 2572,
+          "quote_count": 23,
+          "reply_count": 10,
+          "retweet_count": 980
+        },
+        "reply_settings": "everyone",
+        "text": "me debí de haber matado cuando pude"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110230623071936529",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1508,
+          "following_count": 1879,
+          "like_count": 23813,
+          "listed_count": 1,
+          "media_count": 448,
+          "tweet_count": 3814
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-02T14:27:52.000Z",
+        "description": "✝︎ ㅤֵ       𝖇𝖗𝖚𝖙𝖆𝖑      ׄ      ᚐׅ𓏼ིྀ       |     𝒢𓏲 𔕛     #𝔡𝔯𝔲𝔤𝔰𝔱𝔴𝔱   †   #𝔳𝔢𝔫𝔱𝔴𝔱",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 67,
+                "start": 58,
+                "tag": "𝔡𝔯𝔲𝔤𝔰𝔱𝔴𝔱"
+              },
+              {
+                "end": 81,
+                "start": 74,
+                "tag": "𝔳𝔢𝔫𝔱𝔴𝔱"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@ausenciaconde…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@ausenciacondenada?_r=1&_t=ZN-99LeeI3my74",
+                "start": 0,
+                "url": "https://t.co/XqfJZzmX8l"
+              }
+            ]
+          }
+        },
+        "id": "1576579650360381440",
+        "is_identity_verified": false,
+        "location": "⠀݂ ⠀cruces para el dolor ❔⠀||ㅤ",
+        "most_recent_tweet_id": "2110228303965569174",
+        "name": "݁",
+        "pinned_tweet_id": "2107965812195651714",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1576579650360381440/1791858622",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109086527414312960/sgKlhWbm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1061,
+          "following_count": 992,
+          "like_count": 62938,
+          "listed_count": 7,
+          "media_count": 157,
+          "tweet_count": 4176
+        },
+        "url": "https://t.co/XqfJZzmX8l",
+        "username": "sommnolencia",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2109672870561693697"
+      ],
+      "media_source_tweet_id": [
+        "2109674080882627012"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2110775723841798267",
+    "created_at": "2026-10-15T16:52:03.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T17:52:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110775723841798267"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1572990598617116672",
+          "start": 3,
+          "username": "blackym25"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/B6icrTWc02",
+          "end": 137,
+          "expanded_url": "https://x.com/blackym25/status/2109674080882627012/video/1",
+          "media_key": "13_2109672870561693697",
+          "start": 114,
+          "url": "https://t.co/B6icrTWc02"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110775723841798267",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2109672870561693697"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109674080882627012",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @blackym25: 这是高考史上最特殊的一间考场，不仅考场中只有她一名考生，而且还没有监考老师，整场考试只有两名医学博士守在身旁。\n考试结束后，她的试卷要经过至少5次消毒，再逐层包装，最后装入医疗垃圾袋中密封转运。… https://t.co/B6icrTWc02"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 298266,
+        "height": 1080,
+        "media_key": "13_2109672870561693697",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109672870561693697/img/eVAFMhgJZxfo5Q8N.jpg",
+        "public_metrics": {
+          "view_count": 163348
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109672870561693697/vid/avc1/1812x1080/ak5NP4nqgSsRCfmj.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109672870561693697/vid/avc1/604x360/adO3Tm7nEoyP1eGi.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109672870561693697/vid/avc1/452x270/x0CoBOYOB7aI8sgU.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109672870561693697/vid/avc1/1208x720/yNtwNOn_HkBwSJVr.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109672870561693697/pl/TWpCSPJ7lbrGXTyA.m3u8"
+          }
+        ],
+        "width": 1812
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109672870561693697"
+          ],
+          "media_source_tweet_id": [
+            "2109674080882627012"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110775723841798267",
+        "created_at": "2026-10-15T16:52:03.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T17:52:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110775723841798267"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1572990598617116672",
+              "start": 3,
+              "username": "blackym25"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/B6icrTWc02",
+              "end": 137,
+              "expanded_url": "https://x.com/blackym25/status/2109674080882627012/video/1",
+              "media_key": "13_2109672870561693697",
+              "start": 114,
+              "url": "https://t.co/B6icrTWc02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110775723841798267",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109672870561693697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109674080882627012",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @blackym25: 这是高考史上最特殊的一间考场，不仅考场中只有她一名考生，而且还没有监考老师，整场考试只有两名医学博士守在身旁。\n考试结束后，她的试卷要经过至少5次消毒，再逐层包装，最后装入医疗垃圾袋中密封转运。… https://t.co/B6icrTWc02"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109672870561693697"
+          ]
+        },
+        "author_id": "1572990598617116672",
+        "conversation_id": "2109674080882627012",
+        "created_at": "2026-10-12T15:54:31.000Z",
+        "display_text_range": [
+          0,
+          97
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T16:54:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109674080882627012"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/B6icrTWc02",
+              "end": 121,
+              "expanded_url": "https://x.com/blackym25/status/2109674080882627012/video/1",
+              "media_key": "13_2109672870561693697",
+              "start": 98,
+              "url": "https://t.co/B6icrTWc02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109674080882627012",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2109672870561693697"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "这是高考史上最特殊的一间考场，不仅考场中只有她一名考生，而且还没有监考老师，整场考试只有两名医学博士守在身旁。\n考试结束后，她的试卷要经过至少5次消毒，再逐层包装，最后装入医疗垃圾袋中密封转运。\n“非常激动啊，摇身一变，从一个大夫变成一个监考官。”而这场史无前例的特殊高考，源于一场突发状况。2022年6月5日，距离全国高考仅剩最后一天，北京高三考生小于在核酸检测中查出阳性，随即被连夜送往了小汤山方舱医院。\n当时所有人都为小于的处境捏了一把汗，倘若就此和高考失之交臂，那么十年寒窗的努力就全都白费了。\n就在这时，方舱医院和当地教育局商议后，突然萌生了一个大胆的想法，那就是在隔离区内为小于单独设立一间考场。\n尽管医护人员不断开导安抚，可小于依旧难掩心中的失落与不安。要知道，想要打造一间完全符合国家级标准的考场极其困难。以往高考试卷都是大批量统一运送、统一保管、统一流转，整套流程成熟规范。\n可如今仅有单独一份试卷，一旦过程中出现疏漏，后果不堪设想。更棘手的是，高考试卷的消毒工作很容易污损卷面，而留给众人的筹备时间仅剩下30多个小时。\n为了全力守护小于的高考梦想，医院火速成立了一支由10名医学博士组成的高考筹备组。走廊尽头的房间干扰比较少，让高考考生尽量减少其他的干扰。除了椅子、书桌以外的其他物品，全都挪到走廊的外面。\n接下来的时间，医护团队从拆封试卷、粘贴封条、收发试卷等全套流程进行了反复演练，严谨程度丝毫不亚于开展一台大型手术。考生的试卷考完拿出到隔离区以外，也需要用紫外线来消毒，我们来检验一下这个经过紫外线的照射会不会影响考生的卷面情况。\n通过半个小时的紫外线照射，发现半个小时的照射对卷面的清晰度和字迹不会有任何的影响。就在这时，一个突发状况再次出现，小于的班主任紧急打来电话，告知她的高考准考证遗落在学校尚未领取。如果没有准考证，小于依旧无法参加考试。\n得知情况后，高考筹备组立刻启动应急预案，联动学校、警方、教育部门开启跨区域接力配送，最终在6月6日上午10点，准考证顺利送达方舱医院，悬在众人心头的大石才终于落地。\n克服重重困难后，医护团队终于完成了全方位的考场布置与筹备工作。现在考场的准备，时间的校正，消毒的物品我们都已经准备好。考虑到北京6月多雨，为防止屋顶漏水影响考试，医护人员身着厚重的三级防护服，顶着高温烈日，在考场屋顶铺设了双层防雨布。\n同时后勤人员全面检修考场电路、照明设备，排查各类安全隐患，并安装24小时高清电子监控，确保画面实时同步至北京高考指挥中心，严格落实高考保密和公平制度。\n6月7日，高考正式开启，试卷送达方舱后，小于和北京4万多名考生一样如期奔赴考场。为缓解她的紧张情绪，医护人员在电梯、考场、走廊布置爱心祝福墙，送上暖心寄语。奔赴考场途中，隔离在另一栋楼的父亲特意隔着楼层为女儿加油鼓劲。\n考试期间，房间内只保留了考试必备的桌椅，完全贴合正规考场标准。两名身着全套防护服的医护监考人员全程站立值守，为避免防护服摩擦发出声响干扰答题，整场考试两个多小时，他们始终保持着纹丝不动。\n穿这个衣服，稍微动一下都会有声音，尽量就站着不动，尽量减少对她的影响。每场考试结束后，试卷和答题卡的处理流程繁琐且严苛，所有考卷需要先经过两个小时的紫外线消杀，随后装入专用档案袋密封，再依次套上清洁袋、医疗垃圾袋，多层防护，前后历经5次完整消杀流程后，通过专用传送窗口送出隔离区。\n这整套严谨复杂的流程，医护人员连续坚守了3天。6月10日下午，随着最后一门科目考试结束，小于顺利完成了全部高考科目，为自己的高中生涯画上了圆满的句号。高考结束后的第二天，小于的核酸检测结果成功转阴，经过专家组评估，顺利达到出院标准。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 277,
+          "impression_count": 156523,
+          "like_count": 946,
+          "quote_count": 4,
+          "reply_count": 34,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "这是高考史上最特殊的一间考场，不仅考场中只有她一名考生，而且还没有监考老师，整场考试只有两名医学博士守在身旁。\n考试结束后，她的试卷要经过至少5次消毒，再逐层包装，最后装入医疗垃圾袋中密封转运。 https://t.co/B6icrTWc02"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110775723841798267",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1510,
+          "following_count": 1884,
+          "like_count": 23930,
+          "listed_count": 1,
+          "media_count": 451,
+          "tweet_count": 3849
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-22T16:45:59.000Z",
+        "description": "阅读｜民俗文化｜旅游｜语言学习｜分子人类学",
+        "id": "1572990598617116672",
+        "is_identity_verified": false,
+        "location": "中南海",
+        "most_recent_tweet_id": "2110775032305868976",
+        "name": "blackhumor",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572990598617116672/1709647246",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1850053631661441025/orWV3F2v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66897,
+          "following_count": 6278,
+          "like_count": 87334,
+          "listed_count": 124,
+          "media_count": 11430,
+          "tweet_count": 37141
+        },
+        "url": "",
+        "username": "blackym25",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2111087100301046093",
+    "created_at": "2026-10-16T13:29:21.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T14:29:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111087100301046093"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1878281426107310080",
+          "start": 3,
+          "username": "obslovx3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111087100301046093",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3518
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110817182946828593",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @obslovx3: estar conmigo debe ser algún tipo de autolesión"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2111087100301046093",
+        "created_at": "2026-10-16T13:29:21.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T14:29:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111087100301046093"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1878281426107310080",
+              "start": 3,
+              "username": "obslovx3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111087100301046093",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3518
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110817182946828593",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @obslovx3: estar conmigo debe ser algún tipo de autolesión"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1878281426107310080",
+        "conversation_id": "2110817182946828593",
+        "created_at": "2026-10-15T19:36:48.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T20:36:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110817182946828593"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110817182946828593",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 297,
+          "impression_count": 57342,
+          "like_count": 8861,
+          "quote_count": 49,
+          "reply_count": 9,
+          "retweet_count": 3518
+        },
+        "reply_settings": "everyone",
+        "text": "estar conmigo debe ser algún tipo de autolesión"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111087100301046093",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1516,
+          "following_count": 1893,
+          "like_count": 23991,
+          "listed_count": 1,
+          "media_count": 453,
+          "tweet_count": 3870
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-12T03:23:08.000Z",
+        "description": "alone and stupid | (*T^T)\n #anitwt #obslove  🪽\nhim/ her |  dni basic |",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 34,
+                "start": 27,
+                "tag": "anitwt"
+              },
+              {
+                "end": 43,
+                "start": 35,
+                "tag": "obslove"
+              }
+            ]
+          }
+        },
+        "id": "1878281426107310080",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110992584780746829",
+        "name": "Dan | 朱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1878281426107310080/1791871236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2024570026800402432/EqnkONET_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 609,
+          "following_count": 423,
+          "like_count": 11052,
+          "listed_count": 5,
+          "media_count": 304,
+          "tweet_count": 3455
+        },
+        "url": "",
+        "username": "obslovx3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

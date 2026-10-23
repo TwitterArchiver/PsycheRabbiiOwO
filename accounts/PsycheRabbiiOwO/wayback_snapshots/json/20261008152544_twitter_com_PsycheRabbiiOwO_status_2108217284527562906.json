@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2108217284527562906",
+    "created_at": "2026-10-08T15:25:44.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:25:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108217284527562906"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2039366613582090240",
+          "start": 3,
+          "username": "yinlrr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108217284527562906",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 30
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108127969994789084",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yinlrr: 其实我有个小众怒点是把国外硕士说成是水硕。完全是优绩主义的一个产物。￼\n\n最水的其实是陆本…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2108217284527562906",
+        "created_at": "2026-10-08T15:25:44.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:25:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108217284527562906"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2039366613582090240",
+              "start": 3,
+              "username": "yinlrr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108217284527562906",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 30
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108127969994789084",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yinlrr: 其实我有个小众怒点是把国外硕士说成是水硕。完全是优绩主义的一个产物。￼\n\n最水的其实是陆本…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2039366613582090240",
+        "conversation_id": "2108127969994789084",
+        "created_at": "2026-10-08T09:30:49.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T10:30:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108127969994789084"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108127969994789084",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 88,
+          "impression_count": 268455,
+          "like_count": 2003,
+          "quote_count": 15,
+          "reply_count": 178,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "其实我有个小众怒点是把国外硕士说成是水硕。完全是优绩主义的一个产物。￼\n\n最水的其实是陆本…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2108217284527562906",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1504,
+          "following_count": 1873,
+          "like_count": 23699,
+          "listed_count": 1,
+          "media_count": 439,
+          "tweet_count": 3751
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-01T15:38:12.000Z",
+        "description": "闲鱼交流群：https://t.co/OdIPaKmJaP\n🧑‍🎓05年 985工科 | 🇭🇰 翘课香港实习\n主攻闲鱼副业丨雅思口语丨出海\n做人生的价值投资",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/+YXCMIIVRCc44Z…",
+                "end": 29,
+                "expanded_url": "https://t.me/+YXCMIIVRCc44ZWM9",
+                "start": 6,
+                "url": "https://t.co/OdIPaKmJaP"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "linktr.ee/yinleren",
+                "end": 23,
+                "expanded_url": "https://linktr.ee/yinleren",
+                "start": 0,
+                "url": "https://t.co/rGNLcX1gUo"
+              }
+            ]
+          }
+        },
+        "id": "2039366613582090240",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2108208062419132825",
+        "name": "因冷丨yinlr",
+        "pinned_tweet_id": "2096268211222392961",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039366613582090240/1789678203",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2074810039525945344/N3Rxsppm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11502,
+          "following_count": 93,
+          "like_count": 6152,
+          "listed_count": 24,
+          "media_count": 177,
+          "tweet_count": 2620
+        },
+        "url": "https://t.co/rGNLcX1gUo",
+        "username": "yinlrr",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

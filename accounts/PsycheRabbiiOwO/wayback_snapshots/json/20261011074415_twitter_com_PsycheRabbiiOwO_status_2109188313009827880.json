@@ -1,0 +1,375 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2093367177768321024"
+      ],
+      "media_source_tweet_id": [
+        "2093372806457127227"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109188313009827880",
+    "created_at": "2026-10-11T07:44:15.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T08:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109188313009827880"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2042359289637994496",
+          "start": 3,
+          "username": "ilocinfofa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ZoU9svHyUe",
+          "end": 93,
+          "expanded_url": "https://x.com/cosasdech1cass/status/2093372806457127227/video/1",
+          "media_key": "13_2093367177768321024",
+          "start": 70,
+          "url": "https://t.co/ZoU9svHyUe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109188313009827880",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "13_2093367177768321024"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4538
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109046601322823917",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ilocinfofa: como eu me sinto tentando terminar o ano sem me matar https://t.co/ZoU9svHyUe"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5619,
+        "height": 522,
+        "media_key": "13_2093367177768321024",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2093367177768321024/img/kHAnQpuGNcQ3cbsU.jpg",
+        "public_metrics": {
+          "view_count": 3403268
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2093367177768321024/vid/avc1/372x270/KoihIN43OWYTpAY7.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2093367177768321024/vid/avc1/496x360/0_XRcka1t5u1hAYs.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2093367177768321024/vid/avc1/720x522/n55CJishNDxTAkAY.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2093367177768321024/pl/PM-3mCFXvnjcdgr5.m3u8?tag=14"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2093367177768321024"
+          ],
+          "media_source_tweet_id": [
+            "2093372806457127227"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109188313009827880",
+        "created_at": "2026-10-11T07:44:15.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T08:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109188313009827880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2042359289637994496",
+              "start": 3,
+              "username": "ilocinfofa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZoU9svHyUe",
+              "end": 93,
+              "expanded_url": "https://x.com/cosasdech1cass/status/2093372806457127227/video/1",
+              "media_key": "13_2093367177768321024",
+              "start": 70,
+              "url": "https://t.co/ZoU9svHyUe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109188313009827880",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2093367177768321024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4538
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109046601322823917",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ilocinfofa: como eu me sinto tentando terminar o ano sem me matar https://t.co/ZoU9svHyUe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2093367177768321024"
+          ],
+          "media_source_tweet_id": [
+            "2093372806457127227"
+          ]
+        },
+        "author_id": "2042359289637994496",
+        "conversation_id": "2109046601322823917",
+        "created_at": "2026-10-10T22:21:08.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T23:21:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109046601322823917"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ZoU9svHyUe",
+              "end": 77,
+              "expanded_url": "https://x.com/cosasdech1cass/status/2093372806457127227/video/1",
+              "media_key": "13_2093367177768321024",
+              "start": 54,
+              "url": "https://t.co/ZoU9svHyUe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109046601322823917",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "13_2093367177768321024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 316,
+          "impression_count": 78548,
+          "like_count": 10711,
+          "quote_count": 56,
+          "reply_count": 21,
+          "retweet_count": 4538
+        },
+        "reply_settings": "everyone",
+        "text": "como eu me sinto tentando terminar o ano sem me matar https://t.co/ZoU9svHyUe"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2093367177768321024"
+          ]
+        },
+        "author_id": "1900658427497447424",
+        "conversation_id": "2093372806457127227",
+        "created_at": "2026-08-28T16:19:04.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-28T17:19:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2093372806457127227"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5HbFWvu7HD",
+              "end": 79,
+              "expanded_url": "https://x.com/cosasdech1cass/status/2093372806457127227/video/1",
+              "media_key": "13_2093367177768321024",
+              "start": 56,
+              "url": "https://t.co/5HbFWvu7HD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2093372806457127227",
+        "lang": "es",
+        "media_metadata": [
+          {
+            "media_key": "13_2093367177768321024"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4613,
+          "impression_count": 5292572,
+          "like_count": 192966,
+          "quote_count": 1951,
+          "reply_count": 289,
+          "retweet_count": 72650
+        },
+        "reply_settings": "everyone",
+        "text": "\"2026 va a ser mi año\"\n\nyo tratando de terminar agosto: https://t.co/5HbFWvu7HD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109188313009827880",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1877,
+          "like_count": 23754,
+          "listed_count": 1,
+          "media_count": 441,
+          "tweet_count": 3773
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-09T21:49:50.000Z",
+        "description": "ig: scxttpurpleez",
+        "id": "2042359289637994496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109102100521050279",
+        "name": "𝐍ini inácio lula da silva",
+        "pinned_tweet_id": "2108389974135525646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2042359289637994496/1791328272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107608977546625024/wtVVq5XZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 79,
+          "following_count": 89,
+          "like_count": 359,
+          "listed_count": 0,
+          "media_count": 106,
+          "tweet_count": 366
+        },
+        "url": "",
+        "username": "ilocinfofa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

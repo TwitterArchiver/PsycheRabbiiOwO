@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109577030941749696",
+    "created_at": "2026-10-12T09:28:52.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T10:28:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109577030941749696"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1663610584368140289",
+          "start": 3,
+          "username": "riansnss"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109577030941749696",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9118
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109290022016877053",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @riansnss: vou desistir dos meus sonhos e morrer"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109577030941749696",
+        "created_at": "2026-10-12T09:28:52.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T10:28:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109577030941749696"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1663610584368140289",
+              "start": 3,
+              "username": "riansnss"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109577030941749696",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9118
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109290022016877053",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @riansnss: vou desistir dos meus sonhos e morrer"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1663610584368140289",
+        "conversation_id": "2109290022016877053",
+        "created_at": "2026-10-11T14:28:24.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:28:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109290022016877053"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109290022016877053",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 731,
+          "impression_count": 333351,
+          "like_count": 24475,
+          "quote_count": 262,
+          "reply_count": 79,
+          "retweet_count": 9118
+        },
+        "reply_settings": "everyone",
+        "text": "vou desistir dos meus sonhos e morrer"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109577030941749696",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1878,
+          "like_count": 23773,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 3789
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-30T18:17:36.000Z",
+        "description": "℘",
+        "id": "1663610584368140289",
+        "is_identity_verified": false,
+        "location": "Casa do Krlh",
+        "most_recent_tweet_id": "2109503168635691014",
+        "name": "ri an",
+        "pinned_tweet_id": "2091439199014572185",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1663610584368140289/1782864907",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063645276187897856/LImDBu3b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 85,
+          "following_count": 60,
+          "like_count": 3261,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 1930
+        },
+        "url": "",
+        "username": "riansnss",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

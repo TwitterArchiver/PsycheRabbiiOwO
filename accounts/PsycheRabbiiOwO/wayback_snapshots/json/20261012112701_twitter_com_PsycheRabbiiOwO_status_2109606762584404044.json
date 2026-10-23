@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109606762584404044",
+    "created_at": "2026-10-12T11:27:01.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T12:27:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109606762584404044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2071938531144986624",
+          "start": 3,
+          "username": "iCowis404"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109606762584404044",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 288
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109449095475560769",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iCowis404: la gente es muy payasa. les decís que sos autista y te van a decir que todos somos un poco autistas. le decís que sos tdah y…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109606762584404044",
+        "created_at": "2026-10-12T11:27:01.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:27:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109606762584404044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2071938531144986624",
+              "start": 3,
+              "username": "iCowis404"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109606762584404044",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 288
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109449095475560769",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iCowis404: la gente es muy payasa. les decís que sos autista y te van a decir que todos somos un poco autistas. le decís que sos tdah y…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2071938531144986624",
+        "conversation_id": "2109449095475560769",
+        "created_at": "2026-10-12T01:00:30.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:00:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109449095475560769"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109449095475560769",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 14457,
+          "like_count": 1911,
+          "quote_count": 15,
+          "reply_count": 20,
+          "retweet_count": 288
+        },
+        "reply_settings": "everyone",
+        "text": "la gente es muy payasa. les decís que sos autista y te van a decir que todos somos un poco autistas. le decís que sos tdah y te van a decir que todos somos un poco hiperactivos. les decís que tenés una pierna amputada y te van a decir que ellos a veces renguean. me tienen harta"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109606762584404044",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1877,
+          "like_count": 23784,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 3795
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T12:48:00.000Z",
+        "description": "soy insoportable y lesbiana",
+        "id": "2071938531144986624",
+        "is_identity_verified": false,
+        "location": "≽^• ˕ • ྀི≼",
+        "most_recent_tweet_id": "2109541440695009620",
+        "name": "cowis",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071938531144986624/1791323829",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107655955718590464/GWrdeWgo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1307,
+          "following_count": 791,
+          "like_count": 7018,
+          "listed_count": 0,
+          "media_count": 206,
+          "tweet_count": 3421
+        },
+        "url": "",
+        "username": "iCowis404",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

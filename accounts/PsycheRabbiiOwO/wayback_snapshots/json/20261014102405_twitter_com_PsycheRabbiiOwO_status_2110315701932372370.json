@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110315701932372370",
+    "created_at": "2026-10-14T10:24:05.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T11:24:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110315701932372370"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "946994113584488448",
+          "start": 3,
+          "username": "s_baskak"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110315701932372370",
+    "lang": "ru",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10631
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109587721689640986",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @s_baskak: Коту нравится шершавая текстура игуаны, а игуане нравятся прикосновения тёплого и мягкого кота. В итоге все довольны https://…"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 13100,
+        "height": 720,
+        "media_key": "13_2109587691016757248",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2109587691016757248/img/AR3ekzhz0OTEon4S.jpg",
+        "public_metrics": {
+          "view_count": 710269
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109587691016757248/vid/avc1/480x270/6uIHCpEMr1pgD-LD.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109587691016757248/vid/avc1/640x360/QuXhA4ZxzzsR3TCr.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2109587691016757248/vid/avc1/1280x720/X63PVjs6qVrhLJ88.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2109587691016757248/pl/hWr2z3WldQZt0EnC.m3u8?tag=14&v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110315701932372370",
+        "created_at": "2026-10-14T10:24:05.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:24:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110315701932372370"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "946994113584488448",
+              "start": 3,
+              "username": "s_baskak"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110315701932372370",
+        "lang": "ru",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10631
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109587721689640986",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @s_baskak: Коту нравится шершавая текстура игуаны, а игуане нравятся прикосновения тёплого и мягкого кота. В итоге все довольны https://…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2109587691016757248"
+          ]
+        },
+        "author_id": "946994113584488448",
+        "conversation_id": "2109587721689640986",
+        "created_at": "2026-10-12T10:11:21.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:11:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109587721689640986"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Y8Hq4oCKuo",
+              "end": 140,
+              "expanded_url": "https://x.com/s_baskak/status/2109587721689640986/video/1",
+              "media_key": "13_2109587691016757248",
+              "start": 117,
+              "url": "https://t.co/Y8Hq4oCKuo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109587721689640986",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "13_2109587691016757248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6916,
+          "impression_count": 1257048,
+          "like_count": 104997,
+          "quote_count": 396,
+          "reply_count": 103,
+          "retweet_count": 10631
+        },
+        "reply_settings": "everyone",
+        "text": "Коту нравится шершавая текстура игуаны, а игуане нравятся прикосновения тёплого и мягкого кота. В итоге все довольны https://t.co/Y8Hq4oCKuo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110315701932372370",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1509,
+          "following_count": 1886,
+          "like_count": 23844,
+          "listed_count": 1,
+          "media_count": 448,
+          "tweet_count": 3824
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-30T06:39:25.000Z",
+        "description": "Любой баран считает пастуха гением, а собаку,защитником стада, хотя хозяин и собака съедают больше овец,чем волки. Ненормативная лексика,лайк не всегда согласие",
+        "id": "946994113584488448",
+        "is_identity_verified": false,
+        "location": "Any ram considers a shepherd to be a genius, and a dog, a herd protector, although the owner and the dog eat more sheep than the wolves.",
+        "most_recent_tweet_id": "2110204432591790433",
+        "name": "Заблудший Овц",
+        "pinned_tweet_id": "1360822512519680001",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/946994113584488448/1516684699",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/955665845790953472/tXp29yxY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27685,
+          "following_count": 186,
+          "like_count": 181175,
+          "listed_count": 139,
+          "media_count": 49299,
+          "tweet_count": 213037
+        },
+        "url": "",
+        "username": "s_baskak",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2108592077999374564",
+    "created_at": "2026-10-09T16:15:01.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T17:15:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108592077999374564"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1670322365912461313",
+          "start": 3,
+          "username": "Seraphinexe"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108592077999374564",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 711
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107872196517671233",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Seraphinexe: 装傻好舒服。逃避问题好舒服。免打扰好舒服。情感漠视好舒服。一个人好舒服。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2108592077999374564",
+        "created_at": "2026-10-09T16:15:01.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T17:15:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108592077999374564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1670322365912461313",
+              "start": 3,
+              "username": "Seraphinexe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108592077999374564",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 711
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107872196517671233",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Seraphinexe: 装傻好舒服。逃避问题好舒服。免打扰好舒服。情感漠视好舒服。一个人好舒服。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1670322365912461313",
+        "conversation_id": "2107872196517671233",
+        "created_at": "2026-10-07T16:34:28.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T17:34:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107872196517671233"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107872196517671233",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 151,
+          "impression_count": 96723,
+          "like_count": 5877,
+          "quote_count": 66,
+          "reply_count": 199,
+          "retweet_count": 711
+        },
+        "reply_settings": "everyone",
+        "text": "装傻好舒服。逃避问题好舒服。免打扰好舒服。情感漠视好舒服。一个人好舒服。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2108592077999374564",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1503,
+          "following_count": 1874,
+          "like_count": 23726,
+          "listed_count": 1,
+          "media_count": 440,
+          "tweet_count": 3762
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-18T06:47:55.000Z",
+        "description": "有些昨天是今天渴望的明天",
+        "id": "1670322365912461313",
+        "is_identity_verified": false,
+        "location": "柏林",
+        "most_recent_tweet_id": "2108569892228337694",
+        "name": "郁闷的土豆",
+        "pinned_tweet_id": "2070016020941811851",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1670322365912461313/1791308371",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107527583835553792/6xGlo-1m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 275,
+          "following_count": 119,
+          "like_count": 7351,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 730
+        },
+        "url": "",
+        "username": "Seraphinexe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110315386394857974",
+    "created_at": "2026-10-14T10:22:50.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T11:22:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110315386394857974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1355019544864034816",
+          "start": 3,
+          "username": "jxpxzzlx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110315386394857974",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1406
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109956802674864370",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jxpxzzlx: 전 세계의 죽었어야하는 목숨님들 \n저희 살아서 이세상에 민폐를 끼칩시다 (감동적인 말 아니고 테러적인 맘)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110315386394857974",
+        "created_at": "2026-10-14T10:22:50.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:22:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110315386394857974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1355019544864034816",
+              "start": 3,
+              "username": "jxpxzzlx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110315386394857974",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1406
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109956802674864370",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jxpxzzlx: 전 세계의 죽었어야하는 목숨님들 \n저희 살아서 이세상에 민폐를 끼칩시다 (감동적인 말 아니고 테러적인 맘)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1355019544864034816",
+        "conversation_id": "2109956802674864370",
+        "created_at": "2026-10-13T10:37:57.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-13T11:37:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109956802674864370"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109956802674864370",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 317,
+          "impression_count": 68867,
+          "like_count": 2837,
+          "quote_count": 83,
+          "reply_count": 3,
+          "retweet_count": 1406
+        },
+        "reply_settings": "everyone",
+        "text": "전 세계의 죽었어야하는 목숨님들 \n저희 살아서 이세상에 민폐를 끼칩시다 (감동적인 말 아니고 테러적인 맘)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110315386394857974",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1509,
+          "following_count": 1886,
+          "like_count": 23842,
+          "listed_count": 1,
+          "media_count": 448,
+          "tweet_count": 3823
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-29T05:08:12.000Z",
+        "description": "올픽션/@holyzipachu 그림계",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 4,
+                "username": "holyzipachu"
+              }
+            ]
+          }
+        },
+        "id": "1355019544864034816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110311244326752716",
+        "name": "홀리지파추(벌레)",
+        "pinned_tweet_id": "2093349372973273500",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1355019544864034816/1680539937",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1969062508460748800/-bbGJPDQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 696,
+          "following_count": 402,
+          "like_count": 68088,
+          "listed_count": 3,
+          "media_count": 1915,
+          "tweet_count": 36880
+        },
+        "url": "",
+        "username": "jxpxzzlx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2106298690612916224"
+      ],
+      "media_source_tweet_id": [
+        "2106298704357658835"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2106334183958429874",
+    "created_at": "2026-10-03T10:42:57.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-03T11:42:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2106334183958429874"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2085664940174741504",
+          "start": 3,
+          "username": "LiYunjou"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/w7drBwt0Jv",
+          "end": 45,
+          "expanded_url": "https://x.com/LiYunjou/status/2106298704357658835/photo/1",
+          "media_key": "3_2106298690612916224",
+          "start": 22,
+          "url": "https://t.co/w7drBwt0Jv"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2106334183958429874",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2106298690612916224"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2106298704357658835",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LiYunjou: 胡锦涛娘化线稿 https://t.co/w7drBwt0Jv"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2106298690612916224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTsTf9zacAAFe5h.jpg",
+        "width": 1424
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106298690612916224"
+          ],
+          "media_source_tweet_id": [
+            "2106298704357658835"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2106334183958429874",
+        "created_at": "2026-10-03T10:42:57.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T11:42:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106334183958429874"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2085664940174741504",
+              "start": 3,
+              "username": "LiYunjou"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/w7drBwt0Jv",
+              "end": 45,
+              "expanded_url": "https://x.com/LiYunjou/status/2106298704357658835/photo/1",
+              "media_key": "3_2106298690612916224",
+              "start": 22,
+              "url": "https://t.co/w7drBwt0Jv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106334183958429874",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106298690612916224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106298704357658835",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LiYunjou: 胡锦涛娘化线稿 https://t.co/w7drBwt0Jv"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2106298690612916224"
+          ]
+        },
+        "author_id": "2085664940174741504",
+        "conversation_id": "2106298704357658835",
+        "created_at": "2026-10-03T08:21:58.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-03T09:21:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2106298704357658835"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/w7drBwt0Jv",
+              "end": 31,
+              "expanded_url": "https://x.com/LiYunjou/status/2106298704357658835/photo/1",
+              "media_key": "3_2106298690612916224",
+              "start": 8,
+              "url": "https://t.co/w7drBwt0Jv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2106298704357658835",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2106298690612916224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 971,
+          "like_count": 59,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "胡锦涛娘化线稿 https://t.co/w7drBwt0Jv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/断糖中…\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 61,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 38,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2106334183958429874",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1505,
+          "following_count": 1870,
+          "like_count": 23661,
+          "listed_count": 1,
+          "media_count": 433,
+          "tweet_count": 3727
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T09:54:11.000Z",
+        "description": "中國共產黨領導人娘化系列\n反獨裁，反分裂\n本人很愛國，任何台獨、支黑別過來，我會哭。\n本人對中共無感，作品僅供娛樂",
+        "id": "2085664940174741504",
+        "is_identity_verified": false,
+        "location": "赤色女子會",
+        "most_recent_tweet_id": "2106325135531942269",
+        "name": "赤色女子會",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085664940174741504/1788355622",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095141392322527232/dG_Nl8Tn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 219,
+          "following_count": 13,
+          "like_count": 191,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 56
+        },
+        "url": "",
+        "username": "LiYunjou",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

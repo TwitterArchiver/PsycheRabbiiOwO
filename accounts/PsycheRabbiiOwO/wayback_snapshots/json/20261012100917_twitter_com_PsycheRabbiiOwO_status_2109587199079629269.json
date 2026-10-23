@@ -1,0 +1,355 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109489027137097728"
+      ],
+      "media_source_tweet_id": [
+        "2109489036205109589"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109587199079629269",
+    "created_at": "2026-10-12T10:09:17.000Z",
+    "display_text_range": [
+      0,
+      130
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T11:09:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109587199079629269"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1924119398497026050",
+          "start": 3,
+          "username": "HhcvhW18221"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6hvYhUai3d",
+          "end": 130,
+          "expanded_url": "https://x.com/HhcvhW18221/status/2109489036205109589/photo/1",
+          "media_key": "3_2109489027137097728",
+          "start": 107,
+          "url": "https://t.co/6hvYhUai3d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109587199079629269",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109489027137097728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109489036205109589",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HhcvhW18221: 1.为什么不去治病 因为我家里人完全就是封建迷信 基本上除了危及生命的情况下才会去看医生 其他情况下都是去找中医或者是神棍 \n2.因为自卑 我根本不知道怎么和别人交流于是只能这样 https://t.co/6hvYhUai3d"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1437,
+        "media_key": "3_2109489027137097728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUZpF_gXUAACBP9.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109489027137097728"
+          ],
+          "media_source_tweet_id": [
+            "2109489036205109589"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109587199079629269",
+        "created_at": "2026-10-12T10:09:17.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:09:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109587199079629269"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1924119398497026050",
+              "start": 3,
+              "username": "HhcvhW18221"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6hvYhUai3d",
+              "end": 130,
+              "expanded_url": "https://x.com/HhcvhW18221/status/2109489036205109589/photo/1",
+              "media_key": "3_2109489027137097728",
+              "start": 107,
+              "url": "https://t.co/6hvYhUai3d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109587199079629269",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109489027137097728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109489036205109589",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HhcvhW18221: 1.为什么不去治病 因为我家里人完全就是封建迷信 基本上除了危及生命的情况下才会去看医生 其他情况下都是去找中医或者是神棍 \n2.因为自卑 我根本不知道怎么和别人交流于是只能这样 https://t.co/6hvYhUai3d"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109489027137097728"
+          ]
+        },
+        "author_id": "1924119398497026050",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109489036205109589",
+        "created_at": "2026-10-12T03:39:13.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T04:39:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109489036205109589"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6hvYhUai3d",
+              "end": 113,
+              "expanded_url": "https://x.com/HhcvhW18221/status/2109489036205109589/photo/1",
+              "media_key": "3_2109489027137097728",
+              "start": 90,
+              "url": "https://t.co/6hvYhUai3d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109489036205109589",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109489027137097728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 390,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "1.为什么不去治病 因为我家里人完全就是封建迷信 基本上除了危及生命的情况下才会去看医生 其他情况下都是去找中医或者是神棍 \n2.因为自卑 我根本不知道怎么和别人交流于是只能这样 https://t.co/6hvYhUai3d"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109587199079629269",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1877,
+          "like_count": 23776,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 3790
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-18T15:06:41.000Z",
+        "description": "出厂日期09年9.4号｜无证含糖｜hrt2026.5.19｜碎碎念@kelidexi",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 42,
+                "start": 33,
+                "username": "kelidexi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kabx1/pub",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kabx1/pub",
+                "start": 0,
+                "url": "https://t.co/h2WGrFmqqa"
+              }
+            ]
+          }
+        },
+        "id": "1924119398497026050",
+        "is_identity_verified": false,
+        "location": "纳塔 烟迷主",
+        "most_recent_tweet_id": "2109578287261380982",
+        "name": "茜 🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2100587618320752795",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1924119398497026050/1784622428",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040818645069189120/SUfTwSbM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1416,
+          "following_count": 691,
+          "like_count": 1598,
+          "listed_count": 1,
+          "media_count": 153,
+          "tweet_count": 2005
+        },
+        "url": "https://t.co/h2WGrFmqqa",
+        "username": "HhcvhW18221",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

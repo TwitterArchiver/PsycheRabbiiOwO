@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109201327142408358",
+    "created_at": "2026-10-11T08:35:58.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T09:35:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109201327142408358"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1558491711504007169",
+          "start": 3,
+          "username": "JeanX0112"
+        },
+        {
+          "end": 22,
+          "id": "2046820965787791360",
+          "start": 15,
+          "username": "Aymzfw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109201327142408358",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109192799799378376",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @JeanX0112: @Aymzfw 那如果是两个刚出院的精神病人呢"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109201327142408358",
+        "created_at": "2026-10-11T08:35:58.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T09:35:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109201327142408358"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1558491711504007169",
+              "start": 3,
+              "username": "JeanX0112"
+            },
+            {
+              "end": 22,
+              "id": "2046820965787791360",
+              "start": 15,
+              "username": "Aymzfw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109201327142408358",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109192799799378376",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @JeanX0112: @Aymzfw 那如果是两个刚出院的精神病人呢"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1558491711504007169",
+        "conversation_id": "2108981625421988243",
+        "created_at": "2026-10-11T08:02:05.000Z",
+        "display_text_range": [
+          8,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T09:02:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109192799799378376"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2046820965787791360",
+              "start": 0,
+              "username": "Aymzfw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109192799799378376",
+        "in_reply_to_user_id": "2046820965787791360",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108981625421988243",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aymzfw 那如果是两个刚出院的精神病人呢"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109201327142408358",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1877,
+          "like_count": 23756,
+          "listed_count": 1,
+          "media_count": 441,
+          "tweet_count": 3781
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-13T16:32:52.000Z",
+        "description": "我是神",
+        "id": "1558491711504007169",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109192799799378376",
+        "name": "蘑菇王",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099818476601057280/zrJqyQpP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7,
+          "following_count": 12,
+          "like_count": 159,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 21
+        },
+        "url": "",
+        "username": "JeanX0112",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-22T05:19:06.000Z",
+        "description": "笨蛋。",
+        "id": "2046820965787791360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109200651549028642",
+        "name": "Yiouoe",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046820965787791360/1791370224",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108901291925856256/A4JWhwC9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1081,
+          "following_count": 57,
+          "like_count": 854,
+          "listed_count": 7,
+          "media_count": 12,
+          "tweet_count": 156
+        },
+        "url": "",
+        "username": "Aymzfw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110601962475680233",
+    "created_at": "2026-10-15T05:21:35.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T06:21:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110601962475680233"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2043103531435986944",
+          "start": 3,
+          "username": "Ririloveyy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110601962475680233",
+    "lang": "fr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 696
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110318533984797114",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ririloveyy: Bizarrement c'est quand c'est enfin ton tour de devenir adulte, que soudainement l'économie se dégrade et le prix de tout a…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110601962475680233",
+        "created_at": "2026-10-15T05:21:35.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:21:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110601962475680233"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2043103531435986944",
+              "start": 3,
+              "username": "Ririloveyy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110601962475680233",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 696
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110318533984797114",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ririloveyy: Bizarrement c'est quand c'est enfin ton tour de devenir adulte, que soudainement l'économie se dégrade et le prix de tout a…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2043103531435986944",
+        "conversation_id": "2110318533984797114",
+        "created_at": "2026-10-14T10:35:20.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T11:35:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110318533984797114"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110318533984797114",
+        "lang": "fr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 30671,
+          "like_count": 4061,
+          "quote_count": 13,
+          "reply_count": 11,
+          "retweet_count": 696
+        },
+        "reply_settings": "everyone",
+        "text": "Bizarrement c'est quand c'est enfin ton tour de devenir adulte, que soudainement l'économie se dégrade et le prix de tout augmente😭"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110601962475680233",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1510,
+          "following_count": 1888,
+          "like_count": 23892,
+          "listed_count": 1,
+          "media_count": 449,
+          "tweet_count": 3836
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-11T23:07:08.000Z",
+        "description": "ambivert.",
+        "id": "2043103531435986944",
+        "is_identity_verified": false,
+        "location": "Everywhere",
+        "most_recent_tweet_id": "2110507726853865843",
+        "name": "Mary🐦‍🔥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2043103531435986944/1791142777",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104949183970942976/tw_wNfZd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3028,
+          "following_count": 2585,
+          "like_count": 18970,
+          "listed_count": 3,
+          "media_count": 982,
+          "tweet_count": 21817
+        },
+        "url": "",
+        "username": "Ririloveyy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

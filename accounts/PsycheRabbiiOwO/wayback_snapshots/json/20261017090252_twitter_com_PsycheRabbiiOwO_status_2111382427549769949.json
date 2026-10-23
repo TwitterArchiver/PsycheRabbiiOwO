@@ -1,0 +1,310 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111164184591294465"
+      ],
+      "media_source_tweet_id": [
+        "2111164212873429102"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2111382427549769949",
+    "created_at": "2026-10-17T09:02:52.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T10:02:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111382427549769949"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1993418188491771904",
+          "start": 3,
+          "username": "osamaa303"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/G8igsuGEf8",
+          "end": 65,
+          "expanded_url": "https://x.com/osamaa303/status/2111164212873429102/video/1",
+          "media_key": "13_2111164184591294465",
+          "start": 42,
+          "url": "https://t.co/G8igsuGEf8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111382427549769949",
+    "lang": "ar",
+    "media_metadata": [
+      {
+        "media_key": "13_2111164184591294465"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 261
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111164212873429102",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @osamaa303: تعب من نوع لا يداويه النوم https://t.co/G8igsuGEf8"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5061,
+        "height": 358,
+        "media_key": "13_2111164184591294465",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111164184591294465/img/2rZAV-I_i9XI1ij8.jpg",
+        "public_metrics": {
+          "view_count": 6592
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111164184591294465/vid/avc1/502x270/s2Es4al9pB8b0Zog.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111164184591294465/vid/avc1/668x358/2EWersCGwt9p_nVL.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111164184591294465/pl/eNjrOer9IMgLxPPk.m3u8"
+          }
+        ],
+        "width": 668
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111164184591294465"
+          ],
+          "media_source_tweet_id": [
+            "2111164212873429102"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2111382427549769949",
+        "created_at": "2026-10-17T09:02:52.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T10:02:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111382427549769949"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1993418188491771904",
+              "start": 3,
+              "username": "osamaa303"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/G8igsuGEf8",
+              "end": 65,
+              "expanded_url": "https://x.com/osamaa303/status/2111164212873429102/video/1",
+              "media_key": "13_2111164184591294465",
+              "start": 42,
+              "url": "https://t.co/G8igsuGEf8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111382427549769949",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2111164184591294465"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 261
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111164212873429102",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @osamaa303: تعب من نوع لا يداويه النوم https://t.co/G8igsuGEf8"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111164184591294465"
+          ]
+        },
+        "author_id": "1993418188491771904",
+        "conversation_id": "2111164212873429102",
+        "created_at": "2026-10-16T18:35:46.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:35:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111164212873429102"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/G8igsuGEf8",
+              "end": 50,
+              "expanded_url": "https://x.com/osamaa303/status/2111164212873429102/video/1",
+              "media_key": "13_2111164184591294465",
+              "start": 27,
+              "url": "https://t.co/G8igsuGEf8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111164212873429102",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2111164184591294465"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 15041,
+          "like_count": 1080,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 261
+        },
+        "reply_settings": "everyone",
+        "text": "تعب من نوع لا يداويه النوم https://t.co/G8igsuGEf8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111382427549769949",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1517,
+          "following_count": 1896,
+          "like_count": 24020,
+          "listed_count": 1,
+          "media_count": 456,
+          "tweet_count": 3885
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-25T20:35:52.000Z",
+        "description": "أكتب ما أفهمه، وأصمت عمّا لا يستحق وأحاول أن أكون صادقًا أكثر من كوني مُقنعًا.",
+        "id": "1993418188491771904",
+        "is_identity_verified": false,
+        "location": "القاهرة, مصر",
+        "most_recent_tweet_id": "2111164212873429102",
+        "name": "osama",
+        "pinned_tweet_id": "2106086686434181597",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1993418188491771904/1764103272",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051422229036924928/hIGYqSbW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 310,
+          "following_count": 1,
+          "like_count": 549,
+          "listed_count": 0,
+          "media_count": 107,
+          "tweet_count": 475
+        },
+        "url": "",
+        "username": "osamaa303",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

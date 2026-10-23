@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110600347597328758",
+    "created_at": "2026-10-15T05:15:10.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T06:15:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110600347597328758"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1561175781887291392",
+          "start": 3,
+          "username": "kujioxinn1"
+        },
+        {
+          "end": 32,
+          "id": "1817529169276026880",
+          "start": 16,
+          "username": "schale_12928345"
+        },
+        {
+          "end": 43,
+          "id": "4313176880",
+          "start": 33,
+          "username": "fake_fuji"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110600347597328758",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110581955456807397",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kujioxinn1: @schale_12928345 @fake_fuji 北海道人应该不会 北海道人大大咧咧的还喜欢把生鱼片放地上吃"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110600347597328758",
+        "created_at": "2026-10-15T05:15:10.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:15:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110600347597328758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1561175781887291392",
+              "start": 3,
+              "username": "kujioxinn1"
+            },
+            {
+              "end": 32,
+              "id": "1817529169276026880",
+              "start": 16,
+              "username": "schale_12928345"
+            },
+            {
+              "end": 43,
+              "id": "4313176880",
+              "start": 33,
+              "username": "fake_fuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110600347597328758",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110581955456807397",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kujioxinn1: @schale_12928345 @fake_fuji 北海道人应该不会 北海道人大大咧咧的还喜欢把生鱼片放地上吃"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561175781887291392",
+        "conversation_id": "2110555065568432322",
+        "created_at": "2026-10-15T04:02:05.000Z",
+        "display_text_range": [
+          28,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T05:02:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110581955456807397"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1817529169276026880",
+              "start": 0,
+              "username": "schale_12928345"
+            },
+            {
+              "end": 27,
+              "id": "4313176880",
+              "start": 17,
+              "username": "fake_fuji"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110581955456807397",
+        "in_reply_to_user_id": "1817529169276026880",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 489,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110555775466868862",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@schale_12928345 @fake_fuji 北海道人应该不会 北海道人大大咧咧的还喜欢把生鱼片放地上吃"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110600347597328758",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1510,
+          "following_count": 1888,
+          "like_count": 23890,
+          "listed_count": 1,
+          "media_count": 449,
+          "tweet_count": 3835
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-21T02:18:19.000Z",
+        "description": "航空母舰吧16级\n粉王之王 盘中王\n永远坚持中国共产党的正确领导\n永远跟随伟大领袖习近平的脚步\n中华民族是全世界最优秀的民族天生凌驾于一切种族之上",
+        "id": "1561175781887291392",
+        "is_identity_verified": false,
+        "location": "Toronto, Ontario",
+        "most_recent_tweet_id": "2110600039341162622",
+        "name": "马粮液",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561175781887291392/1779468108",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1787778243720093696/qoWwuE_e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31,
+          "following_count": 98,
+          "like_count": 873,
+          "listed_count": 5,
+          "media_count": 84,
+          "tweet_count": 1711
+        },
+        "url": "",
+        "username": "kujioxinn1",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-07-28T11:55:05.000Z",
+        "description": "ごく普通の中国籍の大学生🇨🇳\nでも，日本は好きなんだけど🇯🇵【AI翻訳】\nJDM🚗鉄道🚆アニメ📺好き!\nでも，政治なんて話はやめた方がいい……😔\n今の願いは日本人と友達になることです！👫\n日中友好を応援する皆さんを歓迎しますよ!🌍\n互fo OK👫|ロボットNG🤖❌",
+        "id": "1817529169276026880",
+        "is_identity_verified": false,
+        "location": "中華人民共和国 東北地方",
+        "most_recent_tweet_id": "2110588463649296681",
+        "name": "杏仁ぐるぐる🌾🌼",
+        "pinned_tweet_id": "2108490982022893748",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1817529169276026880/1781846655",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102313035574697984/kcPe5oBx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 131,
+          "following_count": 156,
+          "like_count": 22744,
+          "listed_count": 0,
+          "media_count": 165,
+          "tweet_count": 1593
+        },
+        "url": "",
+        "username": "schale_12928345",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜叫我小藤就行｜My beloved @nationalpurevf4｜Luv NASA｜love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@hoshino_fuji | 只想要你听到我 |",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 56,
+                "start": 40,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 116,
+                "start": 103,
+                "username": "hoshino_fuji"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/97080106",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/97080106",
+                "start": 0,
+                "url": "https://t.co/46yRJHI6pD"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2110571434884104453",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4133,
+          "following_count": 1126,
+          "like_count": 3089,
+          "listed_count": 3,
+          "media_count": 497,
+          "tweet_count": 1744
+        },
+        "url": "https://t.co/46yRJHI6pD",
+        "username": "fake_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

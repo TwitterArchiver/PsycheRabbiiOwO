@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109525261616328813",
+    "created_at": "2026-10-12T06:03:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T07:03:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109525261616328813"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1363090571397451778",
+          "start": 3,
+          "username": "MinusZeroQwQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109525261616328813",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109333972614623600",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MinusZeroQwQ: 忽然想起了我的一位前任\n她最开始和我说是抱着类似于「拯救我」这种心态来谈的,遇到什么事情也都很耐心的包容我,我也很努力地在去改一些东西\n直到后来一样的事情我发现她开始不耐烦了,甚至因为病情和我频繁的吵架,最后闹的很僵直到现在都全平台拉黑\n导致…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109525261616328813",
+        "created_at": "2026-10-12T06:03:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T07:03:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109525261616328813"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1363090571397451778",
+              "start": 3,
+              "username": "MinusZeroQwQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109525261616328813",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109333972614623600",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MinusZeroQwQ: 忽然想起了我的一位前任\n她最开始和我说是抱着类似于「拯救我」这种心态来谈的,遇到什么事情也都很耐心的包容我,我也很努力地在去改一些东西\n直到后来一样的事情我发现她开始不耐烦了,甚至因为病情和我频繁的吵架,最后闹的很僵直到现在都全平台拉黑\n导致…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1363090571397451778",
+        "conversation_id": "2109333972614623600",
+        "created_at": "2026-10-11T17:23:03.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T18:23:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109333972614623600"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Aymzfw/status/…",
+              "end": 167,
+              "expanded_url": "https://twitter.com/Aymzfw/status/2108981625421988243",
+              "start": 144,
+              "url": "https://t.co/nm0jv4u8Sz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109333972614623600",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 1361,
+          "like_count": 41,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108981625421988243",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "忽然想起了我的一位前任\n她最开始和我说是抱着类似于「拯救我」这种心态来谈的,遇到什么事情也都很耐心的包容我,我也很努力地在去改一些东西\n直到后来一样的事情我发现她开始不耐烦了,甚至因为病情和我频繁的吵架,最后闹的很僵直到现在都全平台拉黑\n导致我在那之后很久都没有再敢交过朋友更别说恋爱了 https://t.co/nm0jv4u8Sz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109525261616328813",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1878,
+          "like_count": 23758,
+          "listed_count": 1,
+          "media_count": 442,
+          "tweet_count": 3783
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-02-20T11:38:20.000Z",
+        "description": "如梦般美好的真实，我们还会继续奔赴。| 04MTX🏳️‍⚧️| 搞中文vocaloid的 | 一般路过阴暗b，这里平时大概会发一些日常 | 大概可能会有NSFW? | 大概偶尔会发一些业余无线电，以及请不要因为无线电关注我 | 如果你认出来我的其他平台账号也请不要说破哦 |\n@WSGM233",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 146,
+                "start": 138,
+                "username": "WSGM233"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "yuluoxk.moe",
+                "end": 23,
+                "expanded_url": "https://yuluoxk.moe/",
+                "start": 0,
+                "url": "https://t.co/M2DKsZREnv"
+              }
+            ]
+          }
+        },
+        "id": "1363090571397451778",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109524516397568478",
+        "name": "Yuluoxk",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1363090571397451778/1721829480",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101682329479786496/cRrad1uy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 692,
+          "following_count": 411,
+          "like_count": 14462,
+          "listed_count": 0,
+          "media_count": 459,
+          "tweet_count": 1650
+        },
+        "url": "https://t.co/M2DKsZREnv",
+        "username": "MinusZeroQwQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

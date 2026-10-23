@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2111396816642294065",
+    "created_at": "2026-10-17T10:00:03.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T11:00:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111396816642294065"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ronnyuuun/stat…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/ronnyuuun/status/2111040897681183170",
+          "start": 10,
+          "url": "https://t.co/OEChxDA4Kh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111396816642294065",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111040897681183170",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我就这样，请嘲笑我 https://t.co/OEChxDA4Kh"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19666,
+        "height": 1280,
+        "media_key": "13_2111040852860813312",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111040852860813312/img/wsKC6DsoCJoJxUHr.jpg",
+        "public_metrics": {
+          "view_count": 3919
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111040852860813312/vid/avc1/320x568/j6mUWngyVl9Saz5v.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111040852860813312/vid/avc1/480x852/Uurx28YxEWBwcM0M.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111040852860813312/vid/avc1/720x1280/K1VvQH-2nAkhrcre.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111040852860813312/pl/oITwzV-L85SeDFdU.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2111396816642294065",
+        "created_at": "2026-10-17T10:00:03.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T11:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111396816642294065"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ronnyuuun/stat…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/ronnyuuun/status/2111040897681183170",
+              "start": 10,
+              "url": "https://t.co/OEChxDA4Kh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111396816642294065",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111040897681183170",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我就这样，请嘲笑我 https://t.co/OEChxDA4Kh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111040852860813312"
+          ]
+        },
+        "author_id": "2108079768814198784",
+        "conversation_id": "2111040897681183170",
+        "created_at": "2026-10-16T10:25:45.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T11:25:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111040897681183170"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YcXwGEFofq",
+              "end": 38,
+              "expanded_url": "https://x.com/Ronnyuuun/status/2111040897681183170/video/1",
+              "media_key": "13_2111040852860813312",
+              "start": 15,
+              "url": "https://t.co/YcXwGEFofq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111040897681183170",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111040852860813312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 7552,
+          "like_count": 158,
+          "quote_count": 1,
+          "reply_count": 25,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "所有人给我嘲笑这个奶蛙😜😜😜 https://t.co/YcXwGEFofq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111396816642294065",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1516,
+          "following_count": 1896,
+          "like_count": 24023,
+          "listed_count": 1,
+          "media_count": 456,
+          "tweet_count": 3887
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-08T06:25:56.000Z",
+        "description": "Observing humans, AI, and the internet.\n\nMaking jokes that are a little too real.\nSerious nonsense. Uncomfortably true.",
+        "id": "2108079768814198784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111396360540828158",
+        "name": "yun",
+        "pinned_tweet_id": "2110049425473274013",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108081610516209664/JQ5Aq-6__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2620,
+          "following_count": 2469,
+          "like_count": 6013,
+          "listed_count": 1,
+          "media_count": 317,
+          "tweet_count": 2934
+        },
+        "url": "",
+        "username": "Ronnyuuun",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

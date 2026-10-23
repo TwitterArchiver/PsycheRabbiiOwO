@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108218433783635968"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2108209397050823060",
+    "created_at": "2026-10-08T15:30:22.000Z",
+    "display_text_range": [
+      17,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:30:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108218454172160412"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2093710985827848193",
+          "start": 0,
+          "username": "yamazakiisuzu_N"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cZlNqgzfUH",
+          "end": 58,
+          "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2108218454172160412/photo/1",
+          "media_key": "3_2108218433783635968",
+          "start": 35,
+          "url": "https://t.co/cZlNqgzfUH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108218454172160412",
+    "in_reply_to_user_id": "2093710985827848193",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108218433783635968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108209397050823060",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yamazakiisuzu_N 你说的没错😠😠这个印度怎么这么坏啊 https://t.co/cZlNqgzfUH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 636,
+        "media_key": "3_2108218433783635968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUHlfuaaoAAxat7.jpg",
+        "width": 1024
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108218433783635968"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2108209397050823060",
+        "created_at": "2026-10-08T15:30:22.000Z",
+        "display_text_range": [
+          17,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:30:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108218454172160412"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2093710985827848193",
+              "start": 0,
+              "username": "yamazakiisuzu_N"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cZlNqgzfUH",
+              "end": 58,
+              "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2108218454172160412/photo/1",
+              "media_key": "3_2108218433783635968",
+              "start": 35,
+              "url": "https://t.co/cZlNqgzfUH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108218454172160412",
+        "in_reply_to_user_id": "2093710985827848193",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108218433783635968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108209397050823060",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yamazakiisuzu_N 你说的没错😠😠这个印度怎么这么坏啊 https://t.co/cZlNqgzfUH"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093710985827848193",
+        "conversation_id": "2108209397050823060",
+        "created_at": "2026-10-08T14:54:23.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:54:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108209397050823060"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108209397050823060",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 75,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我说这么爱这个社会主义国家的一群人却这么爱搞阶级歧视，这是什么情况？🐱"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2108218454172160412",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1504,
+          "following_count": 1873,
+          "like_count": 23700,
+          "listed_count": 1,
+          "media_count": 440,
+          "tweet_count": 3752
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-29T14:43:57.000Z",
+        "description": "啊…啊…啊…啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊窝乳男乳乳女乳跨乳同乳华全都乳了，很舒服啊，很舒服啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊啊！",
+        "id": "2093710985827848193",
+        "is_identity_verified": false,
+        "location": "精囊",
+        "most_recent_tweet_id": "2108209514503712931",
+        "name": "✞山崎いすず✞",
+        "pinned_tweet_id": "2101452700554756125",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093710985827848193/1788162518",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093711492566904832/TvwoUe1D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 758,
+          "following_count": 241,
+          "like_count": 9308,
+          "listed_count": 0,
+          "media_count": 482,
+          "tweet_count": 4974
+        },
+        "url": "",
+        "username": "yamazakiisuzu_N",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

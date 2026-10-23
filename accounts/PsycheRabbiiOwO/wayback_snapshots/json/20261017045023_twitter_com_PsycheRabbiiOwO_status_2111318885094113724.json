@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2111136706028060672"
+      ],
+      "media_source_tweet_id": [
+        "2111136726689161545"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2111318885094113724",
+    "created_at": "2026-10-17T04:50:23.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T05:50:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111318885094113724"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1406836654862704640",
+          "start": 3,
+          "username": "Cumbia1488"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NPWYLz8w81",
+          "end": 39,
+          "expanded_url": "https://x.com/Cumbia1488/status/2111136726689161545/video/1",
+          "media_key": "13_2111136706028060672",
+          "start": 16,
+          "url": "https://t.co/NPWYLz8w81"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111318885094113724",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2111136706028060672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 875
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111136726689161545",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Cumbia1488: https://t.co/NPWYLz8w81"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6617,
+        "height": 704,
+        "media_key": "13_2111136706028060672",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111136706028060672/img/ynAynHP7aB6Jnen3.jpg",
+        "public_metrics": {
+          "view_count": 15097
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111136706028060672/vid/avc1/490x270/G2YUg6kCPxwzs8nB.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111136706028060672/vid/avc1/654x360/QrycpXJaYcooWX8w.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111136706028060672/vid/avc1/1280x704/6rIXeGE-brx4g_tp.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111136706028060672/pl/uCOsQaKRfcsCaF4u.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111136706028060672"
+          ],
+          "media_source_tweet_id": [
+            "2111136726689161545"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2111318885094113724",
+        "created_at": "2026-10-17T04:50:23.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:50:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111318885094113724"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1406836654862704640",
+              "start": 3,
+              "username": "Cumbia1488"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NPWYLz8w81",
+              "end": 39,
+              "expanded_url": "https://x.com/Cumbia1488/status/2111136726689161545/video/1",
+              "media_key": "13_2111136706028060672",
+              "start": 16,
+              "url": "https://t.co/NPWYLz8w81"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111318885094113724",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111136706028060672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 875
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111136726689161545",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Cumbia1488: https://t.co/NPWYLz8w81"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111136706028060672"
+          ]
+        },
+        "author_id": "1406836654862704640",
+        "conversation_id": "2111136726689161545",
+        "created_at": "2026-10-16T16:46:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T17:46:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111136726689161545"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NPWYLz8w81",
+              "end": 23,
+              "expanded_url": "https://x.com/Cumbia1488/status/2111136726689161545/video/1",
+              "media_key": "13_2111136706028060672",
+              "start": 0,
+              "url": "https://t.co/NPWYLz8w81"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111136726689161545",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2111136706028060672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 356,
+          "impression_count": 27203,
+          "like_count": 3065,
+          "quote_count": 9,
+          "reply_count": 7,
+          "retweet_count": 875
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/NPWYLz8w81"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111318885094113724",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1517,
+          "following_count": 1895,
+          "like_count": 24013,
+          "listed_count": 1,
+          "media_count": 453,
+          "tweet_count": 3878
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-21T04:49:44.000Z",
+        "description": "I usually solve problems by letting them devour me",
+        "id": "1406836654862704640",
+        "is_identity_verified": false,
+        "location": "Córdoba",
+        "most_recent_tweet_id": "2111316645293511081",
+        "name": "Volví",
+        "pinned_tweet_id": "1418255145373159425",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1406836654862704640/1692241429",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1774963054981066752/44N73oJm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 215,
+          "like_count": 73495,
+          "listed_count": 2,
+          "media_count": 2971,
+          "tweet_count": 44909
+        },
+        "url": "",
+        "username": "Cumbia1488",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2107524319987269633"
+      ],
+      "media_source_tweet_id": [
+        "2107524330129445104"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2108221625539924271",
+    "created_at": "2026-10-08T15:42:59.000Z",
+    "display_text_range": [
+      0,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T16:42:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108221625539924271"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2597996233",
+          "start": 3,
+          "username": "6chezza"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fC7emYuuWM",
+          "end": 36,
+          "expanded_url": "https://x.com/6chezza/status/2107524330129445104/photo/1",
+          "media_key": "3_2107524319987269633",
+          "start": 13,
+          "url": "https://t.co/fC7emYuuWM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108221625539924271",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2107524319987269633"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2893
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107524330129445104",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @6chezza: https://t.co/fC7emYuuWM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 937,
+        "media_key": "3_2107524319987269633",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT9uM_BWgAE-GXI.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107524319987269633"
+          ],
+          "media_source_tweet_id": [
+            "2107524330129445104"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2108221625539924271",
+        "created_at": "2026-10-08T15:42:59.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T16:42:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108221625539924271"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2597996233",
+              "start": 3,
+              "username": "6chezza"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fC7emYuuWM",
+              "end": 36,
+              "expanded_url": "https://x.com/6chezza/status/2107524330129445104/photo/1",
+              "media_key": "3_2107524319987269633",
+              "start": 13,
+              "url": "https://t.co/fC7emYuuWM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108221625539924271",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2107524319987269633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2893
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107524330129445104",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @6chezza: https://t.co/fC7emYuuWM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107524319987269633"
+          ]
+        },
+        "author_id": "2597996233",
+        "conversation_id": "2107524330129445104",
+        "created_at": "2026-10-06T17:32:10.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T18:32:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107524330129445104"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fC7emYuuWM",
+              "end": 23,
+              "expanded_url": "https://x.com/6chezza/status/2107524330129445104/photo/1",
+              "media_key": "3_2107524319987269633",
+              "start": 0,
+              "url": "https://t.co/fC7emYuuWM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107524330129445104",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2107524319987269633"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4342,
+          "impression_count": 218418,
+          "like_count": 15624,
+          "quote_count": 359,
+          "reply_count": 15,
+          "retweet_count": 2893
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/fC7emYuuWM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2108221625539924271",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1504,
+          "following_count": 1873,
+          "like_count": 23704,
+          "listed_count": 1,
+          "media_count": 440,
+          "tweet_count": 3754
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-07-01T13:12:37.000Z",
+        "description": "doing it for the plot - @user0000O0",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 24,
+                "username": "user0000O0"
+              }
+            ]
+          }
+        },
+        "id": "2597996233",
+        "is_identity_verified": false,
+        "location": "psych ward",
+        "most_recent_tweet_id": "2108199266078388321",
+        "name": "chezza ➠",
+        "pinned_tweet_id": "2105572307099935139",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2597996233/1785359924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082586674286972928/4HJ-iKPL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5683,
+          "following_count": 2517,
+          "like_count": 234425,
+          "listed_count": 55,
+          "media_count": 989,
+          "tweet_count": 57458
+        },
+        "url": "",
+        "username": "6chezza",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "7_1759588897640640512"
+      ],
+      "media_source_tweet_id": [
+        "1759588957069730069"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2111312574641999918",
+    "created_at": "2026-10-17T04:25:18.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T05:25:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111312574641999918"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1644502062888022022",
+          "start": 3,
+          "username": "kawoshinceara"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/OuTfcH4nA5",
+          "end": 112,
+          "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+          "media_key": "7_1759588897640640512",
+          "start": 89,
+          "url": "https://t.co/OuTfcH4nA5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111312574641999918",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "7_1759588897640640512"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7449
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110871800913809495",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kawoshinceara: to naquela fase da adolescência onde os jovens só pensam em uma coisa https://t.co/OuTfcH4nA5"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34898,
+        "height": 720,
+        "media_key": "7_1759588897640640512",
+        "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1759588897640640512/pu/img/0MYUSdC47E4ZZvft.jpg",
+        "public_metrics": {
+          "view_count": 219793
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/vid/avc1/456x270/W9AKZ1R3BNILVmo6.mp4?tag=12"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/vid/avc1/608x360/CtK-pC-Rf6sEGwfs.mp4?tag=12"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/vid/avc1/1216x720/bTrNYhUL6AU3G4yc.mp4?tag=12"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/ext_tw_video/1759588897640640512/pu/pl/GKkX7MB3jAPVyVXr.m3u8?tag=12"
+          }
+        ],
+        "width": 1216
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1759588897640640512"
+          ],
+          "media_source_tweet_id": [
+            "1759588957069730069"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111312574641999918",
+        "created_at": "2026-10-17T04:25:18.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:25:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111312574641999918"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1644502062888022022",
+              "start": 3,
+              "username": "kawoshinceara"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OuTfcH4nA5",
+              "end": 112,
+              "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+              "media_key": "7_1759588897640640512",
+              "start": 89,
+              "url": "https://t.co/OuTfcH4nA5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111312574641999918",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1759588897640640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7449
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110871800913809495",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kawoshinceara: to naquela fase da adolescência onde os jovens só pensam em uma coisa https://t.co/OuTfcH4nA5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1759588897640640512"
+          ],
+          "media_source_tweet_id": [
+            "1759588957069730069"
+          ]
+        },
+        "author_id": "1644502062888022022",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2110871800913809495",
+        "created_at": "2026-10-15T23:13:50.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T00:13:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110871800913809495"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OuTfcH4nA5",
+              "end": 93,
+              "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+              "media_key": "7_1759588897640640512",
+              "start": 70,
+              "url": "https://t.co/OuTfcH4nA5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110871800913809495",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "7_1759588897640640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1578,
+          "impression_count": 199672,
+          "like_count": 24988,
+          "quote_count": 113,
+          "reply_count": 77,
+          "retweet_count": 7449
+        },
+        "reply_settings": "everyone",
+        "text": "to naquela fase da adolescência onde os jovens só pensam em uma coisa https://t.co/OuTfcH4nA5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "7_1759588897640640512"
+          ]
+        },
+        "author_id": "1489012250358788096",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1311309260597329921",
+              "name": "Visual novels"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1404909205924966400",
+              "name": "Doki Doki Literature Club"
+            }
+          }
+        ],
+        "conversation_id": "1759588957069730069",
+        "created_at": "2024-02-19T14:41:13.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2024-02-19T15:41:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1759588957069730069"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LDD3EKGOT9",
+              "end": 119,
+              "expanded_url": "https://x.com/flopimidias/status/1759588957069730069/video/1",
+              "media_key": "7_1759588897640640512",
+              "start": 96,
+              "url": "https://t.co/LDD3EKGOT9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1759588957069730069",
+        "lang": "ro",
+        "media_metadata": [
+          {
+            "media_key": "7_1759588897640640512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 153,
+          "impression_count": 281761,
+          "like_count": 113,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "sayori do doki doki literature club ddlc enforcada morta smtou cena de morte morreu death scene https://t.co/LDD3EKGOT9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111312574641999918",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1517,
+          "following_count": 1895,
+          "like_count": 24006,
+          "listed_count": 1,
+          "media_count": 453,
+          "tweet_count": 3876
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-04-08T00:47:13.000Z",
+        "description": "jurídico blue period e filho dos kawoshin (ele/dele)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "9twice.com",
+                "end": 23,
+                "expanded_url": "http://9twice.com",
+                "start": 0,
+                "url": "https://t.co/VsLULhEvhn"
+              }
+            ]
+          }
+        },
+        "id": "1644502062888022022",
+        "is_identity_verified": false,
+        "location": "Faraway town",
+        "most_recent_tweet_id": "2111260939605463536",
+        "name": "nicolas ⚧︎",
+        "pinned_tweet_id": "2028205531945410760",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1644502062888022022/1745883189",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1844084198593687553/lnQWT8SC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3201,
+          "following_count": 3363,
+          "like_count": 82233,
+          "listed_count": 35,
+          "media_count": 3574,
+          "tweet_count": 29946
+        },
+        "url": "https://t.co/VsLULhEvhn",
+        "username": "kawoshinceara",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

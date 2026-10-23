@@ -1,0 +1,284 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2111423200341237878",
+    "created_at": "2026-10-17T11:44:53.000Z",
+    "display_text_range": [
+      0,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T12:44:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111423200341237878"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/isolation8964/…",
+          "end": 39,
+          "expanded_url": "https://twitter.com/isolation8964/status/2111157574515245161",
+          "start": 16,
+          "url": "https://t.co/ZlEVtlNOAL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111423200341237878",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111157574515245161",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "违纪行为：跳楼\n处理：开除学籍 https://t.co/ZlEVtlNOAL"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1257,
+        "media_key": "3_2111157565006774272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUxWnrcbgAAmHyW.jpg",
+        "width": 1088
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2111423200341237878",
+        "created_at": "2026-10-17T11:44:53.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:44:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111423200341237878"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/isolation8964/…",
+              "end": 39,
+              "expanded_url": "https://twitter.com/isolation8964/status/2111157574515245161",
+              "start": 16,
+              "url": "https://t.co/ZlEVtlNOAL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111423200341237878",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111157574515245161",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "违纪行为：跳楼\n处理：开除学籍 https://t.co/ZlEVtlNOAL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111157565006774272"
+          ]
+        },
+        "author_id": "1972497129550860288",
+        "conversation_id": "2111157574515245161",
+        "created_at": "2026-10-16T18:09:23.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T19:09:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111157574515245161"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N42ZgPb6rr",
+              "end": 52,
+              "expanded_url": "https://x.com/Isolation8964/status/2111157574515245161/photo/1",
+              "media_key": "3_2111157565006774272",
+              "start": 29,
+              "url": "https://t.co/N42ZgPb6rr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111157574515245161",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111157565006774272"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5432,
+          "like_count": 132,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "违纪行为:还活着\n处理:扣2分,通报\n(来自河北一高中) https://t.co/N42ZgPb6rr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111423200341237878",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1516,
+          "following_count": 1897,
+          "like_count": 24025,
+          "listed_count": 1,
+          "media_count": 456,
+          "tweet_count": 3888
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-29T03:03:36.000Z",
+        "description": "成分follow|16 y.o.|INTP-A|CN/EN|自由主义|LGBT+友好|音游人|C-PTSD|生活健全|粉蛆勿扰\n爱个体而非集体 / 痛恨霸凌与洗脑\nAsk: https://t.co/mUxacbCW24\nOtherX: @Isolation1126 @IsoAntiloss",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 133,
+                "start": 119,
+                "username": "Isolation1126"
+              },
+              {
+                "end": 146,
+                "start": 134,
+                "username": "IsoAntiloss"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/hereis1so",
+                "end": 110,
+                "expanded_url": "http://ngl.link/hereis1so",
+                "start": 87,
+                "url": "https://t.co/mUxacbCW24"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/IsosNotice",
+                "end": 23,
+                "expanded_url": "http://t.me/IsosNotice",
+                "start": 0,
+                "url": "https://t.co/lEYNInGWdc"
+              }
+            ]
+          }
+        },
+        "id": "1972497129550860288",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2111394012557087069",
+        "name": "Is0.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972497129550860288/1777825629",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092784137187041280/9WWVwoEq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 864,
+          "following_count": 259,
+          "like_count": 5125,
+          "listed_count": 1,
+          "media_count": 490,
+          "tweet_count": 2101
+        },
+        "url": "https://t.co/lEYNInGWdc",
+        "username": "Isolation8964",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

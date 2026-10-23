@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2108205007128694899",
+    "created_at": "2026-10-08T14:36:56.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T15:36:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108205007128694899"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1507277940697886722",
+          "start": 3,
+          "username": "wjci22d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108205007128694899",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13800
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107779988246380638",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "following",
+    "text": "RT @wjci22d: 겨울이 온다\n정신병 걸리는 계절이라고 하지만\n정신병이 이미 걸려있는 나에게는\n그저 전성기일뿐이다"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2108205007128694899",
+        "created_at": "2026-10-08T14:36:56.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:36:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108205007128694899"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1507277940697886722",
+              "start": 3,
+              "username": "wjci22d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108205007128694899",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13800
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107779988246380638",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "following",
+        "text": "RT @wjci22d: 겨울이 온다\n정신병 걸리는 계절이라고 하지만\n정신병이 이미 걸려있는 나에게는\n그저 전성기일뿐이다"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1507277940697886722",
+        "conversation_id": "2107779988246380638",
+        "created_at": "2026-10-07T10:28:04.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T11:28:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107779988246380638"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107779988246380638",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1564,
+          "impression_count": 686241,
+          "like_count": 33978,
+          "quote_count": 927,
+          "reply_count": 0,
+          "retweet_count": 13800
+        },
+        "reply_settings": "following",
+        "text": "겨울이 온다\n정신병 걸리는 계절이라고 하지만\n정신병이 이미 걸려있는 나에게는\n그저 전성기일뿐이다"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2108205007128694899",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1504,
+          "following_count": 1873,
+          "like_count": 23692,
+          "listed_count": 1,
+          "media_count": 439,
+          "tweet_count": 3749
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-25T08:47:37.000Z",
+        "description": "84세 박찬수 할아버지 인생 최후의 정신병일기\nhttps://t.co/ul1nH5JUyI",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pushoong.com/ask/4257117221/",
+                "end": 49,
+                "expanded_url": "https://pushoong.com/ask/4257117221/",
+                "start": 26,
+                "url": "https://t.co/ul1nH5JUyI"
+              }
+            ]
+          }
+        },
+        "id": "1507277940697886722",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108159657240100978",
+        "name": "정신병자",
+        "pinned_tweet_id": "1977966904376721494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1507277940697886722/1664880892",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1576875625847353352/BKck7p_7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1041,
+          "following_count": 87,
+          "like_count": 17517,
+          "listed_count": 2,
+          "media_count": 748,
+          "tweet_count": 22850
+        },
+        "url": "",
+        "username": "wjci22d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

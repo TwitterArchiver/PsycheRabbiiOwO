@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109601360643838063",
+    "created_at": "2026-10-12T11:05:33.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T12:05:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109601360643838063"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/bvectorx3/stat…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/bvectorx3/status/2109432284608913820",
+          "start": 4,
+          "url": "https://t.co/QXCVrKCUTV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109601360643838063",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109432284608913820",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我也是 https://t.co/QXCVrKCUTV"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109601360643838063",
+        "created_at": "2026-10-12T11:05:33.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:05:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109601360643838063"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bvectorx3/stat…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/bvectorx3/status/2109432284608913820",
+              "start": 4,
+              "url": "https://t.co/QXCVrKCUTV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109601360643838063",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109432284608913820",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我也是 https://t.co/QXCVrKCUTV"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2035342407777263616",
+        "conversation_id": "2109432284608913820",
+        "created_at": "2026-10-11T23:53:42.000Z",
+        "display_text_range": [
+          0,
+          229
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T00:53:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109432284608913820"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2109432284608913820",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 151,
+          "impression_count": 23289,
+          "like_count": 2336,
+          "quote_count": 12,
+          "reply_count": 63,
+          "retweet_count": 909
+        },
+        "reply_settings": "everyone",
+        "text": "i hate my life\ni hate my face \ni hate my body\ni hate how i walk\ni hate how im living \ni hate having no skills\ni hate eating all the time \ni hate not having a partner \ni hate being an attention whore \ni hate being an embarrassment"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109601360643838063",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1877,
+          "like_count": 23781,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 3793
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T13:07:05.000Z",
+        "description": "no one special just a loser.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vvectorx3.straw.page",
+                "end": 23,
+                "expanded_url": "https://vvectorx3.straw.page",
+                "start": 0,
+                "url": "https://t.co/Cq3vD26zQI"
+              }
+            ]
+          }
+        },
+        "id": "2035342407777263616",
+        "is_identity_verified": false,
+        "location": "ill die alone with my xanns",
+        "most_recent_tweet_id": "2109592435823174113",
+        "name": "bv3ctor ★",
+        "pinned_tweet_id": "2108654921956340196",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035342407777263616/1789126602",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090980111365320704/b0Zquop3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 966,
+          "following_count": 472,
+          "like_count": 23685,
+          "listed_count": 15,
+          "media_count": 414,
+          "tweet_count": 7896
+        },
+        "url": "https://t.co/Cq3vD26zQI",
+        "username": "bvectorx3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

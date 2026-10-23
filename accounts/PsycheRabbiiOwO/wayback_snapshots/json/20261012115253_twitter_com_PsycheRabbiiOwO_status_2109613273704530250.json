@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109613264883826688"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109613273704530250",
+    "created_at": "2026-10-12T11:52:53.000Z",
+    "display_text_range": [
+      0,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T12:52:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109613273704530250"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/oOEgHJdzzZ",
+          "end": 53,
+          "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2109613273704530250/photo/1",
+          "media_key": "3_2109613264883826688",
+          "start": 30,
+          "url": "https://t.co/oOEgHJdzzZ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109613273704530250",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109613264883826688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "再创个群。。。这个没那么多限制。。。多来点人陪陪我吧。。。 https://t.co/oOEgHJdzzZ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1021,
+        "media_key": "3_2109613264883826688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbaFlLaQAALWbW.jpg",
+        "width": 938
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109613264883826688"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109613273704530250",
+        "created_at": "2026-10-12T11:52:53.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T12:52:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109613273704530250"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oOEgHJdzzZ",
+              "end": 53,
+              "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2109613273704530250/photo/1",
+              "media_key": "3_2109613264883826688",
+              "start": 30,
+              "url": "https://t.co/oOEgHJdzzZ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109613273704530250",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109613264883826688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "再创个群。。。这个没那么多限制。。。多来点人陪陪我吧。。。 https://t.co/oOEgHJdzzZ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109613273704530250",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1877,
+          "like_count": 23784,
+          "listed_count": 1,
+          "media_count": 444,
+          "tweet_count": 3797
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

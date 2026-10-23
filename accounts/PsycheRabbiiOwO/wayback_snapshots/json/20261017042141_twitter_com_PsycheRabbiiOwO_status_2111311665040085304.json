@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2111311665040085304",
+    "created_at": "2026-10-17T04:21:41.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T05:21:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111311665040085304"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1960806770903015424",
+          "start": 3,
+          "username": "ilyveru"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111311665040085304",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3420
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110923499732873658",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ilyveru: mi posición favorita es yo abajo y arriba un tren"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2111311665040085304",
+        "created_at": "2026-10-17T04:21:41.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:21:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111311665040085304"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1960806770903015424",
+              "start": 3,
+              "username": "ilyveru"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111311665040085304",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3420
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110923499732873658",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ilyveru: mi posición favorita es yo abajo y arriba un tren"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1960806770903015424",
+        "conversation_id": "2110923499732873658",
+        "created_at": "2026-10-16T02:39:16.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T03:39:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110923499732873658"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110923499732873658",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 256,
+          "impression_count": 81122,
+          "like_count": 11538,
+          "quote_count": 24,
+          "reply_count": 5,
+          "retweet_count": 3420
+        },
+        "reply_settings": "everyone",
+        "text": "mi posición favorita es yo abajo y arriba un tren"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111311665040085304",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1517,
+          "following_count": 1895,
+          "like_count": 24003,
+          "listed_count": 1,
+          "media_count": 453,
+          "tweet_count": 3875
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-27T20:49:14.000Z",
+        "description": "pensamientos de una trastornadita - ig: ilyveru 🇦🇷",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@verruchim?_r=…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@verruchim?_r=1&_t=ZS-9AMVOlSZHJE",
+                "start": 0,
+                "url": "https://t.co/QI93jsauLE"
+              }
+            ]
+          }
+        },
+        "id": "1960806770903015424",
+        "is_identity_verified": false,
+        "location": "19 ",
+        "most_recent_tweet_id": "2111251273010074064",
+        "name": "veru 𖹭",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1960806770903015424/1787516805",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111247914706075648/IlcIkHaZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 600,
+          "following_count": 530,
+          "like_count": 6477,
+          "listed_count": 1,
+          "media_count": 109,
+          "tweet_count": 1534
+        },
+        "url": "https://t.co/QI93jsauLE",
+        "username": "ilyveru",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

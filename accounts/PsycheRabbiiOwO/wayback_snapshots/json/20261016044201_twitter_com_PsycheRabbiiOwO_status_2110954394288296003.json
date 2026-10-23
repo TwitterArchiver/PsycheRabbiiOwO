@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110954394288296003",
+    "created_at": "2026-10-16T04:42:01.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T05:42:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110954394288296003"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1993756818825441280",
+          "start": 3,
+          "username": "midsiempre"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110954394288296003",
+    "lang": "es",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 676
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110796227965079633",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @midsiempre: le tengo envidia a cualquier persona que se haya muerto antes del 2020 siento que partieron de este mundo con un paradigma…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110954394288296003",
+        "created_at": "2026-10-16T04:42:01.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T05:42:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110954394288296003"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1993756818825441280",
+              "start": 3,
+              "username": "midsiempre"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110954394288296003",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 676
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110796227965079633",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @midsiempre: le tengo envidia a cualquier persona que se haya muerto antes del 2020 siento que partieron de este mundo con un paradigma…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1993756818825441280",
+        "conversation_id": "2110796227965079633",
+        "created_at": "2026-10-15T18:13:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T19:13:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110796227965079633"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110796227965079633",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 76,
+          "impression_count": 40068,
+          "like_count": 6264,
+          "quote_count": 32,
+          "reply_count": 4,
+          "retweet_count": 676
+        },
+        "reply_settings": "everyone",
+        "text": "le tengo envidia a cualquier persona que se haya muerto antes del 2020 siento que partieron de este mundo con un paradigma un poco mas digno"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110954394288296003",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1511,
+          "following_count": 1887,
+          "like_count": 23951,
+          "listed_count": 1,
+          "media_count": 452,
+          "tweet_count": 3859
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-26T19:01:00.000Z",
+        "description": "el cristo de mi cruz tiene la cara de Pessoa",
+        "id": "1993756818825441280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110829905026142610",
+        "name": "Au revoir Shoshana",
+        "pinned_tweet_id": "2077070367202677116",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1993756818825441280/1788498828",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058033937742536704/TCr3C6lH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 65,
+          "like_count": 5165,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 502
+        },
+        "url": "",
+        "username": "midsiempre",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

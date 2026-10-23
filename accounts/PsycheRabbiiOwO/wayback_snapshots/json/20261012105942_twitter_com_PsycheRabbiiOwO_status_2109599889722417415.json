@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2109599889722417415",
+    "created_at": "2026-10-12T10:59:42.000Z",
+    "display_text_range": [
+      0,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T11:59:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109599889722417415"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1872574667527245824",
+          "start": 3,
+          "username": "ovoTwo9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109599889722417415",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109594931648151698",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ovoTwo9: 哭多了就可以死掉就好了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2109599889722417415",
+        "created_at": "2026-10-12T10:59:42.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:59:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109599889722417415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1872574667527245824",
+              "start": 3,
+              "username": "ovoTwo9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109599889722417415",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109594931648151698",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ovoTwo9: 哭多了就可以死掉就好了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1872574667527245824",
+        "conversation_id": "2109594931648151698",
+        "created_at": "2026-10-12T10:40:00.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T11:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109594931648151698"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/pearl0812lucky…",
+              "end": 35,
+              "expanded_url": "https://twitter.com/pearl0812lucky/status/2109227742273339855",
+              "start": 12,
+              "url": "https://t.co/gd7YeIHsjg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109594931648151698",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 159,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109227742273339855",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "哭多了就可以死掉就好了 https://t.co/gd7YeIHsjg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2109599889722417415",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2050853542223896951",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1506,
+          "following_count": 1877,
+          "like_count": 23780,
+          "listed_count": 1,
+          "media_count": 443,
+          "tweet_count": 3792
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-27T09:26:26.000Z",
+        "description": "不约不卖不联系",
+        "id": "1872574667527245824",
+        "is_identity_verified": false,
+        "location": "感谢喜欢和关注",
+        "most_recent_tweet_id": "2109594931648151698",
+        "name": "椰",
+        "pinned_tweet_id": "2068670954365128879",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1872574667527245824/1765350178",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2071305796907089920/85TB3bp-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9616,
+          "following_count": 482,
+          "like_count": 13064,
+          "listed_count": 20,
+          "media_count": 12,
+          "tweet_count": 853
+        },
+        "url": "",
+        "username": "ovoTwo9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

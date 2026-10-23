@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110188448854520217",
+    "created_at": "2026-10-14T01:58:26.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T02:58:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110188448854520217"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2022300848315858944",
+          "start": 3,
+          "username": "BROKEN855165493"
+        },
+        {
+          "end": 31,
+          "id": "2035342407777263616",
+          "start": 21,
+          "username": "bvectorx3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110188448854520217",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109651086214648278",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @BROKEN855165493: @bvectorx3 Then live for her"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110188448854520217",
+        "created_at": "2026-10-14T01:58:26.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T02:58:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110188448854520217"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2022300848315858944",
+              "start": 3,
+              "username": "BROKEN855165493"
+            },
+            {
+              "end": 31,
+              "id": "2035342407777263616",
+              "start": 21,
+              "username": "bvectorx3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110188448854520217",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109651086214648278",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @BROKEN855165493: @bvectorx3 Then live for her"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2022300848315858944",
+        "conversation_id": "2109432284608913820",
+        "created_at": "2026-10-12T14:23:09.000Z",
+        "display_text_range": [
+          11,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T15:23:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109651086214648278"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2035342407777263616",
+              "start": 0,
+              "username": "bvectorx3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109651086214648278",
+        "in_reply_to_user_id": "2035342407777263616",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 164,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109650687479164979",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bvectorx3 Then live for her"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/经常发疯/碎碎念就是疯了/你喜欢我=我喜欢你/呃呃呃\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 60,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 37,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110188448854520217",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1508,
+          "following_count": 1879,
+          "like_count": 23802,
+          "listed_count": 1,
+          "media_count": 447,
+          "tweet_count": 3811
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-13T13:24:56.000Z",
+        "description": "where is my emo boy megume",
+        "id": "2022300848315858944",
+        "is_identity_verified": false,
+        "location": "choso spinning room ",
+        "most_recent_tweet_id": "2109651086214648278",
+        "name": "thukuna",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2022301150297358336/026xuBC-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 6,
+          "like_count": 35,
+          "listed_count": 0,
+          "media_count": 525,
+          "tweet_count": 2594
+        },
+        "url": "",
+        "username": "BROKEN855165493",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-21T13:07:05.000Z",
+        "description": "no one special just a loser.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vvectorx3.straw.page",
+                "end": 23,
+                "expanded_url": "https://vvectorx3.straw.page",
+                "start": 0,
+                "url": "https://t.co/Cq3vD26zQI"
+              }
+            ]
+          }
+        },
+        "id": "2035342407777263616",
+        "is_identity_verified": false,
+        "location": "ill die alone with my xanns",
+        "most_recent_tweet_id": "2110119408559431740",
+        "name": "bv3ctor ★",
+        "pinned_tweet_id": "2108654921956340196",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2035342407777263616/1789126602",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090980111365320704/b0Zquop3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1028,
+          "following_count": 482,
+          "like_count": 24567,
+          "listed_count": 15,
+          "media_count": 424,
+          "tweet_count": 8169
+        },
+        "url": "https://t.co/Cq3vD26zQI",
+        "username": "bvectorx3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

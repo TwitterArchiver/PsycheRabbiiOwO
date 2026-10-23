@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2110545317771055218",
+    "created_at": "2026-10-15T01:36:30.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T02:36:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110545317771055218"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2092256071478046720",
+          "start": 3,
+          "username": "gaolingnvwang"
+        },
+        {
+          "end": 26,
+          "id": "158639577",
+          "start": 19,
+          "username": "kkymco"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110545317771055218",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110349855390617788",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gaolingnvwang: @kkymco 会呀，但是异性恋就不会，异性恋随便约都行，同性恋会产生但是异性恋不会呀"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2110545317771055218",
+        "created_at": "2026-10-15T01:36:30.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T02:36:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110545317771055218"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2092256071478046720",
+              "start": 3,
+              "username": "gaolingnvwang"
+            },
+            {
+              "end": 26,
+              "id": "158639577",
+              "start": 19,
+              "username": "kkymco"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110545317771055218",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110349855390617788",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gaolingnvwang: @kkymco 会呀，但是异性恋就不会，异性恋随便约都行，同性恋会产生但是异性恋不会呀"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092256071478046720",
+        "conversation_id": "2110316974349967549",
+        "created_at": "2026-10-14T12:39:48.000Z",
+        "display_text_range": [
+          8,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T13:39:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110349855390617788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "158639577",
+              "start": 0,
+              "username": "kkymco"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110349855390617788",
+        "in_reply_to_user_id": "158639577",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 292006,
+          "like_count": 438,
+          "quote_count": 1,
+          "reply_count": 46,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110316974349967549",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kkymco 会呀，但是异性恋就不会，异性恋随便约都行，同性恋会产生但是异性恋不会呀"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 52,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 29,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2110545317771055218",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1511,
+          "following_count": 1887,
+          "like_count": 23866,
+          "listed_count": 1,
+          "media_count": 449,
+          "tweet_count": 3831
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-25T14:22:55.000Z",
+        "description": "",
+        "id": "2092256071478046720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110349855390617788",
+        "name": "gao ling",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 472,
+          "like_count": 219,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 2
+        },
+        "url": "",
+        "username": "gaolingnvwang",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-23T06:12:53.000Z",
+        "description": "我也曾如，你般天真",
+        "id": "158639577",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110523594816324081",
+        "name": "K.K",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/158639577/1632699941",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1639483075121004545/U2hHrmS1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26997,
+          "following_count": 320,
+          "like_count": 182,
+          "listed_count": 142,
+          "media_count": 13594,
+          "tweet_count": 87091
+        },
+        "url": "",
+        "username": "kkymco",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
