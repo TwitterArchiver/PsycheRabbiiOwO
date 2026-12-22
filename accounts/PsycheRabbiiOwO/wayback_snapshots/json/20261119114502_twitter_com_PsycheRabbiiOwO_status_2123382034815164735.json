@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123382023146684416"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2123382034815164735",
+    "created_at": "2026-11-19T11:45:02.000Z",
+    "display_text_range": [
+      0,
+      119
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T12:45:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123382034815164735"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/XvNklCH8Iz",
+          "end": 143,
+          "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2123382034815164735/photo/1",
+          "media_key": "3_2123382023146684416",
+          "start": 120,
+          "url": "https://t.co/XvNklCH8Iz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123382034815164735",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123382023146684416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好想做vfs啊😭\n\n基频240hz才能听上去和心音一致\n\n现在F0最高只能220，稳定是200hz，可能这就是极限吧，认命了呢\n\n勉强能把元音说好了，但连续说话还是很怪\n\n那几块肌肉好难控制。。。\n\nvoicetool这个测试当个安慰了吧 https://t.co/XvNklCH8Iz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2123382023146684416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXfEsywbwAAXtf1.jpg",
+        "width": 1142
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123382023146684416"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2123382034815164735",
+        "created_at": "2026-11-19T11:45:02.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T12:45:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123382034815164735"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XvNklCH8Iz",
+              "end": 143,
+              "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2123382034815164735/photo/1",
+              "media_key": "3_2123382023146684416",
+              "start": 120,
+              "url": "https://t.co/XvNklCH8Iz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123382034815164735",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123382023146684416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好想做vfs啊😭\n\n基频240hz才能听上去和心音一致\n\n现在F0最高只能220，稳定是200hz，可能这就是极限吧，认命了呢\n\n勉强能把元音说好了，但连续说话还是很怪\n\n那几块肌肉好难控制。。。\n\nvoicetool这个测试当个安慰了吧 https://t.co/XvNklCH8Iz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2123382034815164735",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1559,
+          "following_count": 1944,
+          "like_count": 24635,
+          "listed_count": 1,
+          "media_count": 471,
+          "tweet_count": 4007
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

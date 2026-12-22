@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126357993658691753",
+    "created_at": "2026-11-28T05:57:18.000Z",
+    "display_text_range": [
+      7,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:57:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126556017995690372"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "830659836924694528",
+          "start": 0,
+          "username": "03s6d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126556017995690372",
+    "in_reply_to_user_id": "830659836924694528",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126555604278018248",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@03s6d 加油哦加油"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126357993658691753",
+        "created_at": "2026-11-28T05:57:18.000Z",
+        "display_text_range": [
+          7,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126556017995690372"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "830659836924694528",
+              "start": 0,
+              "username": "03s6d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126556017995690372",
+        "in_reply_to_user_id": "830659836924694528",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126555604278018248",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@03s6d 加油哦加油"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "830659836924694528",
+        "conversation_id": "2126357993658691753",
+        "created_at": "2026-11-28T05:55:40.000Z",
+        "display_text_range": [
+          17,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:55:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126555604278018248"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1768935696646238208",
+              "start": 0,
+              "username": "PsycheRabbiiOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126555604278018248",
+        "in_reply_to_user_id": "1768935696646238208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126537516354588917",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@PsycheRabbiiOwO 恩恩 如果真的要做会先搞一个试点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126556017995690372",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1582,
+          "following_count": 2029,
+          "like_count": 25270,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4110
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-02-12T06:08:32.000Z",
+        "description": "aka我脑子有病让让我吧",
+        "id": "830659836924694528",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126555975079657714",
+        "name": "鲨鲨鲨鲨鲨鲨",
+        "pinned_tweet_id": "2052774956845723871",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125925068245172224/NETRdpAr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1013,
+          "following_count": 2621,
+          "like_count": 14190,
+          "listed_count": 10,
+          "media_count": 94,
+          "tweet_count": 2065
+        },
+        "url": "",
+        "username": "03s6d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

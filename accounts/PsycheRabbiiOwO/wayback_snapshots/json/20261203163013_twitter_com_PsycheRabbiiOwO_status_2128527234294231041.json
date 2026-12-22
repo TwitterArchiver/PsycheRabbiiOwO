@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2128527234294231041",
+    "created_at": "2026-12-03T16:30:13.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:30:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128527234294231041"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1585145286598483968",
+          "start": 3,
+          "username": "lianyiganyu"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/kKK0uyqM0",
+          "end": 139,
+          "start": 117,
+          "url": "https://t.co/kKK0uyqM0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128527234294231041",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128520487814963329",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lianyiganyu: 王安黛近期开始提供陪聊（咨询）服务，如果您有向她预约的需求，可以直接添加她的QQ823149315和微信a823149315\n\n同时除此之外，您也可以联系由武汉公益组织提供的性少数友好心理咨询服务\n\nhttps://t.co/kKK0uyqM0…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2128527234294231041",
+        "created_at": "2026-12-03T16:30:13.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:30:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128527234294231041"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1585145286598483968",
+              "start": 3,
+              "username": "lianyiganyu"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/kKK0uyqM0",
+              "end": 139,
+              "start": 117,
+              "url": "https://t.co/kKK0uyqM0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128527234294231041",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128520487814963329",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lianyiganyu: 王安黛近期开始提供陪聊（咨询）服务，如果您有向她预约的需求，可以直接添加她的QQ823149315和微信a823149315\n\n同时除此之外，您也可以联系由武汉公益组织提供的性少数友好心理咨询服务\n\nhttps://t.co/kKK0uyqM0…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1585145286598483968",
+        "conversation_id": "2128520487814963329",
+        "created_at": "2026-12-03T16:03:24.000Z",
+        "display_text_range": [
+          0,
+          123
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:03:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128520487814963329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "mp.weixin.qq.com/s/yOznMEKcBo9K…",
+              "end": 123,
+              "expanded_url": "https://mp.weixin.qq.com/s/yOznMEKcBo9KkWqwpVg_4g",
+              "start": 100,
+              "unwound_url": "https://mp.weixin.qq.com/mp/wappoc_appmsgcaptcha?poc_token=HMGSEWujxeDy7Yw37VA-JzWkpdk_vKOjVmHQvnLq&target_url=https%3A%2F%2Fmp.weixin.qq.com%2Fs%2FyOznMEKcBo9KkWqwpVg_4g",
+              "url": "https://t.co/kKK0uyqM0Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128520487814963329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "mp.weixin.qq.com/s/yOznMEKcBo9K…",
+                "end": 123,
+                "expanded_url": "https://mp.weixin.qq.com/s/yOznMEKcBo9KkWqwpVg_4g",
+                "start": 100,
+                "url": "https://t.co/KCtu5RTnkX"
+              }
+            ]
+          },
+          "text": "王安黛近期开始提供陪聊（咨询）服务，如果您有向她预约的需求，可以直接添加她的QQ823149315和微信a823149315\n\n同时除此之外，您也可以联系由武汉公益组织提供的性少数友好心理咨询服务\n\nhttps://t.co/KCtu5RTnkX\n\n王安黛是一位跨性别女性。以社会工作背景参与心理支持、危机干预和青少年相关工作的实践者。\n\n教育与资质：社会工作专业本科毕业，持有中级社会工作师证书，有约4年机构社工经验，曾担任机构司法社工项目主管。\n\n专业实践：自2017年左右开始参与自杀干预工作，为有需要的人提供心理咨询、信息咨询、资源链接、陪聊及危机干预服务。在成都期间（约至2023年），她在社工机构和司法相关机构工作，期间为青少年提供心理咨询，据相关描述获得不少正面反馈。她还参与过志愿者培训、督导和精神状态监测等工作。\n\n曾经长期参加高强度危机干预工作和相关工作的督导，她在社群中也有较深的跨性别相关经历与观察。\n\n她的工作更偏向社会工作框架下的心理支持与危机介入，而非严格的长程心理治疗或特定流派（如精神分析、认知行为）的系统临床咨询。\n\n找她做心理咨询的潜在优势：\n\n如果匹配特定需求，可能有以下优势：\n生活经验与共情能力：作为跨性别者且有过自身心理健康挑战的经历，她可能对性别认同、性少数群体、边缘化处境、自我认同探索等问题有更直接的理解和包容性。\n\n危机干预与青少年相关经验：在自杀预防、危机介入和青少年心理支持方面有实际操作经验，对于处于急性情绪危机、需要资源链接或短期情绪支持的来访者，可能更熟悉实务操作。\n\n社会工作视角：除了谈话支持，还可能更注重资源对接、实际问题解决和整体生活处境改善，而不仅仅是情绪疏导。\n\n边缘群体友好：对跨性别、青少年、司法/机构相关背景的人群可能更有亲和力。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 403,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "王安黛近期开始提供陪聊（咨询）服务，如果您有向她预约的需求，可以直接添加她的QQ823149315和微信a823149315\n\n同时除此之外，您也可以联系由武汉公益组织提供的性少数友好心理咨询服务\n\nhttps://t.co/kKK0uyqM0Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2128527234294231041",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1608,
+          "following_count": 2066,
+          "like_count": 25840,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4188
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-10-26T05:44:48.000Z",
+        "description": "本号为多人操作账号｜自杀报警求助、救助合作、提供资源（如工作岗位、住处)，申请成为危机干预志愿者（需要相关专业或经历，若无，可先看《助人技术》等书籍），可直接私信本号，或私信小组telegram账号https://t.co/qgwRSeN56m｜小组telegram频道https://t.co/BKQPZ0tsSi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/lianyiganyu",
+                "end": 122,
+                "expanded_url": "http://t.me/lianyiganyu",
+                "start": 99,
+                "url": "https://t.co/qgwRSeN56m"
+              },
+              {
+                "display_url": "t.me/lianyixiaozu",
+                "end": 158,
+                "expanded_url": "https://t.me/lianyixiaozu",
+                "start": 135,
+                "url": "https://t.co/BKQPZ0tsSi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "zhuanlan.zhihu.com/p/12543045359?…",
+                "end": 23,
+                "expanded_url": "https://zhuanlan.zhihu.com/p/12543045359?utm_psn=1855828674772881408",
+                "start": 0,
+                "url": "https://t.co/zkUVQf7Yqi"
+              }
+            ]
+          }
+        },
+        "id": "1585145286598483968",
+        "is_identity_verified": true,
+        "location": "武汉",
+        "most_recent_tweet_id": "2128520650268844206",
+        "name": "涟漪危机干预小组",
+        "pinned_tweet_id": "1883892557207470495",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1732688890908307456/9XC7jh08_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4775,
+          "following_count": 6,
+          "like_count": 116,
+          "listed_count": 5,
+          "media_count": 40,
+          "tweet_count": 327
+        },
+        "url": "https://t.co/zkUVQf7Yqi",
+        "username": "lianyiganyu",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

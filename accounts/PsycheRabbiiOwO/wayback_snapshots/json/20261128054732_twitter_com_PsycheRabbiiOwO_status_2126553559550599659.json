@@ -1,0 +1,297 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2126335991267172352"
+      ],
+      "media_source_tweet_id": [
+        "2126336016739135526"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126553559550599659",
+    "created_at": "2026-11-28T05:47:32.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:47:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126553559550599659"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "156741162",
+          "start": 3,
+          "username": "handz18"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cSixj9MDbz",
+          "end": 45,
+          "expanded_url": "https://x.com/handz18/status/2126336016739135526/photo/1",
+          "media_key": "16_2126335991267172352",
+          "start": 22,
+          "url": "https://t.co/cSixj9MDbz"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126553559550599659",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2126335991267172352"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 55
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126336016739135526",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @handz18: 晚安各位，睡觉了 https://t.co/cSixj9MDbz"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 240,
+        "media_key": "16_2126335991267172352",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HYJDUXiboAA_lo2.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HYJDUXiboAA_lo2.mp4"
+          }
+        ],
+        "width": 264
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2126335991267172352"
+          ],
+          "media_source_tweet_id": [
+            "2126336016739135526"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126553559550599659",
+        "created_at": "2026-11-28T05:47:32.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:47:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126553559550599659"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "156741162",
+              "start": 3,
+              "username": "handz18"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cSixj9MDbz",
+              "end": 45,
+              "expanded_url": "https://x.com/handz18/status/2126336016739135526/photo/1",
+              "media_key": "16_2126335991267172352",
+              "start": 22,
+              "url": "https://t.co/cSixj9MDbz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126553559550599659",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2126335991267172352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 55
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126336016739135526",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @handz18: 晚安各位，睡觉了 https://t.co/cSixj9MDbz"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2126335991267172352"
+          ]
+        },
+        "author_id": "156741162",
+        "conversation_id": "2126336016739135526",
+        "created_at": "2026-11-27T15:23:06.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T16:23:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126336016739135526"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cSixj9MDbz",
+              "end": 32,
+              "expanded_url": "https://x.com/handz18/status/2126336016739135526/photo/1",
+              "media_key": "16_2126335991267172352",
+              "start": 9,
+              "url": "https://t.co/cSixj9MDbz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126336016739135526",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2126335991267172352"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 178,
+          "impression_count": 77885,
+          "like_count": 1706,
+          "quote_count": 0,
+          "reply_count": 37,
+          "retweet_count": 55
+        },
+        "reply_settings": "everyone",
+        "text": "晚安各位，睡觉了 https://t.co/cSixj9MDbz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126553559550599659",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1582,
+          "following_count": 2029,
+          "like_count": 25269,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4109
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-06-17T19:46:52.000Z",
+        "description": "分享有趣的事情和GIF\n努力学AI的小白\n谢谢彦祖亦菲关注，一起网上冲浪 🌊\n超级喜欢奶蛙",
+        "id": "156741162",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2126543408739348554",
+        "name": "小白 2.0 💚OKX",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/156741162/1788486624",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2095690643175866368/pBwFrIPs_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10702,
+          "following_count": 4304,
+          "like_count": 45374,
+          "listed_count": 41,
+          "media_count": 3156,
+          "tweet_count": 46116
+        },
+        "url": "",
+        "username": "handz18",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

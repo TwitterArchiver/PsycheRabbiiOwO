@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2122225657283535320",
+    "created_at": "2026-11-16T07:10:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:10:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122225657283535320"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1938921175918485504",
+          "start": 3,
+          "username": "DUBIANCHEOVO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122225657283535320",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 633
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121525192933732701",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @DUBIANCHEOVO: 远离吃狗肉的地方，远离恐同的地方、远离低分录取的地方、远离催婚的地方、远离允许随地吐痰的地方、远离性别比异常的地方，远离宠物被投毒无法维权的地方，远离小孩被教着说“动的是 gay的地方””，远离没有双休的地方，远离加班没有加班费的地方，远离虐…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2122225657283535320",
+        "created_at": "2026-11-16T07:10:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:10:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122225657283535320"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1938921175918485504",
+              "start": 3,
+              "username": "DUBIANCHEOVO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122225657283535320",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 633
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121525192933732701",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @DUBIANCHEOVO: 远离吃狗肉的地方，远离恐同的地方、远离低分录取的地方、远离催婚的地方、远离允许随地吐痰的地方、远离性别比异常的地方，远离宠物被投毒无法维权的地方，远离小孩被教着说“动的是 gay的地方””，远离没有双休的地方，远离加班没有加班费的地方，远离虐…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1938921175918485504",
+        "conversation_id": "2121525192933732701",
+        "created_at": "2026-11-14T08:46:36.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T09:46:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121525192933732701"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121525192933732701",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 263,
+          "impression_count": 167971,
+          "like_count": 9015,
+          "quote_count": 36,
+          "reply_count": 208,
+          "retweet_count": 633
+        },
+        "reply_settings": "everyone",
+        "text": "远离吃狗肉的地方，远离恐同的地方、远离低分录取的地方、远离催婚的地方、远离允许随地吐痰的地方、远离性别比异常的地方，远离宠物被投毒无法维权的地方，远离小孩被教着说“动的是 gay的地方””，远离没有双休的地方，远离加班没有加班费的地方，远离虐猫成为时尚的地方。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2122225657283535320",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 1937,
+          "like_count": 24500,
+          "listed_count": 1,
+          "media_count": 469,
+          "tweet_count": 3996
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-28T11:23:38.000Z",
+        "description": "05艺术生 crypto  现象分析 深度思考 润学",
+        "id": "1938921175918485504",
+        "is_identity_verified": false,
+        "location": "Norway",
+        "most_recent_tweet_id": "2122223958993076480",
+        "name": "我需要一张绿卡",
+        "pinned_tweet_id": "2111730272811262042",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1938921175918485504/1776778645",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1938921272978624512/kd5q0-B6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11753,
+          "following_count": 847,
+          "like_count": 4417,
+          "listed_count": 15,
+          "media_count": 327,
+          "tweet_count": 5143
+        },
+        "url": "",
+        "username": "DUBIANCHEOVO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

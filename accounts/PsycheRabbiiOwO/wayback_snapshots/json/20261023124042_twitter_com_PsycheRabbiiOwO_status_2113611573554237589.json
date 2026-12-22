@@ -1,0 +1,323 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2113462358467309904",
+    "created_at": "2026-10-23T12:40:42.000Z",
+    "display_text_range": [
+      26,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T13:40:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113611573554237589"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1776989769018613760",
+          "start": 0,
+          "username": "liuf6221"
+        },
+        {
+          "end": 25,
+          "id": "1768834576133107712",
+          "start": 10,
+          "username": "ZGTSSHZYWS2012"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113611573554237589",
+    "in_reply_to_user_id": "1776989769018613760",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113486046830948755",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@liuf6221 @ZGTSSHZYWS2012 ✍✍✍✍\n口交打…机吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 911,
+        "media_key": "3_2113486040388468736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVScWyMaAAApVx4.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2113462358467309904",
+        "created_at": "2026-10-23T12:40:42.000Z",
+        "display_text_range": [
+          26,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:40:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113611573554237589"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1776989769018613760",
+              "start": 0,
+              "username": "liuf6221"
+            },
+            {
+              "end": 25,
+              "id": "1768834576133107712",
+              "start": 10,
+              "username": "ZGTSSHZYWS2012"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113611573554237589",
+        "in_reply_to_user_id": "1776989769018613760",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113486046830948755",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@liuf6221 @ZGTSSHZYWS2012 ✍✍✍✍\n口交打…机吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113486040388468736"
+          ]
+        },
+        "author_id": "1776989769018613760",
+        "conversation_id": "2113462358467309904",
+        "created_at": "2026-10-23T04:21:54.000Z",
+        "display_text_range": [
+          16,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T05:21:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113486046830948755"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1768834576133107712",
+              "start": 0,
+              "username": "ZGTSSHZYWS2012"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7MzVPg2hqj",
+              "end": 50,
+              "expanded_url": "https://x.com/liuf6221/status/2113486046830948755/photo/1",
+              "media_key": "3_2113486040388468736",
+              "start": 27,
+              "url": "https://t.co/7MzVPg2hqj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113486046830948755",
+        "in_reply_to_user_id": "1768834576133107712",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113486040388468736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5828,
+          "like_count": 76,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113462358467309904",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ZGTSSHZYWS2012 没活了，去咬打火机吧 https://t.co/7MzVPg2hqj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2113611573554237589",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1531,
+          "following_count": 1906,
+          "like_count": 24203,
+          "listed_count": 1,
+          "media_count": 469,
+          "tweet_count": 3945
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-07T15:06:05.000Z",
+        "description": "混沌神选，支持中国共产党，喜欢社会主义、社达主义、黑暗启蒙、伊朗革命卫队和男娘",
+        "id": "1776989769018613760",
+        "is_identity_verified": false,
+        "location": "🇨🇳",
+        "most_recent_tweet_id": "2113599354833608758",
+        "name": "🛰Cπyτнηk卫星🇨🇳",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1776989769018613760/1791968626",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112534730474508289/zXKrkTCQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 65,
+          "like_count": 3046,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 897
+        },
+        "url": "",
+        "username": "liuf6221",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T03:00:09.000Z",
+        "description": "了解支持拥护｜🍬09无证含糖｜家长不管党｜裸身高192cm｜🍥GAHT：2026.8.8｜INTJ-A/J｜是个mtf/x｜泛性恋｜常驻陕西西安｜喜欢集卡｜喜欢做饭｜乐子人一个\n爱人&妹妹：@momolovealcohol",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 95,
+                "username": "momolovealcohol"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "cpc.people.com.cn",
+                "end": 23,
+                "expanded_url": "http://cpc.people.com.cn/",
+                "start": 0,
+                "url": "https://t.co/sZnCpCR4bN"
+              }
+            ]
+          }
+        },
+        "id": "1768834576133107712",
+        "is_identity_verified": false,
+        "location": "Pyongyang Juche Idea Tower",
+        "most_recent_tweet_id": "2113548896886722879",
+        "name": "花吟FREE🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102508092470808818",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768834576133107712/1791180108",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100061816823144448/GHVYlKzh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 735,
+          "following_count": 963,
+          "like_count": 2395,
+          "listed_count": 1,
+          "media_count": 41,
+          "tweet_count": 366
+        },
+        "url": "https://t.co/sZnCpCR4bN",
+        "username": "ZGTSSHZYWS2012",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

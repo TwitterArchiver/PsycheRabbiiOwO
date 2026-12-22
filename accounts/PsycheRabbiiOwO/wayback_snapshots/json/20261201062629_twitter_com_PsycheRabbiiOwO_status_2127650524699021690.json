@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127367259110998016"
+      ],
+      "media_source_tweet_id": [
+        "2127367267281416477"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2127650524699021690",
+    "created_at": "2026-12-01T06:26:29.000Z",
+    "display_text_range": [
+      0,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T07:26:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127650524699021690"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1848682848162877444",
+          "start": 3,
+          "username": "CUAFYC9I8Q63509"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/h3jIBxQAq5",
+          "end": 62,
+          "expanded_url": "https://x.com/CUAFYC9I8Q63509/status/2127367267281416477/photo/1",
+          "media_key": "3_2127367259110998016",
+          "start": 39,
+          "url": "https://t.co/h3jIBxQAq5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127650524699021690",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127367259110998016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 423
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127367267281416477",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CUAFYC9I8Q63509: 当我不小心对别人说了太多自己的事： https://t.co/h3jIBxQAq5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 896,
+        "media_key": "3_2127367259110998016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYXtQDobgAAIgVG.jpg",
+        "width": 1152
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127367259110998016"
+          ],
+          "media_source_tweet_id": [
+            "2127367267281416477"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2127650524699021690",
+        "created_at": "2026-12-01T06:26:29.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T07:26:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127650524699021690"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1848682848162877444",
+              "start": 3,
+              "username": "CUAFYC9I8Q63509"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/h3jIBxQAq5",
+              "end": 62,
+              "expanded_url": "https://x.com/CUAFYC9I8Q63509/status/2127367267281416477/photo/1",
+              "media_key": "3_2127367259110998016",
+              "start": 39,
+              "url": "https://t.co/h3jIBxQAq5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127650524699021690",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127367259110998016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 423
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127367267281416477",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CUAFYC9I8Q63509: 当我不小心对别人说了太多自己的事： https://t.co/h3jIBxQAq5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127367259110998016"
+          ]
+        },
+        "author_id": "1848682848162877444",
+        "conversation_id": "2127367267281416477",
+        "created_at": "2026-11-30T11:40:55.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T12:40:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127367267281416477"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/h3jIBxQAq5",
+              "end": 41,
+              "expanded_url": "https://x.com/CUAFYC9I8Q63509/status/2127367267281416477/photo/1",
+              "media_key": "3_2127367259110998016",
+              "start": 18,
+              "url": "https://t.co/h3jIBxQAq5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127367267281416477",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127367259110998016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 35746,
+          "like_count": 2750,
+          "quote_count": 14,
+          "reply_count": 45,
+          "retweet_count": 423
+        },
+        "reply_settings": "everyone",
+        "text": "当我不小心对别人说了太多自己的事： https://t.co/h3jIBxQAq5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2127650524699021690",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1593,
+          "following_count": 2049,
+          "like_count": 25690,
+          "listed_count": 1,
+          "media_count": 477,
+          "tweet_count": 4146
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-22T11:08:44.000Z",
+        "description": "这个人很懒，什么都没有留下。",
+        "id": "1848682848162877444",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127650251666489713",
+        "name": "脾气很坏的女的",
+        "pinned_tweet_id": "2127367267281416477",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1848682848162877444/1791308293",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109838866383613952/rKR63Jk-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4852,
+          "following_count": 4769,
+          "like_count": 9077,
+          "listed_count": 0,
+          "media_count": 580,
+          "tweet_count": 32454
+        },
+        "url": "",
+        "username": "CUAFYC9I8Q63509",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

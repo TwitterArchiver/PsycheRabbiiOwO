@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126577492085670205",
+    "created_at": "2026-11-28T11:40:38.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T12:40:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126642421199200362"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1228406233738072064",
+          "start": 0,
+          "username": "AR10545614"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126642421199200362",
+    "in_reply_to_user_id": "1228406233738072064",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126577492085670205",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AR10545614 就不能没有👑吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126577492085670205",
+        "created_at": "2026-11-28T11:40:38.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:40:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126642421199200362"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1228406233738072064",
+              "start": 0,
+              "username": "AR10545614"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126642421199200362",
+        "in_reply_to_user_id": "1228406233738072064",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126577492085670205",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AR10545614 就不能没有👑吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1228406233738072064",
+        "conversation_id": "2126577492085670205",
+        "created_at": "2026-11-28T07:22:38.000Z",
+        "display_text_range": [
+          0,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:22:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126577492085670205"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126577492085670205",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1107,
+          "like_count": 33,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "amber其实蛮正常的我觉得　建议下一任跨圈👑还是amber    对有血有肉有缺点的普通人进行批判，反而对冠冕堂皇的立完美人设牌坊的形象产生迷恋，你国几千年了从王安石开始就是这么爱被骗啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126642421199200362",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1582,
+          "following_count": 2028,
+          "like_count": 25311,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4115
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-02-14T19:50:51.000Z",
+        "description": "常驻东京/广州/上海-マイメロ爱好者-地雷系女子-ガンダム囤积-Nゲージ電車-ネコ娘\n\n这是我的东西@IzayoiRin16",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 62,
+                "start": 50,
+                "username": "IzayoiRin16"
+              }
+            ]
+          }
+        },
+        "id": "1228406233738072064",
+        "is_identity_verified": false,
+        "location": "500m",
+        "most_recent_tweet_id": "2126640935392153628",
+        "name": "カッヤ𐙚⋆°. ˖˚.",
+        "pinned_tweet_id": "2059016660129022298",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1228406233738072064/1783679464",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092349215028785152/urcCpBf__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1074,
+          "following_count": 975,
+          "like_count": 435,
+          "listed_count": 6,
+          "media_count": 269,
+          "tweet_count": 1062
+        },
+        "url": "",
+        "username": "AR10545614",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

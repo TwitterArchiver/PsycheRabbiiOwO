@@ -1,0 +1,393 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126516105795813376"
+      ],
+      "media_source_tweet_id": [
+        "2126516934879723523"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126575633254002997",
+    "created_at": "2026-11-28T07:15:15.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T08:15:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126575633254002997"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1978352432301387776",
+          "start": 3,
+          "username": "zhngjing322708"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6PUyOm3Eze",
+          "end": 106,
+          "expanded_url": "https://x.com/zhngjing322708/status/2126516934879723523/photo/1",
+          "media_key": "3_2126516105795813376",
+          "start": 83,
+          "url": "https://t.co/6PUyOm3Eze"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126575633254002997",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126516105795813376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126516934879723523",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @zhngjing322708: 中國扶貧人員被清退斷醫保，希望大家能夠聲援一下，目前仍在維權中，更多證據可以看這位同志的主頁\nb站UID:438788186 https://t.co/6PUyOm3Eze"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1308,
+        "media_key": "3_2126516105795813376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLnIacbQAAHzDp.jpg",
+        "width": 1272
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126516104587866112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLnIV8bcAAE2WR.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126516104583671808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLnIV7bcAAKuHy.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126516104579399681",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLnIV6aQAEG8Q2.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126516104571006976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYLnIV4aMAA2ixh.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126516105795813376"
+          ],
+          "media_source_tweet_id": [
+            "2126516934879723523"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126575633254002997",
+        "created_at": "2026-11-28T07:15:15.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:15:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126575633254002997"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1978352432301387776",
+              "start": 3,
+              "username": "zhngjing322708"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6PUyOm3Eze",
+              "end": 106,
+              "expanded_url": "https://x.com/zhngjing322708/status/2126516934879723523/photo/1",
+              "media_key": "3_2126516105795813376",
+              "start": 83,
+              "url": "https://t.co/6PUyOm3Eze"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126575633254002997",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126516105795813376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126516934879723523",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @zhngjing322708: 中國扶貧人員被清退斷醫保，希望大家能夠聲援一下，目前仍在維權中，更多證據可以看這位同志的主頁\nb站UID:438788186 https://t.co/6PUyOm3Eze"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126516105795813376",
+            "3_2126516104587866112",
+            "3_2126516104583671808",
+            "3_2126516104579399681",
+            "3_2126516104571006976"
+          ]
+        },
+        "author_id": "1978352432301387776",
+        "conversation_id": "2126516934879723523",
+        "created_at": "2026-11-28T03:22:00.000Z",
+        "display_text_range": [
+          0,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126516934879723523"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6PUyOm3Eze",
+              "end": 86,
+              "expanded_url": "https://x.com/zhngjing322708/status/2126516934879723523/photo/1",
+              "media_key": "3_2126516105795813376",
+              "start": 63,
+              "url": "https://t.co/6PUyOm3Eze"
+            },
+            {
+              "display_url": "pic.x.com/6PUyOm3Eze",
+              "end": 86,
+              "expanded_url": "https://x.com/zhngjing322708/status/2126516934879723523/photo/2",
+              "media_key": "3_2126516104587866112",
+              "start": 63,
+              "url": "https://t.co/6PUyOm3Eze"
+            },
+            {
+              "display_url": "pic.x.com/6PUyOm3Eze",
+              "end": 86,
+              "expanded_url": "https://x.com/zhngjing322708/status/2126516934879723523/photo/3",
+              "media_key": "3_2126516104583671808",
+              "start": 63,
+              "url": "https://t.co/6PUyOm3Eze"
+            },
+            {
+              "display_url": "pic.x.com/6PUyOm3Eze",
+              "end": 86,
+              "expanded_url": "https://x.com/zhngjing322708/status/2126516934879723523/photo/4",
+              "media_key": "3_2126516104579399681",
+              "start": 63,
+              "url": "https://t.co/6PUyOm3Eze"
+            },
+            {
+              "display_url": "pic.x.com/6PUyOm3Eze",
+              "end": 86,
+              "expanded_url": "https://x.com/zhngjing322708/status/2126516934879723523/photo/5",
+              "media_key": "3_2126516104571006976",
+              "start": 63,
+              "url": "https://t.co/6PUyOm3Eze"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126516934879723523",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126516105795813376"
+          },
+          {
+            "media_key": "3_2126516104587866112"
+          },
+          {
+            "media_key": "3_2126516104583671808"
+          },
+          {
+            "media_key": "3_2126516104579399681"
+          },
+          {
+            "media_key": "3_2126516104571006976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 2328,
+          "like_count": 80,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "中國扶貧人員被清退斷醫保，希望大家能夠聲援一下，目前仍在維權中，更多證據可以看這位同志的主頁\nb站UID:438788186 https://t.co/6PUyOm3Eze"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126575633254002997",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1582,
+          "following_count": 2029,
+          "like_count": 25292,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4112
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-15T06:49:29.000Z",
+        "description": "「好吧，女士們先生們，你們想知道無產階級專政是什麼樣子嗎？請看巴黎公社。這就是無產階級專政。」\n中國新左派|自由意志社會主義|盧森堡主義|委員會共產主義|馬克思主義女性主義|Liberté· Égalité· Fraternité🇫🇷|小王夢女|妹妹@qtbrmdh19120101",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 141,
+                "start": 125,
+                "username": "qtbrmdh19120101"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "marxists.org/chinese/",
+                "end": 23,
+                "expanded_url": "https://www.marxists.org/chinese/",
+                "start": 0,
+                "url": "https://t.co/RrkdtxiAJh"
+              }
+            ]
+          }
+        },
+        "id": "1978352432301387776",
+        "is_identity_verified": false,
+        "location": "社會主義國際·中華自由社會主義共和國",
+        "most_recent_tweet_id": "2126523905200586972",
+        "name": "Logik☭❂🇹🇼🇨🇵🇩🇪",
+        "pinned_tweet_id": "2114173791819718837",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1978352432301387776/1764330817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102669272820723712/x3qAJsIb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1971,
+          "following_count": 391,
+          "like_count": 22490,
+          "listed_count": 6,
+          "media_count": 2662,
+          "tweet_count": 8563
+        },
+        "url": "https://t.co/RrkdtxiAJh",
+        "username": "zhngjing322708",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

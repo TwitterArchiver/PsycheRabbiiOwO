@@ -1,0 +1,291 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127483796110921728"
+      ],
+      "media_source_tweet_id": [
+        "2127483970619097291"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2127557851510099984",
+    "created_at": "2026-12-01T00:18:14.000Z",
+    "display_text_range": [
+      0,
+      137
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:18:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127557851510099984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "914028453174796293",
+          "start": 3,
+          "username": "Ajisai1207_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/mwQiopJYXs",
+          "end": 137,
+          "expanded_url": "https://x.com/Ajisai1207_/status/2127483970619097291/photo/1",
+          "media_key": "3_2127483796110921728",
+          "start": 114,
+          "url": "https://t.co/mwQiopJYXs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127557851510099984",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127483796110921728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127483970619097291",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ajisai1207_: 随鲸宝岛事件升级，跨圈核心人物面临受全面核打击的危险。为防被一网打尽，中跨中央指示立刻进行战备疏散。西欧局同志暂时锁推，北美局同志转入Troonto的地下工事，率中央机关在推特上与CIA交涉。 https://t.co/mwQiopJYXs"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 730,
+        "media_key": "3_2127483796110921728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZXPZyXUAA-hSV.png",
+        "width": 686
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127483796110921728"
+          ],
+          "media_source_tweet_id": [
+            "2127483970619097291"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2127557851510099984",
+        "created_at": "2026-12-01T00:18:14.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:18:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127557851510099984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "914028453174796293",
+              "start": 3,
+              "username": "Ajisai1207_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mwQiopJYXs",
+              "end": 137,
+              "expanded_url": "https://x.com/Ajisai1207_/status/2127483970619097291/photo/1",
+              "media_key": "3_2127483796110921728",
+              "start": 114,
+              "url": "https://t.co/mwQiopJYXs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127557851510099984",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127483796110921728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127483970619097291",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ajisai1207_: 随鲸宝岛事件升级，跨圈核心人物面临受全面核打击的危险。为防被一网打尽，中跨中央指示立刻进行战备疏散。西欧局同志暂时锁推，北美局同志转入Troonto的地下工事，率中央机关在推特上与CIA交涉。 https://t.co/mwQiopJYXs"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127483796110921728"
+          ]
+        },
+        "author_id": "914028453174796293",
+        "conversation_id": "2127483970619097291",
+        "created_at": "2026-11-30T19:24:39.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T20:24:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127483970619097291"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mwQiopJYXs",
+              "end": 120,
+              "expanded_url": "https://x.com/Ajisai1207_/status/2127483970619097291/photo/1",
+              "media_key": "3_2127483796110921728",
+              "start": 97,
+              "url": "https://t.co/mwQiopJYXs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127483970619097291",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127483796110921728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1325,
+          "like_count": 28,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "随鲸宝岛事件升级，跨圈核心人物面临受全面核打击的危险。为防被一网打尽，中跨中央指示立刻进行战备疏散。西欧局同志暂时锁推，北美局同志转入Troonto的地下工事，率中央机关在推特上与CIA交涉。 https://t.co/mwQiopJYXs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2127557851510099984",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1593,
+          "following_count": 2045,
+          "like_count": 25673,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4152
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-09-30T07:25:39.000Z",
+        "description": "Идиот",
+        "id": "914028453174796293",
+        "is_identity_verified": false,
+        "location": "地下室",
+        "most_recent_tweet_id": "2127556164153970787",
+        "name": "紫陽花開🌸",
+        "pinned_tweet_id": "1935689907256594753",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/914028453174796293/1770879656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1968809273300774912/Lvdg3qot_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1489,
+          "following_count": 1035,
+          "like_count": 19374,
+          "listed_count": 13,
+          "media_count": 859,
+          "tweet_count": 8391
+        },
+        "url": "",
+        "username": "Ajisai1207_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

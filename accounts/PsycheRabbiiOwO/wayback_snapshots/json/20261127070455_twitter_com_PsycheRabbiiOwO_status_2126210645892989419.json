@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126210645892989419",
+    "created_at": "2026-11-27T07:04:55.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T08:04:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126210645892989419"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2084320095694991361",
+          "start": 3,
+          "username": "xingzangtiaodon"
+        },
+        {
+          "end": 36,
+          "id": "2068390546192879617",
+          "start": 21,
+          "username": "TranquilityQAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126210645892989419",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126001389600227689",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xingzangtiaodon: @TranquilityQAQ 都开设心理科了，那估计也是大城市了，这些医生也算是过五关斩六将来的优绩主义者。你叫他跟你共情，这很难啊。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126210645892989419",
+        "created_at": "2026-11-27T07:04:55.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:04:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126210645892989419"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2084320095694991361",
+              "start": 3,
+              "username": "xingzangtiaodon"
+            },
+            {
+              "end": 36,
+              "id": "2068390546192879617",
+              "start": 21,
+              "username": "TranquilityQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126210645892989419",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126001389600227689",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xingzangtiaodon: @TranquilityQAQ 都开设心理科了，那估计也是大城市了，这些医生也算是过五关斩六将来的优绩主义者。你叫他跟你共情，这很难啊。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2084320095694991361",
+        "conversation_id": "2125891513028956255",
+        "created_at": "2026-11-26T17:13:25.000Z",
+        "display_text_range": [
+          16,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T18:13:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126001389600227689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2068390546192879617",
+              "start": 0,
+              "username": "TranquilityQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126001389600227689",
+        "in_reply_to_user_id": "2068390546192879617",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 30115,
+          "like_count": 721,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125891513028956255",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TranquilityQAQ 都开设心理科了，那估计也是大城市了，这些医生也算是过五关斩六将来的优绩主义者。你叫他跟你共情，这很难啊。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126210645892989419",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1573,
+          "following_count": 2014,
+          "like_count": 25048,
+          "listed_count": 1,
+          "media_count": 477,
+          "tweet_count": 4078
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-03T16:46:50.000Z",
+        "description": "还点进我主页找东西骂，你真够丢人的",
+        "id": "2084320095694991361",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126190753525461078",
+        "name": "思想随心脏跳动",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084320460116987904/zZugJ45X_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 58,
+          "following_count": 18,
+          "like_count": 90,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 1489
+        },
+        "url": "",
+        "username": "xingzangtiaodon",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T17:49:46.000Z",
+        "description": "以前是“欢迎理性友好平等交流(｡•̀ᴗ-)ok😸”\n原则上会这样，但是现在见了太多傻逼以后不想再这样了……该骂就骂回去\n润学|薄肌l英语|复利",
+        "id": "2068390546192879617",
+        "is_identity_verified": true,
+        "location": "巨婴国",
+        "most_recent_tweet_id": "2126210508479152433",
+        "name": "森屿",
+        "pinned_tweet_id": "2122647331736785205",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068390546192879617/1791220859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103188144908816384/Wcq_Y4X6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8173,
+          "following_count": 6183,
+          "like_count": 7698,
+          "listed_count": 1,
+          "media_count": 366,
+          "tweet_count": 6395
+        },
+        "url": "",
+        "username": "TranquilityQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

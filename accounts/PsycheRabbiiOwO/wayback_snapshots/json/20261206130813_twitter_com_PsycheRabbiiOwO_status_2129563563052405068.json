@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2129563563052405068",
+    "created_at": "2026-12-06T13:08:13.000Z",
+    "display_text_range": [
+      0,
+      83
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T14:08:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129563563052405068"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2006260986345558016",
+          "start": 3,
+          "username": "Lanius377"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129563563052405068",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 99
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129454292704882852",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Lanius377: 有时候我真想知道老钟集体潜意识里那股想把一个人逼死的恨劲到底是哪来的。好像大家的爱好还停在所有人热热闹闹聚集到村口看人上吊砍头那个阶段。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2129563563052405068",
+        "created_at": "2026-12-06T13:08:13.000Z",
+        "display_text_range": [
+          0,
+          83
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:08:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129563563052405068"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2006260986345558016",
+              "start": 3,
+              "username": "Lanius377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129563563052405068",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 99
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129454292704882852",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Lanius377: 有时候我真想知道老钟集体潜意识里那股想把一个人逼死的恨劲到底是哪来的。好像大家的爱好还停在所有人热热闹闹聚集到村口看人上吊砍头那个阶段。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2006260986345558016",
+        "conversation_id": "2129454292704882852",
+        "created_at": "2026-12-06T05:54:01.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T06:54:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129454292704882852"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129454292704882852",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 53636,
+          "like_count": 1874,
+          "quote_count": 19,
+          "reply_count": 30,
+          "retweet_count": 99
+        },
+        "reply_settings": "everyone",
+        "text": "有时候我真想知道老钟集体潜意识里那股想把一个人逼死的恨劲到底是哪来的。好像大家的爱好还停在所有人热热闹闹聚集到村口看人上吊砍头那个阶段。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 47,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 24,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2129563563052405068",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1614,
+          "following_count": 2083,
+          "like_count": 26093,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4222
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-31T07:08:00.000Z",
+        "description": "20% Cooler",
+        "id": "2006260986345558016",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129454292704882852",
+        "name": "Artamus_",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2006260986345558016/1794373925",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123417350695514112/678hA03F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 98,
+          "like_count": 4928,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 137
+        },
+        "url": "",
+        "username": "Lanius377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

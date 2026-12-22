@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2131264090840731893",
+    "created_at": "2026-12-11T05:45:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T06:45:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131264090840731893"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1860364666859585540",
+          "start": 3,
+          "username": "Fox11451419"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131264090840731893",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130919770480685222",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Fox11451419: 各位mtf，xnn，xyn，如果你们被赶出家门，或者是失业短时间找不到工作，面临流浪问题，或者是逃离家庭的，请立即联系我，然后尽全力对您进行帮助不收取任何费用（主要就是想能帮一个是一个，能救一个是一个，咱真的不是骗子）\n\n联系方式\n邮箱:nb1…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2131264090840731893",
+        "created_at": "2026-12-11T05:45:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T06:45:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131264090840731893"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1860364666859585540",
+              "start": 3,
+              "username": "Fox11451419"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131264090840731893",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130919770480685222",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Fox11451419: 各位mtf，xnn，xyn，如果你们被赶出家门，或者是失业短时间找不到工作，面临流浪问题，或者是逃离家庭的，请立即联系我，然后尽全力对您进行帮助不收取任何费用（主要就是想能帮一个是一个，能救一个是一个，咱真的不是骗子）\n\n联系方式\n邮箱:nb1…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1860364666859585540",
+        "conversation_id": "2130919770480685222",
+        "created_at": "2026-12-10T06:57:18.000Z",
+        "display_text_range": [
+          0,
+          162
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T07:57:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130919770480685222"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130919770480685222",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 8098,
+          "like_count": 136,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "各位mtf，xnn，xyn，如果你们被赶出家门，或者是失业短时间找不到工作，面临流浪问题，或者是逃离家庭的，请立即联系我，然后尽全力对您进行帮助不收取任何费用（主要就是想能帮一个是一个，能救一个是一个，咱真的不是骗子）\n\n联系方式\n邮箱:nb151@qq.com\nwx:wdnmdauvmujica\nQ:2856547429"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "mtf断糖ing/当推推空间/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 53,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 30,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2131264090840731893",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1616,
+          "following_count": 2104,
+          "like_count": 26362,
+          "listed_count": 1,
+          "media_count": 481,
+          "tweet_count": 4255
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-23T16:48:03.000Z",
+        "description": "生日2005.11.16 ，友跨含糖，半清水，xnnxyn可以互fo，本人非常和善的喵，喜欢一切可爱的事物，就是时不时喜欢发癫",
+        "id": "1860364666859585540",
+        "is_identity_verified": false,
+        "location": "你妈家厕所",
+        "most_recent_tweet_id": "2131262605213978796",
+        "name": "FOX 🍥",
+        "pinned_tweet_id": "2130919770480685222",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1860364666859585540/1732519738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129302489237487616/e62UwbIV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 126,
+          "following_count": 510,
+          "like_count": 38,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 106
+        },
+        "url": "",
+        "username": "Fox11451419",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

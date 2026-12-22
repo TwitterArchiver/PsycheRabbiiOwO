@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2125944639924674608",
+    "created_at": "2026-11-26T13:27:54.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T14:27:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125944639924674608"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1559445629004300290",
+          "start": 3,
+          "username": "nomi9724"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125944639924674608",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125869339903676577",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nomi9724: 查到一个概念：Identity Diffusion，感觉应翻译成同一性弥散\n\n特征：\n不知道自己究竟是怎样的人\n\n缺乏内在价值判断，易受到他人影响\n缺乏长期人生目标\n\n在不同场景下呈现截然不同的自我\n\n难以做出长期选择，倾向于回避承诺\n\n情绪上可能感…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2125944639924674608",
+        "created_at": "2026-11-26T13:27:54.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:27:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125944639924674608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1559445629004300290",
+              "start": 3,
+              "username": "nomi9724"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125944639924674608",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125869339903676577",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nomi9724: 查到一个概念：Identity Diffusion，感觉应翻译成同一性弥散\n\n特征：\n不知道自己究竟是怎样的人\n\n缺乏内在价值判断，易受到他人影响\n缺乏长期人生目标\n\n在不同场景下呈现截然不同的自我\n\n难以做出长期选择，倾向于回避承诺\n\n情绪上可能感…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1559445629004300290",
+        "conversation_id": "2125869339903676577",
+        "created_at": "2026-11-26T08:28:42.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:28:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125869339903676577"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125869339903676577",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 798,
+          "like_count": 34,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "查到一个概念：Identity Diffusion，感觉应翻译成同一性弥散\n\n特征：\n不知道自己究竟是怎样的人\n\n缺乏内在价值判断，易受到他人影响\n缺乏长期人生目标\n\n在不同场景下呈现截然不同的自我\n\n难以做出长期选择，倾向于回避承诺\n\n情绪上可能感到空虚、无意义、疏离\n\n难以将过去、现在和未来的自己联系起来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2125944639924674608",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1567,
+          "following_count": 2005,
+          "like_count": 25007,
+          "listed_count": 1,
+          "media_count": 477,
+          "tweet_count": 4071
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-08-16T07:43:26.000Z",
+        "description": "05年初丨amab丨性别成迷丨求女性称呼丨抽象含补26.11.14丨hrt纠结TV丨同一性弥散丨AuDHD丨灰浪漫丨INFJ丨不墙内不线下丨快餐化文史哲享受者丨V曲丨发送安慰和祝福的bot丨挣扎着前进丨\n\n天堂必须是倒置的\n\n匿名信箱：https://t.co/CaN9KZ9L4q\n频道↓",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nomi97241",
+                "end": 141,
+                "expanded_url": "https://ngl.link/nomi97241",
+                "start": 118,
+                "url": "https://t.co/CaN9KZ9L4q"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+hS5ZisWvZZRjM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+hS5ZisWvZZRjMmM5",
+                "start": 0,
+                "url": "https://t.co/RPhbrGWLQF"
+              }
+            ]
+          }
+        },
+        "id": "1559445629004300290",
+        "is_identity_verified": false,
+        "location": "墙内，某大学",
+        "most_recent_tweet_id": "2125878481351549257",
+        "name": "Nomi9724🏳️‍⚧️",
+        "pinned_tweet_id": "2124215359599452649",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119859624086327296/-Q6PskLd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1444,
+          "following_count": 2722,
+          "like_count": 19218,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 3384
+        },
+        "url": "https://t.co/RPhbrGWLQF",
+        "username": "nomi9724",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

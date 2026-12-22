@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126898680666185732",
+    "created_at": "2026-11-29T04:38:55.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T05:38:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126898680666185732"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1790006276162048000",
+          "start": 3,
+          "username": "iCosint"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126898680666185732",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126547773038510347",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iCosint: Bilibili 打击 bl 那不就只剩下 4i 了吗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126898680666185732",
+        "created_at": "2026-11-29T04:38:55.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T05:38:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126898680666185732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1790006276162048000",
+              "start": 3,
+              "username": "iCosint"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126898680666185732",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126547773038510347",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iCosint: Bilibili 打击 bl 那不就只剩下 4i 了吗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1790006276162048000",
+        "conversation_id": "2126547773038510347",
+        "created_at": "2026-11-28T05:24:33.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:24:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126547773038510347"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126547773038510347",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 32,
+          "impression_count": 36050,
+          "like_count": 1126,
+          "quote_count": 4,
+          "reply_count": 49,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "Bilibili 打击 bl 那不就只剩下 4i 了吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126898680666185732",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1585,
+          "following_count": 2031,
+          "like_count": 25443,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4137
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-13T13:08:58.000Z",
+        "description": "🎂 08/06\n🎮 GTAV Minecraft RFS \n💻 OIer(已退役)\n🗺️ 浙江 Native\n私信回 fo\nhttps://t.co/02QKEqY7ki\n生活号 @Triple_Catvur",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 104,
+                "start": 90,
+                "username": "Triple_Catvur"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/Arthur_Qiu",
+                "end": 85,
+                "expanded_url": "http://t.me/Arthur_Qiu",
+                "start": 62,
+                "url": "https://t.co/02QKEqY7ki"
+              }
+            ]
+          }
+        },
+        "id": "1790006276162048000",
+        "is_identity_verified": false,
+        "location": "浙江省",
+        "most_recent_tweet_id": "2126891233285218679",
+        "name": "氯化铵",
+        "pinned_tweet_id": "2124787174080152057",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1790006276162048000/1786600030",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088471262914064384/-Hi973kG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1817,
+          "following_count": 1056,
+          "like_count": 38905,
+          "listed_count": 5,
+          "media_count": 637,
+          "tweet_count": 9366
+        },
+        "url": "",
+        "username": "iCosint",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

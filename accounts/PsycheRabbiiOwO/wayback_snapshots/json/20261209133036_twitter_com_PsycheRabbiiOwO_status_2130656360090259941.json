@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2130656360090259941",
+    "created_at": "2026-12-09T13:30:36.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T14:30:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130656360090259941"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2024298952854818817",
+          "start": 3,
+          "username": "WuyuanNeko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130656360090259941",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130622430892949696",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @WuyuanNeko: 刚刚看到一个中文推，说：\n\n他们认为17岁的孩子，不够成熟，不可以决定自己要不要做手术或者吃药改变自己的性别。\n\n但当ta得了心理疾病、想要休学或者想要购买自己喜欢的东西时，ta却又被当成需要为自己负责、独立生存的成年人对待。\n\n说来说去，是这个…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2130656360090259941",
+        "created_at": "2026-12-09T13:30:36.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T14:30:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130656360090259941"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2024298952854818817",
+              "start": 3,
+              "username": "WuyuanNeko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130656360090259941",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130622430892949696",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @WuyuanNeko: 刚刚看到一个中文推，说：\n\n他们认为17岁的孩子，不够成熟，不可以决定自己要不要做手术或者吃药改变自己的性别。\n\n但当ta得了心理疾病、想要休学或者想要购买自己喜欢的东西时，ta却又被当成需要为自己负责、独立生存的成年人对待。\n\n说来说去，是这个…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2024298952854818817",
+        "conversation_id": "2130622430892949696",
+        "created_at": "2026-12-09T11:15:47.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T12:12:44.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130621662878118203",
+          "2130622430892949696"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/shangguanluan/…",
+              "end": 162,
+              "expanded_url": "https://twitter.com/shangguanluan/status/2130112850962395476",
+              "start": 139,
+              "url": "https://t.co/77WvAvML6g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130622430892949696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 365,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130112850962395476",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "刚刚看到一个中文推，说：\n\n他们认为17岁的孩子，不够成熟，不可以决定自己要不要做手术或者吃药改变自己的性别。\n\n但当ta得了心理疾病、想要休学或者想要购买自己喜欢的东西时，ta却又被当成需要为自己负责、独立生存的成年人对待。\n\n说来说去，是这个社会对待青少年的方式出了问题。 https://t.co/77WvAvML6g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "mtf断糖ing/当推推空间/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 53,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 30,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2130656360090259941",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1614,
+          "following_count": 2095,
+          "like_count": 26300,
+          "listed_count": 1,
+          "media_count": 480,
+          "tweet_count": 4249
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2026-02-19T01:44:27.000Z",
+        "description": "aka 孙悟元 | MtF，无证含糖 | 开发者，高三生，坐标长沙\n\nINFP，She/It。\n私人 @Yukizomecat\n我会一直恨平台不公的判决和举报的人......",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 51,
+                "username": "Yukizomecat"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "moonrend.dev",
+                "end": 23,
+                "expanded_url": "https://moonrend.dev",
+                "start": 0,
+                "url": "https://t.co/6JfLsn5iuH"
+              }
+            ]
+          }
+        },
+        "id": "2024298952854818817",
+        "is_identity_verified": false,
+        "location": "🌧️🌧️🌧️",
+        "most_recent_tweet_id": "2130622622048346180",
+        "name": "霜雪 悟元 🍥🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2104554815246455191",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2024298952854818817/1795443434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105261954847920128/nTgWYJqd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 380,
+          "following_count": 9,
+          "like_count": 2035,
+          "listed_count": 3,
+          "media_count": 177,
+          "tweet_count": 715
+        },
+        "url": "https://t.co/6JfLsn5iuH",
+        "username": "WuyuanNeko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

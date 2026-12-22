@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2123334088744718780",
+    "created_at": "2026-11-19T08:34:31.000Z",
+    "display_text_range": [
+      0,
+      106
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T09:34:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123334088744718780"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1197338042593185793",
+          "start": 3,
+          "username": "PiI4NITBPbFfDEO"
+        },
+        {
+          "end": 36,
+          "id": "2004111445873815552",
+          "start": 21,
+          "username": "chun_wang35417"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123334088744718780",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123303169564475415",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @PiI4NITBPbFfDEO: @chun_wang35417 中小学老师的恶我是在上大学以后才意识到的，那段时间我发现我人生的前十几年都是一场巨大的谎言：老师是傻逼，爹妈也是傻逼，小时候的朋友也是傻逼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2123334088744718780",
+        "created_at": "2026-11-19T08:34:31.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T09:34:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123334088744718780"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1197338042593185793",
+              "start": 3,
+              "username": "PiI4NITBPbFfDEO"
+            },
+            {
+              "end": 36,
+              "id": "2004111445873815552",
+              "start": 21,
+              "username": "chun_wang35417"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123334088744718780",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123303169564475415",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @PiI4NITBPbFfDEO: @chun_wang35417 中小学老师的恶我是在上大学以后才意识到的，那段时间我发现我人生的前十几年都是一场巨大的谎言：老师是傻逼，爹妈也是傻逼，小时候的朋友也是傻逼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1197338042593185793",
+        "conversation_id": "2123246976435441833",
+        "created_at": "2026-11-19T06:31:39.000Z",
+        "display_text_range": [
+          16,
+          85
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T07:31:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123303169564475415"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2004111445873815552",
+              "start": 0,
+              "username": "chun_wang35417"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123303169564475415",
+        "in_reply_to_user_id": "2004111445873815552",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1022,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123246976435441833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chun_wang35417 中小学老师的恶我是在上大学以后才意识到的，那段时间我发现我人生的前十几年都是一场巨大的谎言：老师是傻逼，爹妈也是傻逼，小时候的朋友也是傻逼"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2123334088744718780",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1559,
+          "following_count": 1944,
+          "like_count": 24627,
+          "listed_count": 1,
+          "media_count": 470,
+          "tweet_count": 4006
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-11-21T02:16:56.000Z",
+        "description": "非常欢迎和我交流👏，我很期待看到很多新点子\n做 FDE 是为了实现组织级别 harness\n自由不在理想，在当下\n过去，现在和未来是三位一体的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "hione.one",
+                "end": 23,
+                "expanded_url": "http://hione.one",
+                "start": 0,
+                "url": "https://t.co/OHCAwlZJK2"
+              }
+            ]
+          }
+        },
+        "id": "1197338042593185793",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123303169564475415",
+        "name": "黑星",
+        "pinned_tweet_id": "1328516096446533632",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1197338042593185793/1621159100",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1449784164538929158/eBmCjAx0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 242,
+          "following_count": 781,
+          "like_count": 8027,
+          "listed_count": 2,
+          "media_count": 298,
+          "tweet_count": 4339
+        },
+        "url": "https://t.co/OHCAwlZJK2",
+        "username": "PiI4NITBPbFfDEO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-25T08:46:25.000Z",
+        "description": "CS大三学生，网易有道Agent开发实习生，Codex、Hermes究极使用者，关注标普、纳指，坚持复利，分享关于AI所探索到的一切。个人230+Star Agent开源项目：https://t.co/gq6p4TE9a9",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/OWWZO/cute-age…",
+                "end": 111,
+                "expanded_url": "https://github.com/OWWZO/cute-agent",
+                "start": 88,
+                "url": "https://t.co/gq6p4TE9a9"
+              }
+            ]
+          }
+        },
+        "id": "2004111445873815552",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123332253967376691",
+        "name": "王纯纯",
+        "pinned_tweet_id": "2123246976435441833",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2004111478220365824/nD1mFqR2_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 675,
+          "following_count": 654,
+          "like_count": 489,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 851
+        },
+        "url": "",
+        "username": "chun_wang35417",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

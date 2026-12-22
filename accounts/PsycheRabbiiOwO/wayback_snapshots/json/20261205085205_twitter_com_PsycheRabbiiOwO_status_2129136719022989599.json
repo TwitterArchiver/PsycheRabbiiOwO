@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129136711276142593"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2129136719022989599",
+    "created_at": "2026-12-05T08:52:05.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T09:52:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129136719022989599"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/FRaNP7P3k1",
+          "end": 62,
+          "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2129136719022989599/photo/1",
+          "media_key": "3_2129136711276142593",
+          "start": 39,
+          "url": "https://t.co/FRaNP7P3k1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129136719022989599",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2129136711276142593"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "孩子们，你们ASD在国内处处碰壁，出国了就能受到这种优待，还不润？\n\n😄😄😄 https://t.co/FRaNP7P3k1"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2129136711276142593",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYw2junboAEzv7f.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129136711276142593"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2129136719022989599",
+        "created_at": "2026-12-05T08:52:05.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T09:52:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129136719022989599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/FRaNP7P3k1",
+              "end": 62,
+              "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2129136719022989599/photo/1",
+              "media_key": "3_2129136711276142593",
+              "start": 39,
+              "url": "https://t.co/FRaNP7P3k1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129136719022989599",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129136711276142593"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "孩子们，你们ASD在国内处处碰壁，出国了就能受到这种优待，还不润？\n\n😄😄😄 https://t.co/FRaNP7P3k1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2129136719022989599",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1611,
+          "following_count": 2079,
+          "like_count": 25997,
+          "listed_count": 1,
+          "media_count": 480,
+          "tweet_count": 4208
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

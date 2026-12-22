@@ -1,0 +1,286 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2122223671507079393",
+    "created_at": "2026-11-16T07:02:06.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T08:02:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122223671507079393"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "44186175",
+          "start": 3,
+          "username": "xiaojingcanxue"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122223671507079393",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 100
+    },
+    "referenced_tweets": [
+      {
+        "id": "1748783692183728448",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xiaojingcanxue: 一个司法鉴定呈现的社会现状：一个男跨女，从小认为自己是女孩，要求变性，因为家长不同意，社会压力很重，所以在网上自学医疗，并陆续给自己做了双侧睾丸切除术、阴茎根部切除术、大小阴唇成形术。最后手术成功，通过医疗鉴定社会性别为女性。 https…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 796,
+        "media_key": "3_1748782992905093121",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GETs3dlaQAEivCK.png",
+        "width": 655
+      },
+      {
+        "height": 767,
+        "media_key": "3_1748783077730734080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GETs8Zla0AAwWl7.png",
+        "width": 655
+      },
+      {
+        "height": 873,
+        "media_key": "3_1748783154910126080",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/GETtA5Ga4AA3r3B.png",
+        "width": 655
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2122223671507079393",
+        "created_at": "2026-11-16T07:02:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T08:02:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122223671507079393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "44186175",
+              "start": 3,
+              "username": "xiaojingcanxue"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122223671507079393",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 100
+        },
+        "referenced_tweets": [
+          {
+            "id": "1748783692183728448",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xiaojingcanxue: 一个司法鉴定呈现的社会现状：一个男跨女，从小认为自己是女孩，要求变性，因为家长不同意，社会压力很重，所以在网上自学医疗，并陆续给自己做了双侧睾丸切除术、阴茎根部切除术、大小阴唇成形术。最后手术成功，通过医疗鉴定社会性别为女性。 https…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_1748782992905093121",
+            "3_1748783077730734080",
+            "3_1748783154910126080"
+          ]
+        },
+        "author_id": "44186175",
+        "conversation_id": "1748783692183728448",
+        "created_at": "2024-01-20T19:04:57.000Z",
+        "display_text_range": [
+          0,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2024-01-20T20:04:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "1748783692183728448"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/t0d3kmK2Se",
+              "end": 137,
+              "expanded_url": "https://x.com/xiaojingcanxue/status/1748783692183728448/photo/1",
+              "media_key": "3_1748782992905093121",
+              "start": 114,
+              "url": "https://t.co/t0d3kmK2Se"
+            },
+            {
+              "display_url": "pic.x.com/t0d3kmK2Se",
+              "end": 137,
+              "expanded_url": "https://x.com/xiaojingcanxue/status/1748783692183728448/photo/2",
+              "media_key": "3_1748783077730734080",
+              "start": 114,
+              "url": "https://t.co/t0d3kmK2Se"
+            },
+            {
+              "display_url": "pic.x.com/t0d3kmK2Se",
+              "end": 137,
+              "expanded_url": "https://x.com/xiaojingcanxue/status/1748783692183728448/photo/3",
+              "media_key": "3_1748783154910126080",
+              "start": 114,
+              "url": "https://t.co/t0d3kmK2Se"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "1748783692183728448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_1748782992905093121"
+          },
+          {
+            "media_key": "3_1748783077730734080"
+          },
+          {
+            "media_key": "3_1748783154910126080"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 206,
+          "impression_count": 374303,
+          "like_count": 984,
+          "quote_count": 26,
+          "reply_count": 86,
+          "retweet_count": 100
+        },
+        "reply_settings": "everyone",
+        "text": "一个司法鉴定呈现的社会现状：一个男跨女，从小认为自己是女孩，要求变性，因为家长不同意，社会压力很重，所以在网上自学医疗，并陆续给自己做了双侧睾丸切除术、阴茎根部切除术、大小阴唇成形术。最后手术成功，通过医疗鉴定社会性别为女性。 https://t.co/t0d3kmK2Se"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2122223671507079393",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1570,
+          "following_count": 1937,
+          "like_count": 24500,
+          "listed_count": 1,
+          "media_count": 469,
+          "tweet_count": 3995
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-06-02T19:25:02.000Z",
+        "description": "不做伥鬼。本推属营销号，内容均可去掉id随意转载。错漏、传谣处欢迎指正。除明确表明系个人观点或亲身经历外，其余内容均系搬运，转发不代表认同。请怀抱乐子人心态，太较真则可能严重抑郁。认知失调时请先反思自己是否3D人士。本营销号不接受诸如“你没给受害人脸上打码”、“你嘲笑弱势群体”之类的道德说教",
+        "id": "44186175",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2122176390569312646",
+        "name": "小径残雪",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1580936544348958721/NARKdSoU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239288,
+          "following_count": 1876,
+          "like_count": 191,
+          "listed_count": 1296,
+          "media_count": 29943,
+          "tweet_count": 38651
+        },
+        "url": "",
+        "username": "xiaojingcanxue",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2113161108760764745",
+    "created_at": "2026-10-22T06:50:43.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T07:50:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113161108760764745"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2089811326302334976",
+          "start": 3,
+          "username": "6iy06_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113161108760764745",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 226
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112861627158802719",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @6iy06_: 珍惜当下的意思是我们没有未来"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2113161108760764745",
+        "created_at": "2026-10-22T06:50:43.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T07:50:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113161108760764745"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2089811326302334976",
+              "start": 3,
+              "username": "6iy06_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113161108760764745",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 226
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112861627158802719",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @6iy06_: 珍惜当下的意思是我们没有未来"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089811326302334976",
+        "conversation_id": "2112861627158802719",
+        "created_at": "2026-10-21T11:00:41.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T12:00:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112861627158802719"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112861627158802719",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 35745,
+          "like_count": 1517,
+          "quote_count": 23,
+          "reply_count": 169,
+          "retweet_count": 226
+        },
+        "reply_settings": "everyone",
+        "text": "珍惜当下的意思是我们没有未来"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2113161108760764745",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1519,
+          "following_count": 1901,
+          "like_count": 24157,
+          "listed_count": 1,
+          "media_count": 467,
+          "tweet_count": 3937
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-18T20:34:27.000Z",
+        "description": "纳尼 我只是一個神秘人。\n天秤infj｜^～^",
+        "id": "2089811326302334976",
+        "is_identity_verified": false,
+        "location": "你覺得我是一個怎樣的人",
+        "most_recent_tweet_id": "2112951786323538150",
+        "name": "6iy06^",
+        "pinned_tweet_id": "2089820165810589842",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089811326302334976/1787238322",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089814149677162496/b-FjtFWF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 287,
+          "following_count": 24,
+          "like_count": 971,
+          "listed_count": 1,
+          "media_count": 33,
+          "tweet_count": 466
+        },
+        "url": "",
+        "username": "6iy06_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

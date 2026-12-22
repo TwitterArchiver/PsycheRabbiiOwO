@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2131324192461377685",
+    "created_at": "2026-12-11T11:33:16.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-11T12:33:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131351605681566016"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "887598911497490432",
+          "start": 0,
+          "username": "ywzs999"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131351605681566016",
+    "in_reply_to_user_id": "887598911497490432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131342587584041148",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ywzs999 我也不信"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2131324192461377685",
+        "created_at": "2026-12-11T11:33:16.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T12:33:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131351605681566016"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "887598911497490432",
+              "start": 0,
+              "username": "ywzs999"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131351605681566016",
+        "in_reply_to_user_id": "887598911497490432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131342587584041148",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ywzs999 我也不信"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "887598911497490432",
+        "conversation_id": "2131324192461377685",
+        "created_at": "2026-12-11T10:57:25.000Z",
+        "display_text_range": [
+          17,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-11T11:57:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131342587584041148"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1768935696646238208",
+              "start": 0,
+              "username": "PsycheRabbiiOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131342587584041148",
+        "in_reply_to_user_id": "1768935696646238208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 161,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131324192461377685",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PsycheRabbiiOwO 我不信"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "mtf断糖ing/当推推空间/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 53,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 30,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2131351605681566016",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1620,
+          "following_count": 2109,
+          "like_count": 26387,
+          "listed_count": 1,
+          "media_count": 481,
+          "tweet_count": 4257
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-07-19T09:04:06.000Z",
+        "description": "窝在河北廊坊燕郊这边/97大龄无证mtf/168，59kg/剩下的想到再补充。",
+        "id": "887598911497490432",
+        "is_identity_verified": false,
+        "location": "河北",
+        "most_recent_tweet_id": "2131349871647224024",
+        "name": "莫訁",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/887598911497490432/1661050733",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088648073425911808/-G9SbQnl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37,
+          "following_count": 79,
+          "like_count": 429,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 480
+        },
+        "url": "",
+        "username": "ywzs999",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

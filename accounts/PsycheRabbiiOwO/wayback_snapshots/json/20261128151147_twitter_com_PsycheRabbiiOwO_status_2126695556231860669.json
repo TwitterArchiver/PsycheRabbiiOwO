@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126695556231860669",
+    "created_at": "2026-11-28T15:11:47.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T16:11:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126695556231860669"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2021569499993112576",
+          "start": 3,
+          "username": "UmizuKi233"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126695556231860669",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124357123060711503",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @UmizuKi233: 关于：\n1.我为什么是男的？\n  因为我按男性身份活了十几年，习惯了，也没什么不好，我不能因为性别认同就否定过去的一切，这样的我是不完整的。语言风格和思维更接近男性（或者也可以说是理科女）\n2.我为什么是女的？\n  因为我性别认同为女，性格更接近…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126695556231860669",
+        "created_at": "2026-11-28T15:11:47.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:11:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126695556231860669"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2021569499993112576",
+              "start": 3,
+              "username": "UmizuKi233"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126695556231860669",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124357123060711503",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @UmizuKi233: 关于：\n1.我为什么是男的？\n  因为我按男性身份活了十几年，习惯了，也没什么不好，我不能因为性别认同就否定过去的一切，这样的我是不完整的。语言风格和思维更接近男性（或者也可以说是理科女）\n2.我为什么是女的？\n  因为我性别认同为女，性格更接近…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021569499993112576",
+        "conversation_id": "2124357123060711503",
+        "created_at": "2026-11-22T04:19:41.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T05:19:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124357123060711503"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124357123060711503",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 6652,
+          "like_count": 117,
+          "quote_count": 1,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于：\n1.我为什么是男的？\n  因为我按男性身份活了十几年，习惯了，也没什么不好，我不能因为性别认同就否定过去的一切，这样的我是不完整的。语言风格和思维更接近男性（或者也可以说是理科女）\n2.我为什么是女的？\n  因为我性别认同为女，性格更接近刻板女性，偏好作为女性，嗯对性别认同比较强大"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126695556231860669",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1584,
+          "following_count": 2033,
+          "like_count": 25374,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4126
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-11T12:58:31.000Z",
+        "description": "(mtf | mtx | demigirl)/Les/INTP 5w4/168 60/AuDHD(?疑似 懒得确诊 已经不影响生活)/称呼随意最好为女性称呼\n小证家长党 推上碎碎念 同类互fo 没及时fo可以持续和我互动\n夺回身体计划(1/n)\n因为是男的女的所以顺直男味很冲致歉",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ys.mihoyo.com",
+                "end": 23,
+                "expanded_url": "http://ys.mihoyo.com",
+                "start": 0,
+                "url": "https://t.co/k6WvUpSXLM"
+              }
+            ]
+          }
+        },
+        "id": "2021569499993112576",
+        "is_identity_verified": false,
+        "location": "提瓦特大陆",
+        "most_recent_tweet_id": "2126615920290464183",
+        "name": "UmizuKi🏳️‍⚧️",
+        "pinned_tweet_id": "2124358624617390223",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021569499993112576/1790941880",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051047353478737920/Zq9C2tjB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 872,
+          "following_count": 376,
+          "like_count": 14084,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 2388
+        },
+        "url": "https://t.co/k6WvUpSXLM",
+        "username": "UmizuKi233",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

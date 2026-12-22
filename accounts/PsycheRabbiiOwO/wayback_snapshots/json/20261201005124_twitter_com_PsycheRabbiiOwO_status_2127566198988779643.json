@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127462946376941569"
+      ],
+      "media_source_tweet_id": [
+        "2127462953805123923"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2127566198988779643",
+    "created_at": "2026-12-01T00:51:24.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T01:51:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127566198988779643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1435254645706792968",
+          "start": 3,
+          "username": "kid_sppinarl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/I4ApdTsTWa",
+          "end": 50,
+          "expanded_url": "https://x.com/kid_sppinarl/status/2127462953805123923/photo/1",
+          "media_key": "3_2127462946376941569",
+          "start": 27,
+          "url": "https://t.co/I4ApdTsTWa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127566198988779643",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2127462946376941569"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2114
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127462953805123923",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kid_sppinarl: ❄️\n出生即死亡 https://t.co/I4ApdTsTWa"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1402,
+        "media_key": "3_2127462946376941569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYZERyeagAEE-YQ.jpg",
+        "width": 1984
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127462946376941569"
+          ],
+          "media_source_tweet_id": [
+            "2127462953805123923"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2127566198988779643",
+        "created_at": "2026-12-01T00:51:24.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T01:51:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127566198988779643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1435254645706792968",
+              "start": 3,
+              "username": "kid_sppinarl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/I4ApdTsTWa",
+              "end": 50,
+              "expanded_url": "https://x.com/kid_sppinarl/status/2127462953805123923/photo/1",
+              "media_key": "3_2127462946376941569",
+              "start": 27,
+              "url": "https://t.co/I4ApdTsTWa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127566198988779643",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127462946376941569"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2114
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127462953805123923",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kid_sppinarl: ❄️\n出生即死亡 https://t.co/I4ApdTsTWa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127462946376941569"
+          ]
+        },
+        "author_id": "1435254645706792968",
+        "conversation_id": "2127462953805123923",
+        "created_at": "2026-11-30T18:01:09.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T19:01:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127462953805123923"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I4ApdTsTWa",
+              "end": 32,
+              "expanded_url": "https://x.com/kid_sppinarl/status/2127462953805123923/photo/1",
+              "media_key": "3_2127462946376941569",
+              "start": 9,
+              "url": "https://t.co/I4ApdTsTWa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127462953805123923",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2127462946376941569"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1731,
+          "impression_count": 112614,
+          "like_count": 16836,
+          "quote_count": 17,
+          "reply_count": 13,
+          "retweet_count": 2114
+        },
+        "reply_settings": "everyone",
+        "text": "❄️\n出生即死亡 https://t.co/I4ApdTsTWa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2127566198988779643",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1594,
+          "following_count": 2049,
+          "like_count": 25678,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4155
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-09-07T14:52:54.000Z",
+        "description": "雜多\nlol-💣All🔁❌主要-💣✨\npjsk-❄️All🔁❌\n    左右絕對固定 相手不固定\n       家1攻到底",
+        "id": "1435254645706792968",
+        "is_identity_verified": false,
+        "location": "Taiwan ",
+        "most_recent_tweet_id": "2127464300730298488",
+        "name": "嵐喵（ Kat)可悲同仁女",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1435254645706792968/1782803538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2067594804314398720/EiJ05a4R_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35903,
+          "following_count": 867,
+          "like_count": 97559,
+          "listed_count": 100,
+          "media_count": 2285,
+          "tweet_count": 16479
+        },
+        "url": "",
+        "username": "kid_sppinarl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2112764959755313345",
+    "created_at": "2026-10-21T04:36:34.000Z",
+    "display_text_range": [
+      0,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T05:36:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112764959755313345"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yamazakiisuzu_…",
+          "end": 56,
+          "expanded_url": "https://twitter.com/yamazakiisuzu_n/status/2112721886128013503",
+          "start": 33,
+          "url": "https://t.co/0mQL9CXXrO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112764959755313345",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112721886128013503",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "中推上的大家都好厉害。。。\n才华能力学历性格样貌我一个都比不上呢 https://t.co/0mQL9CXXrO"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2112764959755313345",
+        "created_at": "2026-10-21T04:36:34.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T05:36:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112764959755313345"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yamazakiisuzu_…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/yamazakiisuzu_n/status/2112721886128013503",
+              "start": 33,
+              "url": "https://t.co/0mQL9CXXrO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112764959755313345",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112721886128013503",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中推上的大家都好厉害。。。\n才华能力学历性格样貌我一个都比不上呢 https://t.co/0mQL9CXXrO"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2093710985827848193",
+        "conversation_id": "2112721886128013503",
+        "created_at": "2026-10-21T01:45:24.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T02:45:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112721886128013503"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/orangefish_ste…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/orangefish_stew/status/2112594902496501784",
+              "start": 33,
+              "url": "https://t.co/sCgPFHKJ7q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112721886128013503",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 292,
+          "like_count": 7,
+          "quote_count": 2,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112594902496501784",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中推上的大家都好厉害。。。\n才华能力学历性格样貌我一个都比不上呢 https://t.co/sCgPFHKJ7q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/精神病预备役/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 62,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 39,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2112764959755313345",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1516,
+          "following_count": 1900,
+          "like_count": 24117,
+          "listed_count": 1,
+          "media_count": 466,
+          "tweet_count": 3922
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-29T14:43:57.000Z",
+        "description": "男婊子鉴赏家，打工日常琐事碎碎念，烟酒不沾，不嗑药，绝对纯良",
+        "id": "2093710985827848193",
+        "is_identity_verified": false,
+        "location": "朝鲜人民民主主义共和国•平壤",
+        "most_recent_tweet_id": "2112755484222783490",
+        "name": "✞山崎いすず✞",
+        "pinned_tweet_id": "2109338194739397090",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093710985827848193/1788162518",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093711492566904832/TvwoUe1D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 888,
+          "following_count": 275,
+          "like_count": 11082,
+          "listed_count": 0,
+          "media_count": 589,
+          "tweet_count": 6095
+        },
+        "url": "",
+        "username": "yamazakiisuzu_N",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

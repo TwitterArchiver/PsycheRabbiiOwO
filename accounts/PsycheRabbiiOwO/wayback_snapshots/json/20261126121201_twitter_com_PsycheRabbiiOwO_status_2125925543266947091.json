@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2125925543266947091",
+    "created_at": "2026-11-26T12:12:01.000Z",
+    "display_text_range": [
+      0,
+      2
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T13:12:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125925543266947091"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/linqi_awa/stat…",
+          "end": 26,
+          "expanded_url": "https://twitter.com/linqi_awa/status/2125871780980215852",
+          "start": 3,
+          "url": "https://t.co/abFpNR140E"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125925543266947091",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125871780980215852",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "晚安 https://t.co/abFpNR140E"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 337,
+        "media_key": "3_2125829000505470976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYB2NnxaMAAaQbe.jpg",
+        "width": 1320
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2125925543266947091",
+        "created_at": "2026-11-26T12:12:01.000Z",
+        "display_text_range": [
+          0,
+          2
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:12:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125925543266947091"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/linqi_awa/stat…",
+              "end": 26,
+              "expanded_url": "https://twitter.com/linqi_awa/status/2125871780980215852",
+              "start": 3,
+              "url": "https://t.co/abFpNR140E"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125925543266947091",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125871780980215852",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "晚安 https://t.co/abFpNR140E"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125829000505470976"
+          ]
+        },
+        "author_id": "2088610517720158208",
+        "conversation_id": "2125871780980215852",
+        "created_at": "2026-11-26T08:38:24.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T09:38:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125871780980215852"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AYofvBB7Tk",
+              "end": 150,
+              "expanded_url": "https://x.com/LinQi_AWA/status/2125871780980215852/photo/1",
+              "media_key": "3_2125829000505470976",
+              "start": 127,
+              "url": "https://t.co/AYofvBB7Tk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125871780980215852",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125829000505470976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 964,
+          "like_count": 43,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "訃告：\n我們可愛的小朋友 紙月與於今天早上五點至六點左右離世 原因是亞硝酸鈉中毒\n週六還和他一起吃飯的，結果這麼難以讓人接受，我沒有找到他的推特，如果有知道的可以聯繫我\n感謝他這段人生旅程帶給大家的溫暖與陪伴，願他在另一個世界沒有煩憂，從此只做美好的夢 https://t.co/AYofvBB7Tk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2125925543266947091",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1567,
+          "following_count": 2005,
+          "like_count": 24980,
+          "listed_count": 1,
+          "media_count": 476,
+          "tweet_count": 4067
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-15T13:03:50.000Z",
+        "description": "|MY LOVE:@LYX091128|\n|草履蟲2.0|武漢城|♂️|林栖|花果山帝國元首|\n|網址:https://t.co/T3GAHvmeR9|\n|TG:https://t.co/oPKiGqnwC1|\n|備用：@WARP4444|",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 9,
+                "username": "LYX091128"
+              },
+              {
+                "end": 119,
+                "start": 110,
+                "username": "WARP4444"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "LinQi.wiki",
+                "end": 75,
+                "expanded_url": "http://LinQi.wiki",
+                "start": 52,
+                "url": "https://t.co/T3GAHvmeR9"
+              },
+              {
+                "display_url": "t.me/LinQi_QAQ",
+                "end": 104,
+                "expanded_url": "https://t.me/LinQi_QAQ",
+                "start": 81,
+                "url": "https://t.co/oPKiGqnwC1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "Apple.com",
+                "end": 23,
+                "expanded_url": "http://Apple.com",
+                "start": 0,
+                "url": "https://t.co/RmKZOLiqpy"
+              }
+            ]
+          }
+        },
+        "id": "2088610517720158208",
+        "is_identity_verified": false,
+        "location": "冷雨心里",
+        "most_recent_tweet_id": "2125900189349392513",
+        "name": "LinQi",
+        "pinned_tweet_id": "2122842665612120347",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088610517720158208/1786866913",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097483103761580032/DC1w9hqc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 453,
+          "following_count": 542,
+          "like_count": 17995,
+          "listed_count": 0,
+          "media_count": 274,
+          "tweet_count": 1328
+        },
+        "url": "https://t.co/RmKZOLiqpy",
+        "username": "LinQi_AWA",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

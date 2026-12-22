@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2130592613581660374",
+    "created_at": "2026-12-09T09:17:18.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T10:17:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130592613581660374"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1333820746783739904",
+          "start": 3,
+          "username": "marii_janaee"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130592613581660374",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16476
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130393573015064795",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @marii_janaee: BDSM (been depressed since middle school)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2130592613581660374",
+        "created_at": "2026-12-09T09:17:18.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T10:17:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130592613581660374"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1333820746783739904",
+              "start": 3,
+              "username": "marii_janaee"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130592613581660374",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16476
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130393573015064795",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @marii_janaee: BDSM (been depressed since middle school)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1333820746783739904",
+        "conversation_id": "2130393573015064795",
+        "created_at": "2026-12-08T20:06:23.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T21:06:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130393573015064795"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130393573015064795",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1836,
+          "impression_count": 921190,
+          "like_count": 55699,
+          "quote_count": 256,
+          "reply_count": 41,
+          "retweet_count": 16476
+        },
+        "reply_settings": "everyone",
+        "text": "BDSM (been depressed since middle school)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "mtf断糖ing/当推推空间/你喜欢我=我喜欢你/\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 53,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 30,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2130592613581660374",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1614,
+          "following_count": 2096,
+          "like_count": 26298,
+          "listed_count": 1,
+          "media_count": 480,
+          "tweet_count": 4247
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-01T17:10:36.000Z",
+        "description": "pretty thoughts, dangerous observations ✨\n31 | tattooed | chronically ill | domme | 21+\n$silkandthornss\nask about my alt",
+        "entities": {
+          "description": {
+            "cashtags": [
+              {
+                "end": 103,
+                "start": 88,
+                "tag": "silkandthornss"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "beacons.ai/silkandthornss",
+                "end": 23,
+                "expanded_url": "https://beacons.ai/silkandthornss",
+                "start": 0,
+                "url": "https://t.co/ab2OEsHTkc"
+              }
+            ]
+          }
+        },
+        "id": "1333820746783739904",
+        "is_identity_verified": false,
+        "location": "Your mind | $35 for alt",
+        "most_recent_tweet_id": "2130502673128366186",
+        "name": "Janae",
+        "pinned_tweet_id": "2041170308338454595",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1333820746783739904/1774317516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2058726962655318016/tI-jbV5T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10996,
+          "following_count": 1723,
+          "like_count": 21935,
+          "listed_count": 33,
+          "media_count": 1461,
+          "tweet_count": 9882
+        },
+        "url": "https://t.co/ab2OEsHTkc",
+        "username": "marii_janaee",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2111781335878770688"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2111781396062884317",
+    "created_at": "2026-10-18T11:28:14.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T12:28:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111781396062884317"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Nod2wRV0GC",
+          "end": 35,
+          "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2111781396062884317/photo/1",
+          "media_key": "16_2111781335878770688",
+          "start": 12,
+          "url": "https://t.co/Nod2wRV0GC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111781396062884317",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2111781335878770688"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "想屏幕里的你\n我就这样 https://t.co/Nod2wRV0GC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 298,
+        "media_key": "16_2111781335878770688",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HU6N77BaoAAAF2u.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HU6N77BaoAAAF2u.mp4"
+          }
+        ],
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2111781335878770688"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2111781396062884317",
+        "created_at": "2026-10-18T11:28:14.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:28:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111781396062884317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Nod2wRV0GC",
+              "end": 35,
+              "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2111781396062884317/photo/1",
+              "media_key": "16_2111781335878770688",
+              "start": 12,
+              "url": "https://t.co/Nod2wRV0GC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111781396062884317",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2111781335878770688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "想屏幕里的你\n我就这样 https://t.co/Nod2wRV0GC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/精神病预备役/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 62,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 39,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2111781396062884317",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1516,
+          "following_count": 1897,
+          "like_count": 24069,
+          "listed_count": 1,
+          "media_count": 460,
+          "tweet_count": 3903
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

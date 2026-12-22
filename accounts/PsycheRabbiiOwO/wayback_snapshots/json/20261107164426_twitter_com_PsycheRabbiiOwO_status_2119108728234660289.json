@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2119108728234660289",
+    "created_at": "2026-11-07T16:44:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T17:44:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119108728234660289"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1662058783215087617",
+          "start": 3,
+          "username": "HacchiTheMaid"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119108728234660289",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119049720232636711",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @HacchiTheMaid: 家里人宁愿几万几万的花把我关进私立精神病院里狂喂中药让老祖宗智慧鼓舞我动员所有亲戚来劝导我女性天生智力身体地位都不如男人，跨性别是反对佛的恶业，是资本主义腐蚀，是女鬼附体，也不愿意去了解一点相关内容和支持我开证，反而一直和我说我是糟蹋了前世…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2119108728234660289",
+        "created_at": "2026-11-07T16:44:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T17:44:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119108728234660289"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1662058783215087617",
+              "start": 3,
+              "username": "HacchiTheMaid"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119108728234660289",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119049720232636711",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @HacchiTheMaid: 家里人宁愿几万几万的花把我关进私立精神病院里狂喂中药让老祖宗智慧鼓舞我动员所有亲戚来劝导我女性天生智力身体地位都不如男人，跨性别是反对佛的恶业，是资本主义腐蚀，是女鬼附体，也不愿意去了解一点相关内容和支持我开证，反而一直和我说我是糟蹋了前世…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1662058783215087617",
+        "conversation_id": "2119049720232636711",
+        "created_at": "2026-11-07T12:49:58.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T13:49:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119049720232636711"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119049720232636711",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 4570,
+          "like_count": 182,
+          "quote_count": 1,
+          "reply_count": 26,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "家里人宁愿几万几万的花把我关进私立精神病院里狂喂中药让老祖宗智慧鼓舞我动员所有亲戚来劝导我女性天生智力身体地位都不如男人，跨性别是反对佛的恶业，是资本主义腐蚀，是女鬼附体，也不愿意去了解一点相关内容和支持我开证，反而一直和我说我是糟蹋了前世积德德，说佛经里都说积德才能投为男身哈哈"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2119108728234660289",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1560,
+          "following_count": 1925,
+          "like_count": 24327,
+          "listed_count": 1,
+          "media_count": 466,
+          "tweet_count": 3978
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-26T11:31:22.000Z",
+        "description": "终其永怀，又窘阴雨。",
+        "id": "1662058783215087617",
+        "is_identity_verified": false,
+        "location": "距离2.4km",
+        "most_recent_tweet_id": "2119061642331947191",
+        "name": "Hacchi🏳️‍⚧️",
+        "pinned_tweet_id": "2067962231330066858",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1662058783215087617/1702940079",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1937052623523168256/NWtxx8z__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13569,
+          "following_count": 2085,
+          "like_count": 52497,
+          "listed_count": 44,
+          "media_count": 1509,
+          "tweet_count": 38874
+        },
+        "url": "",
+        "username": "HacchiTheMaid",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

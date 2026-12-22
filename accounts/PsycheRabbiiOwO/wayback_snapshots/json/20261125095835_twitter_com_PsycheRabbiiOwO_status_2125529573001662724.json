@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2125510130104246318",
+    "created_at": "2026-11-25T09:58:35.000Z",
+    "display_text_range": [
+      10,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T10:58:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125529573001662724"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1552918719440924672",
+          "start": 0,
+          "username": "lumigj02"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125529573001662724",
+    "in_reply_to_user_id": "1552918719440924672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125510130104246318",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@lumigj02 对象的犯罪指数为：300以上----歼灭模式"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2125510074672328704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9UJsdbsAASaY1.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2125510090937847808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9UKpDb0AAz3GV.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3072,
+        "media_key": "3_2125510104309223424",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9ULa3a0AA_ch2.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3024,
+        "media_key": "3_2125510117429043200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX9UMLvbYAAgqJF.jpg",
+        "width": 4032
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2125510130104246318",
+        "created_at": "2026-11-25T09:58:35.000Z",
+        "display_text_range": [
+          10,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T10:58:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125529573001662724"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1552918719440924672",
+              "start": 0,
+              "username": "lumigj02"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125529573001662724",
+        "in_reply_to_user_id": "1552918719440924672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125510130104246318",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@lumigj02 对象的犯罪指数为：300以上----歼灭模式"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125510074672328704",
+            "3_2125510090937847808",
+            "3_2125510104309223424",
+            "3_2125510117429043200"
+          ]
+        },
+        "author_id": "1552918719440924672",
+        "conversation_id": "2125510130104246318",
+        "created_at": "2026-11-25T08:41:19.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:41:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125510130104246318"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KBoe9W9jgR",
+              "end": 45,
+              "expanded_url": "https://x.com/lumigj02/status/2125510130104246318/photo/1",
+              "media_key": "3_2125510074672328704",
+              "start": 22,
+              "url": "https://t.co/KBoe9W9jgR"
+            },
+            {
+              "display_url": "pic.x.com/KBoe9W9jgR",
+              "end": 45,
+              "expanded_url": "https://x.com/lumigj02/status/2125510130104246318/photo/2",
+              "media_key": "3_2125510090937847808",
+              "start": 22,
+              "url": "https://t.co/KBoe9W9jgR"
+            },
+            {
+              "display_url": "pic.x.com/KBoe9W9jgR",
+              "end": 45,
+              "expanded_url": "https://x.com/lumigj02/status/2125510130104246318/photo/3",
+              "media_key": "3_2125510104309223424",
+              "start": 22,
+              "url": "https://t.co/KBoe9W9jgR"
+            },
+            {
+              "display_url": "pic.x.com/KBoe9W9jgR",
+              "end": 45,
+              "expanded_url": "https://x.com/lumigj02/status/2125510130104246318/photo/4",
+              "media_key": "3_2125510117429043200",
+              "start": 22,
+              "url": "https://t.co/KBoe9W9jgR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125510130104246318",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125510074672328704"
+          },
+          {
+            "media_key": "3_2125510090937847808"
+          },
+          {
+            "media_key": "3_2125510104309223424"
+          },
+          {
+            "media_key": "3_2125510117429043200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 636,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "已严肃学习刑侦技巧\n这就拿脑机接口审问推友 https://t.co/KBoe9W9jgR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2125529573001662724",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1563,
+          "following_count": 1991,
+          "like_count": 24851,
+          "listed_count": 1,
+          "media_count": 475,
+          "tweet_count": 4048
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2022-07-29T07:27:40.000Z",
+        "description": "傻子猫⬆️\n聪明猫➡️@leetfs1\n- - - \n姐姐@hoshi_asuka0089 @xiaoheng22",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 11,
+                "username": "leetfs1"
+              },
+              {
+                "end": 45,
+                "start": 29,
+                "username": "hoshi_asuka0089"
+              },
+              {
+                "end": 57,
+                "start": 46,
+                "username": "xiaoheng22"
+              }
+            ]
+          }
+        },
+        "id": "1552918719440924672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125511063089328451",
+        "name": "Lumi🏳️‍⚧️｜Lee家的傻子猫卷！",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1552918719440924672/1789732190",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794875071533056/urY69Aer_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4678,
+          "following_count": 850,
+          "like_count": 4797,
+          "listed_count": 8,
+          "media_count": 1,
+          "tweet_count": 7
+        },
+        "url": "",
+        "username": "lumigj02",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

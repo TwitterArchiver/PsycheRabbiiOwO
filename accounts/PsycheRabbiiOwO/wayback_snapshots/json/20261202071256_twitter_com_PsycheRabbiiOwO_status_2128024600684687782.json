@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2128024600684687782",
+    "created_at": "2026-12-02T07:12:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T08:12:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128024600684687782"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 30,
+          "start": 25,
+          "tag": "转发抽奖"
+        },
+        {
+          "end": 44,
+          "start": 39,
+          "tag": "抽奖活动"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1963232999182667776",
+          "start": 3,
+          "username": "updateanysetany"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128024600684687782",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127743903180988667",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @updateanysetany: 省流： #转发抽奖 和对于所引用之 #抽奖活动 的公告\n\n我们已完成此活动一等奖奖品实物之储备，并将在12月15号前完成二等奖奖品实物之储备\n\n由于储备充足，现我们另再抽奖华典醋酸环丙孕酮（cpa/国色）一盒，女性倾向跨性别者转发和评论…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3072,
+        "media_key": "3_2127743874177331200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdDx8FacAAK6lJ.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2128024600684687782",
+        "created_at": "2026-12-02T07:12:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:12:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128024600684687782"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 30,
+              "start": 25,
+              "tag": "转发抽奖"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "抽奖活动"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1963232999182667776",
+              "start": 3,
+              "username": "updateanysetany"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128024600684687782",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127743903180988667",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @updateanysetany: 省流： #转发抽奖 和对于所引用之 #抽奖活动 的公告\n\n我们已完成此活动一等奖奖品实物之储备，并将在12月15号前完成二等奖奖品实物之储备\n\n由于储备充足，现我们另再抽奖华典醋酸环丙孕酮（cpa/国色）一盒，女性倾向跨性别者转发和评论…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127743874177331200"
+          ]
+        },
+        "author_id": "1963232999182667776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127743903180988667",
+        "created_at": "2026-12-01T12:37:32.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:37:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127743903180988667"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 9,
+              "start": 4,
+              "tag": "转发抽奖"
+            },
+            {
+              "end": 23,
+              "start": 18,
+              "tag": "抽奖活动"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RoWhyowCj8",
+              "end": 174,
+              "expanded_url": "https://x.com/updateanysetany/status/2127743903180988667/photo/1",
+              "media_key": "3_2127743874177331200",
+              "start": 151,
+              "url": "https://t.co/RoWhyowCj8"
+            },
+            {
+              "display_url": "x.com/updateanysetan…",
+              "end": 198,
+              "expanded_url": "https://twitter.com/updateanysetany/status/2118698028458811519",
+              "start": 175,
+              "url": "https://t.co/KKxFmKzGzf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127743903180988667",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127743874177331200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1558,
+          "like_count": 22,
+          "quote_count": 2,
+          "reply_count": 12,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118698028458811519",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "省流： #转发抽奖 和对于所引用之 #抽奖活动 的公告\n\n我们已完成此活动一等奖奖品实物之储备，并将在12月15号前完成二等奖奖品实物之储备\n\n由于储备充足，现我们另再抽奖华典醋酸环丙孕酮（cpa/国色）一盒，女性倾向跨性别者转发和评论即参与，开奖时间为12月10日\n\n最终解释权由四氢铝锂管理组所有 https://t.co/RoWhyowCj8 https://t.co/KKxFmKzGzf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2128024600684687782",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1596,
+          "following_count": 2052,
+          "like_count": 25749,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4168
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-03T13:30:22.000Z",
+        "description": "if (import.meta.main) main(process.argv.slice(2))\naka. 四氢铝锂管理组",
+        "id": "1963232999182667776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128023968217272617",
+        "name": "nvme0n1p2';drop database--",
+        "pinned_tweet_id": "2127743903180988667",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1963233181429297152/7SWszFKo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 109,
+          "following_count": 134,
+          "like_count": 2557,
+          "listed_count": 1,
+          "media_count": 12,
+          "tweet_count": 509
+        },
+        "url": "",
+        "username": "updateanysetany",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

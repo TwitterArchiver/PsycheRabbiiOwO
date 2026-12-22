@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2130559387693621355",
+    "created_at": "2026-12-09T07:05:16.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T08:05:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130559387693621355"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2078500442406039552",
+          "start": 3,
+          "username": "EsoraShizuku"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130559387693621355",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130296768508395642",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EsoraShizuku: 我觉得大部分后悔的跨其实是“跨性别的代价太大了”，而不是“其实我的性别认同和指派性别一样”，说到底还是社会的歧视导致的，如果完全和顺性别平等基本没人会后悔吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2130559387693621355",
+        "created_at": "2026-12-09T07:05:16.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T08:05:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130559387693621355"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2078500442406039552",
+              "start": 3,
+              "username": "EsoraShizuku"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130559387693621355",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130296768508395642",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EsoraShizuku: 我觉得大部分后悔的跨其实是“跨性别的代价太大了”，而不是“其实我的性别认同和指派性别一样”，说到底还是社会的歧视导致的，如果完全和顺性别平等基本没人会后悔吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2078500442406039552",
+        "conversation_id": "2130296768508395642",
+        "created_at": "2026-12-08T13:41:43.000Z",
+        "display_text_range": [
+          0,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T14:41:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130296768508395642"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130296768508395642",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1453,
+          "like_count": 85,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "我觉得大部分后悔的跨其实是“跨性别的代价太大了”，而不是“其实我的性别认同和指派性别一样”，说到底还是社会的歧视导致的，如果完全和顺性别平等基本没人会后悔吧"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 47,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 24,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2130559387693621355",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1614,
+          "following_count": 2094,
+          "like_count": 26287,
+          "listed_count": 2,
+          "media_count": 480,
+          "tweet_count": 4244
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-18T15:22:23.000Z",
+        "description": "hrt start date: 2026.7.5\ntransfeminine non-binary \npansexual\nbase in London🇬🇧",
+        "id": "2078500442406039552",
+        "is_identity_verified": false,
+        "location": "London, England",
+        "most_recent_tweet_id": "2130491993436615022",
+        "name": "雫",
+        "pinned_tweet_id": "2127548746716348831",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089378646423166976/u1Ffv_8b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 278,
+          "following_count": 109,
+          "like_count": 344,
+          "listed_count": 1,
+          "media_count": 55,
+          "tweet_count": 1746
+        },
+        "url": "",
+        "username": "EsoraShizuku",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

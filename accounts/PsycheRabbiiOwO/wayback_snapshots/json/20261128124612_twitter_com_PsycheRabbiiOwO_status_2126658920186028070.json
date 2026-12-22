@@ -1,0 +1,314 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126577122818789376"
+      ],
+      "media_source_tweet_id": [
+        "2126577201038463399"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126658920186028070",
+    "created_at": "2026-11-28T12:46:12.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T13:46:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126658920186028070"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1508657929221980172",
+          "start": 3,
+          "username": "maxiaohui66"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/7qOOhtLFWa",
+          "end": 70,
+          "expanded_url": "https://x.com/maxiaohui66/status/2126577201038463399/video/1",
+          "media_key": "13_2126577122818789376",
+          "start": 47,
+          "url": "https://t.co/7qOOhtLFWa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126658920186028070",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2126577122818789376"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2167
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126577201038463399",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @maxiaohui66: 小猫以为家里没人偷偷的在唱歌，结果发现主人在家吓得虎躯一震 https://t.co/7qOOhtLFWa"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 64086,
+        "height": 720,
+        "media_key": "13_2126577122818789376",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126577122818789376/img/es-Z05tY0Rrh_ZgH.jpg",
+        "public_metrics": {
+          "view_count": 422110
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126577122818789376/vid/avc1/334x270/03ZbHCm-1EtEon9R.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126577122818789376/vid/avc1/446x360/qf1MnIHMOu5k2S4t.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126577122818789376/vid/avc1/892x720/rAfvurAfnM3t876w.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126577122818789376/pl/YXawX40A_fAeHrAe.m3u8?v=cfc"
+          }
+        ],
+        "width": 892
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126577122818789376"
+          ],
+          "media_source_tweet_id": [
+            "2126577201038463399"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126658920186028070",
+        "created_at": "2026-11-28T12:46:12.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126658920186028070"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1508657929221980172",
+              "start": 3,
+              "username": "maxiaohui66"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/7qOOhtLFWa",
+              "end": 70,
+              "expanded_url": "https://x.com/maxiaohui66/status/2126577201038463399/video/1",
+              "media_key": "13_2126577122818789376",
+              "start": 47,
+              "url": "https://t.co/7qOOhtLFWa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126658920186028070",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126577122818789376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2167
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126577201038463399",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @maxiaohui66: 小猫以为家里没人偷偷的在唱歌，结果发现主人在家吓得虎躯一震 https://t.co/7qOOhtLFWa"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126577122818789376"
+          ]
+        },
+        "author_id": "1508657929221980172",
+        "conversation_id": "2126577201038463399",
+        "created_at": "2026-11-28T07:21:29.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T08:21:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126577201038463399"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7qOOhtLFWa",
+              "end": 53,
+              "expanded_url": "https://x.com/maxiaohui66/status/2126577201038463399/video/1",
+              "media_key": "13_2126577122818789376",
+              "start": 30,
+              "url": "https://t.co/7qOOhtLFWa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126577201038463399",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126577122818789376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3075,
+          "impression_count": 973315,
+          "like_count": 21469,
+          "quote_count": 134,
+          "reply_count": 94,
+          "retweet_count": 2167
+        },
+        "reply_settings": "everyone",
+        "text": "小猫以为家里没人偷偷的在唱歌，结果发现主人在家吓得虎躯一震 https://t.co/7qOOhtLFWa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126658920186028070",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1583,
+          "following_count": 2031,
+          "like_count": 25349,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4123
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-29T04:11:05.000Z",
+        "description": "AI × Crypto 观察者🥷｜追热点 拆逻辑｜不构成投资建议 \n动物爱好者 喜欢可爱搞笑动物的视频\nmeme爱好者 合约痴迷者 ai工具体验官\n宿命论支持者～命定而运动～运动而改命～\n不冒险就是最大的风险～",
+        "id": "1508657929221980172",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2126657809320464676",
+        "name": "忍者熊Crypto🥷🐻",
+        "pinned_tweet_id": "2119628734450073618",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065608717727682560/B9md7X5f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 17905,
+          "following_count": 7132,
+          "like_count": 16967,
+          "listed_count": 10,
+          "media_count": 3045,
+          "tweet_count": 34084
+        },
+        "url": "",
+        "username": "maxiaohui66",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

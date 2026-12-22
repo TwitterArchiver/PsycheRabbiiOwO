@@ -1,0 +1,321 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126133065194057728"
+      ],
+      "media_source_tweet_id": [
+        "2126133072500572556"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126205378182672385",
+    "created_at": "2026-11-27T06:43:59.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T07:43:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126205378182672385"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "4313176880",
+          "start": 3,
+          "username": "Hoshino_fuji"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/DagTMXooDu",
+          "end": 41,
+          "expanded_url": "https://x.com/Hoshino_fuji/status/2126133072500572556/photo/1",
+          "media_key": "3_2126133065194057728",
+          "start": 18,
+          "url": "https://t.co/DagTMXooDu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126205378182672385",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2126133065194057728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 23
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126133072500572556",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Hoshino_fuji: https://t.co/DagTMXooDu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1588,
+        "media_key": "3_2126133065194057728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYGKwhAasAA4onS.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126133065194057728"
+          ],
+          "media_source_tweet_id": [
+            "2126133072500572556"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126205378182672385",
+        "created_at": "2026-11-27T06:43:59.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:43:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126205378182672385"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "4313176880",
+              "start": 3,
+              "username": "Hoshino_fuji"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/DagTMXooDu",
+              "end": 41,
+              "expanded_url": "https://x.com/Hoshino_fuji/status/2126133072500572556/photo/1",
+              "media_key": "3_2126133065194057728",
+              "start": 18,
+              "url": "https://t.co/DagTMXooDu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126205378182672385",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126133065194057728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 23
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126133072500572556",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Hoshino_fuji: https://t.co/DagTMXooDu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126133065194057728"
+          ]
+        },
+        "author_id": "4313176880",
+        "conversation_id": "2126133072500572556",
+        "created_at": "2026-11-27T01:56:40.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T02:56:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126133072500572556"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/DagTMXooDu",
+              "end": 23,
+              "expanded_url": "https://x.com/Hoshino_fuji/status/2126133072500572556/photo/1",
+              "media_key": "3_2126133065194057728",
+              "start": 0,
+              "url": "https://t.co/DagTMXooDu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126133072500572556",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2126133065194057728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 30,
+          "impression_count": 35209,
+          "like_count": 555,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 23
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/DagTMXooDu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126205378182672385",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1572,
+          "following_count": 2013,
+          "like_count": 25044,
+          "listed_count": 1,
+          "media_count": 477,
+          "tweet_count": 4077
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2015-11-21T15:14:23.000Z",
+        "description": "| 星穹阑珊，草野风动，斯人舞萤，其名为藤｜Minecraft Launcher Dev｜My beloved @nationalpurevf4｜Luv NASA｜ love the world🇺🇳｜正在学习的语言：🇯🇵🇬🇧🇩🇪｜外语账号：@xiaoteng___ ｜只想要你听到我 ｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 56,
+                "username": "nationalpurevf4"
+              },
+              {
+                "end": 132,
+                "start": 120,
+                "username": "xiaoteng___"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/hoshinofuji",
+                "end": 23,
+                "expanded_url": "https://github.com/hoshinofuji",
+                "start": 0,
+                "url": "https://t.co/7v91E5fxFL"
+              }
+            ]
+          }
+        },
+        "id": "4313176880",
+        "is_identity_verified": false,
+        "location": "真理子怀里",
+        "most_recent_tweet_id": "2126170639866442160",
+        "name": "星野ふじ",
+        "pinned_tweet_id": "2092544341155979326",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/4313176880/1787735483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092628974954504192/4swLS2sK_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6504,
+          "following_count": 1401,
+          "like_count": 5289,
+          "listed_count": 7,
+          "media_count": 885,
+          "tweet_count": 3216
+        },
+        "url": "https://t.co/7v91E5fxFL",
+        "username": "Hoshino_fuji",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

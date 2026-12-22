@@ -1,0 +1,293 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112556882124804096"
+      ],
+      "media_source_tweet_id": [
+        "2112557421575197077"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2112776718394294293",
+    "created_at": "2026-10-21T05:23:17.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T06:23:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112776718394294293"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1526965927748571136",
+          "start": 3,
+          "username": "Natsumejuri"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/KvJ0mWivSl",
+          "end": 71,
+          "expanded_url": "https://x.com/Natsumejuri/status/2112557421575197077/photo/1",
+          "media_key": "3_2112556882124804096",
+          "start": 48,
+          "url": "https://t.co/KvJ0mWivSl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112776718394294293",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112556882124804096"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112557421575197077",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Natsumejuri: 一刷完边缘行者2了，可能算剧透，没看的可以无视这个帖子了。… https://t.co/KvJ0mWivSl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1179,
+        "media_key": "3_2112556882124804096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVFPSp7bEAAS7ji.jpg",
+        "width": 991
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112556882124804096"
+          ],
+          "media_source_tweet_id": [
+            "2112557421575197077"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2112776718394294293",
+        "created_at": "2026-10-21T05:23:17.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T06:23:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112776718394294293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1526965927748571136",
+              "start": 3,
+              "username": "Natsumejuri"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KvJ0mWivSl",
+              "end": 71,
+              "expanded_url": "https://x.com/Natsumejuri/status/2112557421575197077/photo/1",
+              "media_key": "3_2112556882124804096",
+              "start": 48,
+              "url": "https://t.co/KvJ0mWivSl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112776718394294293",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112556882124804096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112557421575197077",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Natsumejuri: 一刷完边缘行者2了，可能算剧透，没看的可以无视这个帖子了。… https://t.co/KvJ0mWivSl"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112556882124804096"
+          ]
+        },
+        "author_id": "1526965927748571136",
+        "conversation_id": "2112557421575197077",
+        "created_at": "2026-10-20T14:51:53.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T15:49:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112556888261030129",
+          "2112557421575197077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KvJ0mWivSl",
+              "end": 53,
+              "expanded_url": "https://x.com/Natsumejuri/status/2112557421575197077/photo/1",
+              "media_key": "3_2112556882124804096",
+              "start": 30,
+              "url": "https://t.co/KvJ0mWivSl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112557421575197077",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112556882124804096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "一刷完边缘行者2了，可能算剧透，没看的可以无视这个帖子了。\n\n夜之城是一个阶级严重固化的社达主义社会，小人物想要活着就得装义体变强，义体装多了就会赛博精神病，很多小人物在追寻夜之城梦途中就暴毙了。桌游、游戏、第一季动画的核心也是这个故事——这个城市以梦想饲养小人物，最终养肥了就吃干抹净小人物的血肉。所以我才对第一代大卫意难平。\n\n有灵魂杀手这种提高战斗力的机制道具，第二季主角团就打破这个世界观的底层逻辑了，把三大财团按地上摩擦了，整的好像是，第一部大卫没有happy ending只是战斗力不够强。我一刷完很迷惑啊，感觉不像是在夜之城了，也不像是在CyberPunk世界观了。当然只是一家之言，二刷看看是不是错过什么细节了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1658,
+          "like_count": 14,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "一刷完边缘行者2了，可能算剧透，没看的可以无视这个帖子了。 https://t.co/KvJ0mWivSl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/精神病预备役/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 62,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 39,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2112776718394294293",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1516,
+          "following_count": 1900,
+          "like_count": 24119,
+          "listed_count": 1,
+          "media_count": 466,
+          "tweet_count": 3923
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-18T16:41:01.000Z",
+        "description": "MtF | Computer Science",
+        "id": "1526965927748571136",
+        "is_identity_verified": false,
+        "location": "亚空间",
+        "most_recent_tweet_id": "2112750030545379336",
+        "name": "夏子🍧",
+        "pinned_tweet_id": "2104560535547322756",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1526965927748571136/1786120005",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996966756427218944/EWv7GHnj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5940,
+          "following_count": 675,
+          "like_count": 33863,
+          "listed_count": 11,
+          "media_count": 876,
+          "tweet_count": 5683
+        },
+        "url": "",
+        "username": "Natsumejuri",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

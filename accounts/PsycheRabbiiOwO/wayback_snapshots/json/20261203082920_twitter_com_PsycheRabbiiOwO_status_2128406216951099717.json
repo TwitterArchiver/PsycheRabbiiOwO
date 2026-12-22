@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "id": "1129067985451118593",
+          "name": "Physical Education"
+        }
+      }
+    ],
+    "conversation_id": "2128406216951099717",
+    "created_at": "2026-12-03T08:29:20.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:29:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128406216951099717"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2094314009973637120",
+          "start": 3,
+          "username": "xi8964baozi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128406216951099717",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128328396468048336",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xi8964baozi: 中国官方能允许同性恋出现的地方只有在宣传艾滋病防御的时候😁但是同性恋一如果有了什么类似花滑选手夺奖的正面事迹，官方立马就会阻止其展现在公共场所面前，这就是所谓的“不支持不反对”🤣\n\n明眼人都能看出来这实际上就是在暗地里打压性少数，目的是让性少数…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 751,
+        "media_key": "3_2128328384350760960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYlXY6KbsAAleKx.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1129067985451118593",
+              "name": "Physical Education"
+            }
+          }
+        ],
+        "conversation_id": "2128406216951099717",
+        "created_at": "2026-12-03T08:29:20.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:29:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128406216951099717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2094314009973637120",
+              "start": 3,
+              "username": "xi8964baozi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128406216951099717",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128328396468048336",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xi8964baozi: 中国官方能允许同性恋出现的地方只有在宣传艾滋病防御的时候😁但是同性恋一如果有了什么类似花滑选手夺奖的正面事迹，官方立马就会阻止其展现在公共场所面前，这就是所谓的“不支持不反对”🤣\n\n明眼人都能看出来这实际上就是在暗地里打压性少数，目的是让性少数…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128328384350760960"
+          ]
+        },
+        "author_id": "2094314009973637120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1129067985451118593",
+              "name": "Physical Education"
+            }
+          }
+        ],
+        "conversation_id": "2128328396468048336",
+        "created_at": "2026-12-03T03:20:06.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T04:20:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128328396468048336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AzdZGmYqAd",
+              "end": 166,
+              "expanded_url": "https://x.com/xi8964baozi/status/2128328396468048336/photo/1",
+              "media_key": "3_2128328384350760960",
+              "start": 143,
+              "url": "https://t.co/AzdZGmYqAd"
+            },
+            {
+              "display_url": "x.com/whyyoutouzhele…",
+              "end": 190,
+              "expanded_url": "https://twitter.com/whyyoutouzhele/status/2128247854128910435",
+              "start": 167,
+              "url": "https://t.co/sqF8MDmJHf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128328396468048336",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128328384350760960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 805,
+          "like_count": 82,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128247854128910435",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "中国官方能允许同性恋出现的地方只有在宣传艾滋病防御的时候😁但是同性恋一如果有了什么类似花滑选手夺奖的正面事迹，官方立马就会阻止其展现在公共场所面前，这就是所谓的“不支持不反对”🤣\n\n明眼人都能看出来这实际上就是在暗地里打压性少数，目的是让性少数存在感越来越低，从生育观念上巩固社会秩序 https://t.co/AzdZGmYqAd https://t.co/sqF8MDmJHf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2128406216951099717",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1603,
+          "following_count": 2066,
+          "like_count": 25819,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4184
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T06:41:44.000Z",
+        "description": "She/her/17 以后想当历史老师\n社会主义女性主义/不婚主义者/LGBT权利的坚定支持者\n喜欢历史，主要了解国际共运的历史",
+        "id": "2094314009973637120",
+        "is_identity_verified": false,
+        "location": "康米天国",
+        "most_recent_tweet_id": "2128403604801458507",
+        "name": "老吴",
+        "pinned_tweet_id": "2127078860969976238",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2094314009973637120/1788160511",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121998423419498496/JARMQu7L_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 192,
+          "following_count": 23,
+          "like_count": 868,
+          "listed_count": 5,
+          "media_count": 46,
+          "tweet_count": 811
+        },
+        "url": "",
+        "username": "xi8964baozi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

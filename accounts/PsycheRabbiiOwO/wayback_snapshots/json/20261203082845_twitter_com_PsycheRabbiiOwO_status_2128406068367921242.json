@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2128117368979435698",
+    "created_at": "2026-12-03T08:28:45.000Z",
+    "display_text_range": [
+      18,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T09:28:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128406068367921242"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2045224199120191488",
+          "start": 0,
+          "username": "qwqcon"
+        },
+        {
+          "end": 17,
+          "id": "2032436888334946304",
+          "start": 8,
+          "username": "guisuwer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128406068367921242",
+    "in_reply_to_user_id": "2045224199120191488",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128335073963585863",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qwqcon @guisuwer 羡慕"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2128117368979435698",
+        "created_at": "2026-12-03T08:28:45.000Z",
+        "display_text_range": [
+          18,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T09:28:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128406068367921242"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2045224199120191488",
+              "start": 0,
+              "username": "qwqcon"
+            },
+            {
+              "end": 17,
+              "id": "2032436888334946304",
+              "start": 8,
+              "username": "guisuwer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128406068367921242",
+        "in_reply_to_user_id": "2045224199120191488",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128335073963585863",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qwqcon @guisuwer 羡慕"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2045224199120191488",
+        "conversation_id": "2128117368979435698",
+        "created_at": "2026-12-03T03:46:38.000Z",
+        "display_text_range": [
+          10,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T04:46:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128335073963585863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2032436888334946304",
+              "start": 0,
+              "username": "guisuwer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128335073963585863",
+        "in_reply_to_user_id": "2032436888334946304",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 671,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128314717525721511",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@guisuwer 可我是中产者"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2128406068367921242",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1603,
+          "following_count": 2066,
+          "like_count": 25818,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4183
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T19:34:04.000Z",
+        "description": "09 | 🍥 HRT 2026.2.21 | 洛天依\nLow-energy 🤕 迷惑DM無視🚫\n友達 @luoaowoo | 猫 @Progynocat",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 60,
+                "start": 51,
+                "username": "luoaowoo"
+              },
+              {
+                "end": 76,
+                "start": 65,
+                "username": "Progynocat"
+              }
+            ]
+          }
+        },
+        "id": "2045224199120191488",
+        "is_identity_verified": false,
+        "location": "Your WiFi ",
+        "most_recent_tweet_id": "2128405778700923242",
+        "name": "浅葱🏳️‍⚧️",
+        "pinned_tweet_id": "2126513987097346410",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045224199120191488/1794970924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122876526630936576/hDyNN_if_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1596,
+          "following_count": 1324,
+          "like_count": 2969,
+          "listed_count": 1,
+          "media_count": 131,
+          "tweet_count": 1997
+        },
+        "url": "",
+        "username": "qwqcon",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-13T12:41:49.000Z",
+        "description": "无性恋｜性别流动\n生产日期：2009.2.21\n亚文化小子\n不喜欢性行为，会感到心里不适和反胃\n一般性情友善，被惹怒了就会暴躁，欢迎所有朋友",
+        "id": "2032436888334946304",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128393174100136378",
+        "name": "NEGEV♠️🍥",
+        "pinned_tweet_id": "2083621309628723328",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032436888334946304/1796216182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128111016512978944/OctqF7ax_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 84,
+          "like_count": 1113,
+          "listed_count": 0,
+          "media_count": 163,
+          "tweet_count": 484
+        },
+        "url": "",
+        "username": "guisuwer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

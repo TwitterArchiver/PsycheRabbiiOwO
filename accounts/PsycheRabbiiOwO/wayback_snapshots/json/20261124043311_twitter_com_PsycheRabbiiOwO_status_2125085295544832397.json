@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2125085295544832397",
+    "created_at": "2026-11-24T04:33:11.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T05:33:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125085295544832397"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/leyueno/status…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/leyueno/status/2125071964985500159",
+          "start": 31,
+          "url": "https://t.co/zGNQhKJ6gj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125085295544832397",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125071964985500159",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "完全同意，想要权利就好好看着女拳是怎么过来的，不要重蹈覆辙。 https://t.co/zGNQhKJ6gj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2125085295544832397",
+        "created_at": "2026-11-24T04:33:11.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T05:33:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125085295544832397"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/leyueno/status…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/leyueno/status/2125071964985500159",
+              "start": 31,
+              "url": "https://t.co/zGNQhKJ6gj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125085295544832397",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125071964985500159",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "完全同意，想要权利就好好看着女拳是怎么过来的，不要重蹈覆辙。 https://t.co/zGNQhKJ6gj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1499748333170032641",
+        "conversation_id": "2125010345584722177",
+        "created_at": "2026-11-24T03:40:13.000Z",
+        "display_text_range": [
+          17,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T04:40:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125071964985500159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1768935696646238208",
+              "start": 0,
+              "username": "PsycheRabbiiOwO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125071964985500159",
+        "in_reply_to_user_id": "1768935696646238208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125010345584722177",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PsycheRabbiiOwO 完全同意，想要权利就好好看着女拳是怎么过来的，不要重蹈覆辙。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2125085295544832397",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1563,
+          "following_count": 1967,
+          "like_count": 24843,
+          "listed_count": 1,
+          "media_count": 475,
+          "tweet_count": 4035
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-03-04T14:07:52.000Z",
+        "description": "",
+        "id": "1499748333170032641",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125084893608808950",
+        "name": "月の乐精灵",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124934008362639360/w2Q1tcYv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 60,
+          "like_count": 110,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 285
+        },
+        "url": "",
+        "username": "LeYueno",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

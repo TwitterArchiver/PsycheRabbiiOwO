@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126654339553108011",
+    "created_at": "2026-11-28T12:28:00.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T13:28:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126654339553108011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2797632889",
+          "start": 3,
+          "username": "gundam_cherudim"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126654339553108011",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2044259604218163436",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gundam_cherudim: 我再说一遍，LGBT在中国被打压，不是因为你和境外势力切割得不够干净。\n而是因为把你和境外势力联系起来，就可以把政府的打压意图隐藏在民意的背后，从而让政府在外交和历史上规避歧视迫害的指控。\n而之所以要打压你，仅仅是因为你是一种可以不依赖…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126654339553108011",
+        "created_at": "2026-11-28T12:28:00.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:28:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126654339553108011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2797632889",
+              "start": 3,
+              "username": "gundam_cherudim"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126654339553108011",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2044259604218163436",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gundam_cherudim: 我再说一遍，LGBT在中国被打压，不是因为你和境外势力切割得不够干净。\n而是因为把你和境外势力联系起来，就可以把政府的打压意图隐藏在民意的背后，从而让政府在外交和历史上规避歧视迫害的指控。\n而之所以要打压你，仅仅是因为你是一种可以不依赖…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2797632889",
+        "conversation_id": "2044259604218163436",
+        "created_at": "2026-04-15T03:40:44.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-04-15T04:40:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2044259604218163436"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2044259604218163436",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 28,
+          "impression_count": 7272,
+          "like_count": 208,
+          "quote_count": 1,
+          "reply_count": 7,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "我再说一遍，LGBT在中国被打压，不是因为你和境外势力切割得不够干净。\n而是因为把你和境外势力联系起来，就可以把政府的打压意图隐藏在民意的背后，从而让政府在外交和历史上规避歧视迫害的指控。\n而之所以要打压你，仅仅是因为你是一种可以不依赖官方叙事，从而不能完全掌控的身份认同。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126654339553108011",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1583,
+          "following_count": 2031,
+          "like_count": 25338,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4117
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-09-08T09:45:09.000Z",
+        "description": "华人, Senior SDE, SRS post-op Feminist, anti-Communism, technolibertarianism, Slava Ukraini, pro-Israel, Zionist, 华人=Huaren≠Chinese",
+        "id": "2797632889",
+        "is_identity_verified": false,
+        "location": "The Matrix",
+        "most_recent_tweet_id": "2126597596680720599",
+        "name": "Just a programmer 🏳️‍🌈🏳️‍⚧️🇺🇦🇮🇱✡️👩‍💻",
+        "pinned_tweet_id": "2044259604218163436",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2797632889/1652157434",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1613557249930330114/nKMAuZ2B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 750,
+          "following_count": 933,
+          "like_count": 8994,
+          "listed_count": 3,
+          "media_count": 98,
+          "tweet_count": 5828
+        },
+        "url": "",
+        "username": "gundam_cherudim",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

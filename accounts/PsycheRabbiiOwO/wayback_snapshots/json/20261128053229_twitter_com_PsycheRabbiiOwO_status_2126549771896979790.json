@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126549771896979790",
+    "created_at": "2026-11-28T05:32:29.000Z",
+    "display_text_range": [
+      0,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:32:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126549771896979790"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2069095769014202369",
+          "start": 3,
+          "username": "FreqReboost"
+        },
+        {
+          "end": 29,
+          "id": "1119839379558522885",
+          "start": 17,
+          "username": "Sarfariland"
+        },
+        {
+          "end": 39,
+          "id": "2012631283898187776",
+          "start": 30,
+          "username": "youy1qwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126549771896979790",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126322219110506703",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FreqReboost: @Sarfariland @youy1qwq 哦哦哦还有阴游玩的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126549771896979790",
+        "created_at": "2026-11-28T05:32:29.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:32:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126549771896979790"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2069095769014202369",
+              "start": 3,
+              "username": "FreqReboost"
+            },
+            {
+              "end": 29,
+              "id": "1119839379558522885",
+              "start": 17,
+              "username": "Sarfariland"
+            },
+            {
+              "end": 39,
+              "id": "2012631283898187776",
+              "start": 30,
+              "username": "youy1qwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126549771896979790",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126322219110506703",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FreqReboost: @Sarfariland @youy1qwq 哦哦哦还有阴游玩的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2069095769014202369",
+        "conversation_id": "2126157546457285107",
+        "created_at": "2026-11-27T14:28:16.000Z",
+        "display_text_range": [
+          23,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:28:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126322219110506703"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1119839379558522885",
+              "start": 0,
+              "username": "Sarfariland"
+            },
+            {
+              "end": 22,
+              "id": "2012631283898187776",
+              "start": 13,
+              "username": "youy1qwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126322219110506703",
+        "in_reply_to_user_id": "1119839379558522885",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 8686,
+          "like_count": 436,
+          "quote_count": 3,
+          "reply_count": 9,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126255656709837052",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sarfariland @youy1qwq 哦哦哦还有阴游玩的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126549771896979790",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1582,
+          "following_count": 2029,
+          "like_count": 25260,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4107
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-22T16:31:51.000Z",
+        "description": "16 | fox dragon | furry | 龙控 | low EQ | 直的 | 4key player | digital circuit | DRSSTC | double class-E SSTC | idiot | 676767 | 不🈷 | 转推有怪东西 | 推止于推 |",
+        "id": "2069095769014202369",
+        "is_identity_verified": false,
+        "location": "U T O P I A",
+        "most_recent_tweet_id": "2126378257755123983",
+        "name": "FreqReboost_频升",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2069095769014202369/1789873042",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109110828893188096/Wuqvw8cN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 143,
+          "like_count": 2872,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 243
+        },
+        "url": "",
+        "username": "FreqReboost",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-04-21T05:44:48.000Z",
+        "description": "",
+        "id": "1119839379558522885",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126398246096621795",
+        "name": "Sarfariland",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8,
+          "following_count": 282,
+          "like_count": 67,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 62
+        },
+        "url": "",
+        "username": "Sarfariland",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-17T21:01:14.000Z",
+        "description": "ASD｜ADHD｜双相情感障碍｜蓝v互关｜感谢你的关注！希望给大家带来一点开心w｜欢迎投稿",
+        "id": "2012631283898187776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126523879711527324",
+        "name": "由依🍥",
+        "pinned_tweet_id": "2125590333488820279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012631283898187776/1770344770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2013914887219449856/H9ph0zAm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21157,
+          "following_count": 3893,
+          "like_count": 9104,
+          "listed_count": 48,
+          "media_count": 2928,
+          "tweet_count": 4898
+        },
+        "url": "",
+        "username": "youy1qwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

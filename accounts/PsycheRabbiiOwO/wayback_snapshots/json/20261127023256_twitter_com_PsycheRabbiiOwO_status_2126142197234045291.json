@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+          "id": "1557696848252391426",
+          "name": "Financial Services Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "1139229087682068480",
+          "name": "Tether cryptocurrency"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1139229087682068480",
+          "name": "Tether cryptocurrency"
+        }
+      }
+    ],
+    "conversation_id": "2126142197234045291",
+    "created_at": "2026-11-27T02:32:56.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T03:32:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126142197234045291"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1668037836996771840",
+          "start": 3,
+          "username": "cha_li_jin"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126142197234045291",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126033439052964342",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cha_li_jin: 反正我是不能理解跨性别身份政治\n成为社群意见领袖的人大部分都有几个共同点：炒作，偏激，表演性人格\n\n互联网时代只有脸够厚，言论够炸裂，够会炒作的人才能被看见\n\n而代表社群方向的正是这么一群人\n\n善良的人只会被埋没甚至是被这种身份政治产生的同理心牵…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2126142197234045291",
+        "created_at": "2026-11-27T02:32:56.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:32:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126142197234045291"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1668037836996771840",
+              "start": 3,
+              "username": "cha_li_jin"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126142197234045291",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126033439052964342",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cha_li_jin: 反正我是不能理解跨性别身份政治\n成为社群意见领袖的人大部分都有几个共同点：炒作，偏激，表演性人格\n\n互联网时代只有脸够厚，言论够炸裂，够会炒作的人才能被看见\n\n而代表社群方向的正是这么一群人\n\n善良的人只会被埋没甚至是被这种身份政治产生的同理心牵…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1668037836996771840",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "913142676819648512",
+              "name": "Cryptocurrencies"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1139229087682068480",
+              "name": "Tether cryptocurrency"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1484181943616884743",
+              "name": "Cryptocoins"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cryptocurrency",
+              "id": "1492162686204854274",
+              "name": "Digital assets & cryptocurrency"
+            }
+          }
+        ],
+        "conversation_id": "2126033439052964342",
+        "created_at": "2026-11-26T19:20:46.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T20:20:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126033439052964342"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ally37to/statu…",
+              "end": 149,
+              "expanded_url": "https://twitter.com/ally37to/status/2125936577084039541",
+              "start": 126,
+              "url": "https://t.co/gAhucChAqh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126033439052964342",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "反正我是不能理解跨性别身份政治\n成为社群意见领袖的人大部分都有几个共同点：炒作，偏激，表演性人格\n\n互联网时代只有脸够厚，言论够炸裂，够会炒作的人才能被看见\n\n而代表社群方向的正是这么一群人\n\n善良的人只会被埋没甚至是被这种身份政治产生的同理心牵着走\n\n而意见领袖可能可能仅仅是抱着想要被看见，想要被追捧甚至是嘲弄别人的心态，只是在体验地球ol创造模式，冷静的利用可以利用的一切去达成目的，甚至可以是说的东西自己都不信，这种人是存在的\n\n所以说日子人才是版本答案有没有懂的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1719,
+          "like_count": 44,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125936577084039541",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "反正我是不能理解跨性别身份政治\n成为社群意见领袖的人大部分都有几个共同点：炒作，偏激，表演性人格\n\n互联网时代只有脸够厚，言论够炸裂，够会炒作的人才能被看见\n\n而代表社群方向的正是这么一群人\n\n善良的人只会被埋没甚至是被这种身份政治产生的同理心牵着走 https://t.co/gAhucChAqh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126142197234045291",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1569,
+          "following_count": 2013,
+          "like_count": 25038,
+          "listed_count": 1,
+          "media_count": 477,
+          "tweet_count": 4074
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-11T23:29:56.000Z",
+        "description": "服从管理，积极改造，重新做人\n努力拍出高质量图…\n另一种可能性：@tashigan1230",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 32,
+                "username": "tashigan1230"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/tsaritsynQAQ",
+                "end": 23,
+                "expanded_url": "https://t.me/tsaritsynQAQ",
+                "start": 0,
+                "url": "https://t.co/YV2DCyV2Ml"
+              }
+            ]
+          }
+        },
+        "id": "1668037836996771840",
+        "is_identity_verified": false,
+        "location": "我家客厅共和国",
+        "most_recent_tweet_id": "2126033439052964342",
+        "name": "AAA察里津拖拉机批发",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1668037836996771840/1792755957",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100539335737286656/RdgTdltw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12008,
+          "following_count": 819,
+          "like_count": 20368,
+          "listed_count": 71,
+          "media_count": 434,
+          "tweet_count": 3807
+        },
+        "url": "https://t.co/YV2DCyV2Ml",
+        "username": "cha_li_jin",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

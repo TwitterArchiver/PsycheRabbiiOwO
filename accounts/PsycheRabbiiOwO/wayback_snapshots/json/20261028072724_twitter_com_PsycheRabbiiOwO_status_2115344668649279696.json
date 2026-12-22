@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2115344659266584577"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2115344668649279696",
+    "created_at": "2026-10-28T07:27:24.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T08:27:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115344668649279696"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/GaVGEVeQ5g",
+          "end": 29,
+          "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2115344668649279696/photo/1",
+          "media_key": "3_2115344659266584577",
+          "start": 6,
+          "url": "https://t.co/GaVGEVeQ5g"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115344668649279696",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2115344659266584577"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这谁绷得住 https://t.co/GaVGEVeQ5g"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 445,
+        "media_key": "3_2115344659266584577",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVs2wpEawAEjS5Y.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115344659266584577"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2115344668649279696",
+        "created_at": "2026-10-28T07:27:24.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T08:27:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115344668649279696"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/GaVGEVeQ5g",
+              "end": 29,
+              "expanded_url": "https://x.com/PsycheRabbiiOwO/status/2115344668649279696/photo/1",
+              "media_key": "3_2115344659266584577",
+              "start": 6,
+              "url": "https://t.co/GaVGEVeQ5g"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115344668649279696",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115344659266584577"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这谁绷得住 https://t.co/GaVGEVeQ5g"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2115344668649279696",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1550,
+          "following_count": 1924,
+          "like_count": 24276,
+          "listed_count": 1,
+          "media_count": 477,
+          "tweet_count": 3974
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

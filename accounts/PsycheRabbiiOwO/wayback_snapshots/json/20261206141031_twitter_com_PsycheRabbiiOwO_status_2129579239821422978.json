@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2129579239821422978",
+    "created_at": "2026-12-06T14:10:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T15:10:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129579239821422978"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1675120559263481856",
+          "start": 3,
+          "username": "cfg014412874380"
+        },
+        {
+          "end": 28,
+          "id": "1602328096622800896",
+          "start": 21,
+          "username": "dutyge"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129579239821422978",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129438900469055920",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @cfg014412874380: @dutyge 这辆大巴上基本上都是低收入返乡的打工人，他们长期被规训，而且承担不了任何风险，破坏汽车对他们意味着可能要有一大笔的赔偿，他们无力承担这笔赔偿，假设有个人破坏车窗然后大家都跑下来了，事后要赔偿的时候大家一定会把责任全甩给那…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2129579239821422978",
+        "created_at": "2026-12-06T14:10:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T15:10:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129579239821422978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1675120559263481856",
+              "start": 3,
+              "username": "cfg014412874380"
+            },
+            {
+              "end": 28,
+              "id": "1602328096622800896",
+              "start": 21,
+              "username": "dutyge"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129579239821422978",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129438900469055920",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @cfg014412874380: @dutyge 这辆大巴上基本上都是低收入返乡的打工人，他们长期被规训，而且承担不了任何风险，破坏汽车对他们意味着可能要有一大笔的赔偿，他们无力承担这笔赔偿，假设有个人破坏车窗然后大家都跑下来了，事后要赔偿的时候大家一定会把责任全甩给那…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1675120559263481856",
+        "conversation_id": "2129392416633630834",
+        "created_at": "2026-12-06T04:52:51.000Z",
+        "display_text_range": [
+          8,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T05:52:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129438900469055920"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "1602328096622800896",
+              "start": 0,
+              "username": "dutyge"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129438900469055920",
+        "in_reply_to_user_id": "1602328096622800896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 7559,
+          "like_count": 291,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129392416633630834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dutyge 这辆大巴上基本上都是低收入返乡的打工人，他们长期被规训，而且承担不了任何风险，破坏汽车对他们意味着可能要有一大笔的赔偿，他们无力承担这笔赔偿，假设有个人破坏车窗然后大家都跑下来了，事后要赔偿的时候大家一定会把责任全甩给那个破窗的人，这就是这些人又可怜但是又可恨的地方"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 47,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 24,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2129579239821422978",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1614,
+          "following_count": 2084,
+          "like_count": 26120,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4225
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-01T12:34:05.000Z",
+        "description": "",
+        "id": "1675120559263481856",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2129578292131004505",
+        "name": "小长今",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1824034385018208256/oOmCwW_K_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 96,
+          "following_count": 334,
+          "like_count": 31,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 1587
+        },
+        "url": "",
+        "username": "cfg014412874380",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-12-12T15:42:59.000Z",
+        "description": "失业报道采集检索",
+        "id": "1602328096622800896",
+        "is_identity_verified": false,
+        "location": "颐和园路",
+        "most_recent_tweet_id": "2129529933777313925",
+        "name": "失业观察日报",
+        "pinned_tweet_id": "1704100809909080560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1602328096622800896/1743745577",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1913529297802756096/Zhm8-Qqy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 59205,
+          "following_count": 79,
+          "like_count": 0,
+          "listed_count": 280,
+          "media_count": 9418,
+          "tweet_count": 15793
+        },
+        "url": "",
+        "username": "dutyge",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

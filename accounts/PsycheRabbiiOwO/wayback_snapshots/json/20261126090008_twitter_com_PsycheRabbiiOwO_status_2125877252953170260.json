@@ -1,0 +1,383 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2124553722172768258"
+      ],
+      "media_source_tweet_id": [
+        "2124553743089684946"
+      ]
+    },
+    "author_id": "1768935696646238208",
+    "conversation_id": "2125877252953170260",
+    "created_at": "2026-11-26T09:00:08.000Z",
+    "display_text_range": [
+      0,
+      71
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T10:00:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125877252953170260"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1162349311843287041",
+          "start": 3,
+          "username": "SangraAni"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/fnNh1Rt500",
+          "end": 71,
+          "expanded_url": "https://x.com/27potatisar/status/2124553743089684946/photo/1?a=2YfM7ivz2fQGa0Xwm5Q&s=46",
+          "media_key": "16_2124553722172768258",
+          "start": 48,
+          "url": "https://t.co/fnNh1Rt500"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125877252953170260",
+    "lang": "ru",
+    "media_metadata": [
+      {
+        "media_key": "16_2124553722172768258"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1220
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125540958779359686",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SangraAni: \"Где вы видите себя через 5 лет\"\nhttps://t.co/fnNh1Rt500"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "16_2124553722172768258",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HXvuWpxXgAIeM_k.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HXvuWpxXgAIeM_k.mp4"
+          }
+        ],
+        "width": 550
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2124553722172768258"
+          ],
+          "media_source_tweet_id": [
+            "2124553743089684946"
+          ]
+        },
+        "author_id": "1768935696646238208",
+        "conversation_id": "2125877252953170260",
+        "created_at": "2026-11-26T09:00:08.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T10:00:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125877252953170260"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1162349311843287041",
+              "start": 3,
+              "username": "SangraAni"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fnNh1Rt500",
+              "end": 71,
+              "expanded_url": "https://x.com/27potatisar/status/2124553743089684946/photo/1?a=2YfM7ivz2fQGa0Xwm5Q&s=46",
+              "media_key": "16_2124553722172768258",
+              "start": 48,
+              "url": "https://t.co/fnNh1Rt500"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125877252953170260",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "16_2124553722172768258"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1220
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125540958779359686",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SangraAni: \"Где вы видите себя через 5 лет\"\nhttps://t.co/fnNh1Rt500"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2124553722172768258"
+          ],
+          "media_source_tweet_id": [
+            "2124553743089684946"
+          ]
+        },
+        "author_id": "1162349311843287041",
+        "conversation_id": "2125540958779359686",
+        "created_at": "2026-11-25T10:43:49.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T11:43:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125540958779359686"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fnNh1Rt500",
+              "end": 56,
+              "expanded_url": "https://x.com/27potatisar/status/2124553743089684946/photo/1?a=2YfM7ivz2fQGa0Xwm5Q&s=46",
+              "media_key": "16_2124553722172768258",
+              "start": 33,
+              "url": "https://t.co/fnNh1Rt500"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125540958779359686",
+        "lang": "ru",
+        "media_metadata": [
+          {
+            "media_key": "16_2124553722172768258"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 504,
+          "impression_count": 32871,
+          "like_count": 4351,
+          "quote_count": 17,
+          "reply_count": 51,
+          "retweet_count": 1220
+        },
+        "reply_settings": "everyone",
+        "text": "\"Где вы видите себя через 5 лет\"\nhttps://t.co/fnNh1Rt500"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2124553722172768258"
+          ]
+        },
+        "author_id": "1934660314144100352",
+        "conversation_id": "2124553743089684946",
+        "created_at": "2026-11-22T17:20:59.000Z",
+        "display_text_range": [
+          0,
+          242
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T18:20:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124553743089684946"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/6BqBdh24jl",
+              "end": 266,
+              "expanded_url": "https://x.com/27potatisar/status/2124553743089684946/photo/1",
+              "media_key": "16_2124553722172768258",
+              "start": 243,
+              "url": "https://t.co/6BqBdh24jl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124553743089684946",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "16_2124553722172768258"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2968,
+          "impression_count": 174764,
+          "like_count": 17030,
+          "quote_count": 25,
+          "reply_count": 109,
+          "retweet_count": 995
+        },
+        "reply_settings": "everyone",
+        "text": "Told my parents that I don't want a birthday.\nI just want it to be a regular day cause I despise being the center of attention.\nToday I learn that they're planning on dragging me to church for some concert then inviting a bunch of family home https://t.co/6BqBdh24jl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2125877252953170260",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1566,
+          "following_count": 2004,
+          "like_count": 24960,
+          "listed_count": 1,
+          "media_count": 475,
+          "tweet_count": 4064
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-08-16T13:04:22.000Z",
+        "description": "Artist | 22 years old | Communist | I live in Russia and am a femboy with a huge ass) OwO My main Twitter account is https://t.co/LNZWgVwiEk",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.com/trapsapiens?t=…",
+                "end": 140,
+                "expanded_url": "https://x.com/trapsapiens?t=zK",
+                "start": 117,
+                "url": "https://t.co/LNZWgVwiEk"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "donationalerts.com/r/sangra_anima…",
+                "end": 23,
+                "expanded_url": "https://www.donationalerts.com/r/sangra_animation",
+                "start": 0,
+                "url": "https://t.co/Xj8CC5QuWo"
+              }
+            ]
+          }
+        },
+        "id": "1162349311843287041",
+        "is_identity_verified": false,
+        "location": "Россия ",
+        "most_recent_tweet_id": "2125842283190706545",
+        "name": "🏳️‍🌈Sangra Animation 🏳️‍🌈♠️",
+        "pinned_tweet_id": "2042479740024443322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1162349311843287041/1779817919",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2062181777964199937/WFkAwg_a_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1392,
+          "following_count": 403,
+          "like_count": 46466,
+          "listed_count": 102,
+          "media_count": 1799,
+          "tweet_count": 14677
+        },
+        "url": "https://t.co/Xj8CC5QuWo",
+        "username": "SangraAni",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

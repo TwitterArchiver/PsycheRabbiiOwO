@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2129912631968596290",
+    "created_at": "2026-12-07T12:15:17.000Z",
+    "display_text_range": [
+      0,
+      79
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T13:15:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129912631968596290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2044319134326964224",
+          "start": 3,
+          "username": "Axeria8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129912631968596290",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129875722370236799",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @Axeria8964: 越推崇男子气概的国家，人均GDP越低，寿命越短。说明这个地区想要男性进入一种无视生活质量，无视身体健康，无视心理健康的机器状态"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2129912631968596290",
+        "created_at": "2026-12-07T12:15:17.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T13:15:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129912631968596290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2044319134326964224",
+              "start": 3,
+              "username": "Axeria8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129912631968596290",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129875722370236799",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @Axeria8964: 越推崇男子气概的国家，人均GDP越低，寿命越短。说明这个地区想要男性进入一种无视生活质量，无视身体健康，无视心理健康的机器状态"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044319134326964224",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2129875722370236799",
+        "created_at": "2026-12-07T09:48:38.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T10:48:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129875722370236799"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129875722370236799",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 607,
+          "like_count": 24,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "other",
+        "text": "越推崇男子气概的国家，人均GDP越低，寿命越短。说明这个地区想要男性进入一种无视生活质量，无视身体健康，无视心理健康的机器状态"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4et0",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 47,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 24,
+                "url": "https://t.co/EvAZCy4et0"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2129912631968596290",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1612,
+          "following_count": 2086,
+          "like_count": 26238,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4234
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T07:37:25.000Z",
+        "description": "MtX💛🤍💜🖤 08 #kovaak #apex\nhrt2024.4.20  \n我7k粉账号怎么被封了@xldmtx\n儿子们@tw1lighting @derek_dr12 @foxnack114514 @laybaka1",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 18,
+                "start": 11,
+                "tag": "kovaak"
+              },
+              {
+                "end": 24,
+                "start": 19,
+                "tag": "apex"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 58,
+                "start": 51,
+                "username": "xldmtx"
+              },
+              {
+                "end": 74,
+                "start": 62,
+                "username": "tw1lighting"
+              },
+              {
+                "end": 86,
+                "start": 75,
+                "username": "derek_dr12"
+              },
+              {
+                "end": 101,
+                "start": 87,
+                "username": "foxnack114514"
+              },
+              {
+                "end": 111,
+                "start": 102,
+                "username": "laybaka1"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "discord.gg/pYdrb2uDT",
+                "end": 23,
+                "expanded_url": "https://discord.gg/pYdrb2uDT",
+                "start": 0,
+                "url": "https://t.co/cRxTMrVAns"
+              }
+            ]
+          }
+        },
+        "id": "2044319134326964224",
+        "is_identity_verified": false,
+        "location": "@iHateTheWorld",
+        "most_recent_tweet_id": "2129902045465579716",
+        "name": "翎",
+        "pinned_tweet_id": "2116148266970788181",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044319134326964224/1796455528",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124178583509954560/isqilCIB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 715,
+          "following_count": 638,
+          "like_count": 49123,
+          "listed_count": 5,
+          "media_count": 880,
+          "tweet_count": 6654
+        },
+        "url": "https://t.co/cRxTMrVAns",
+        "username": "Axeria8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

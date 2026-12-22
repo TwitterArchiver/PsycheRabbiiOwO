@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126657925926236567",
+    "created_at": "2026-11-28T12:42:15.000Z",
+    "display_text_range": [
+      0,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T13:42:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126657925926236567"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kkjbu9/status/…",
+          "end": 33,
+          "expanded_url": "https://twitter.com/kkjbu9/status/2126617868284371391",
+          "start": 10,
+          "url": "https://t.co/vKyY7rjmgU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126657925926236567",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126617868284371391",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "死眠少女来了你们聊 https://t.co/vKyY7rjmgU"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126657925926236567",
+        "created_at": "2026-11-28T12:42:15.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:42:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126657925926236567"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kkjbu9/status/…",
+              "end": 33,
+              "expanded_url": "https://twitter.com/kkjbu9/status/2126617868284371391",
+              "start": 10,
+              "url": "https://t.co/vKyY7rjmgU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126657925926236567",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126617868284371391",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "死眠少女来了你们聊 https://t.co/vKyY7rjmgU"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124497196917702656",
+        "conversation_id": "2126334026889990288",
+        "created_at": "2026-11-28T10:03:05.000Z",
+        "display_text_range": [
+          33,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T11:03:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126617868284371391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2083520082576322560",
+              "start": 0,
+              "username": "Sakamotoo23"
+            },
+            {
+              "end": 22,
+              "id": "354152660",
+              "start": 13,
+              "username": "CSanpang"
+            },
+            {
+              "end": 32,
+              "id": "2078779772361232385",
+              "start": 23,
+              "username": "okaoluvp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126617868284371391",
+        "in_reply_to_user_id": "2083520082576322560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 222,
+          "like_count": 1,
+          "quote_count": 1,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126569961334468737",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sakamotoo23 @CSanpang @okaoluvp 死后也可以的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126657925926236567",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1583,
+          "following_count": 2031,
+          "like_count": 25346,
+          "listed_count": 1,
+          "media_count": 478,
+          "tweet_count": 4122
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T13:37:12.000Z",
+        "description": "Nothing is impossible",
+        "id": "2124497196917702656",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2126654611666649394",
+        "name": "kk",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124497196917702656/1795355147",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124499584642600960/F7AmqIyV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63,
+          "following_count": 275,
+          "like_count": 327,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 258
+        },
+        "url": "",
+        "username": "kkjbu9",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T11:48:47.000Z",
+        "description": "",
+        "id": "2083520082576322560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126570954730115072",
+        "name": "Sakamoto",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 13,
+          "like_count": 19,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 61
+        },
+        "url": "",
+        "username": "Sakamotoo23",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

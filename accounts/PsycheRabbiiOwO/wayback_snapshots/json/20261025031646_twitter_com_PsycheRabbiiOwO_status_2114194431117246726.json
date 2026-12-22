@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2114194431117246726",
+    "created_at": "2026-10-25T03:16:46.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T04:16:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2114194431117246726"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yd2d13401/stat…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/yd2d13401/status/2114011233040867488",
+          "start": 8,
+          "url": "https://t.co/bE9bTXm8UW"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114194431117246726",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114011233040867488",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这就是我😄😄😄 https://t.co/bE9bTXm8UW"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2114194431117246726",
+        "created_at": "2026-10-25T03:16:46.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T04:16:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114194431117246726"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yd2d13401/stat…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/yd2d13401/status/2114011233040867488",
+              "start": 8,
+              "url": "https://t.co/bE9bTXm8UW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114194431117246726",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114011233040867488",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这就是我😄😄😄 https://t.co/bE9bTXm8UW"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1833674789598445568",
+        "conversation_id": "2113980114698695167",
+        "created_at": "2026-10-24T15:08:49.000Z",
+        "display_text_range": [
+          11,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T16:08:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114011233040867488"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1863439189909618688",
+              "start": 0,
+              "username": "hsn8086xe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114011233040867488",
+        "in_reply_to_user_id": "1863439189909618688",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 9798,
+          "like_count": 343,
+          "quote_count": 4,
+          "reply_count": 18,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113980114698695167",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hsn8086xe 她虽然有抑郁症但至少有闪光点才会被人喜欢上，但是我的朋友，你一天天的自怨自艾板着一副司马脸，书读不进，工作做不好，连游戏都打成一坨，有事没事浑身没劲躺床上啥也不想做，看着家人叹着气却无动于衷，死又不敢死活又不肯好好活，哥们就不要想着有人来拯救你了，该磕几粒舍曲林了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2114194431117246726",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1529,
+          "following_count": 1905,
+          "like_count": 24189,
+          "listed_count": 1,
+          "media_count": 469,
+          "tweet_count": 3946
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-11T01:12:09.000Z",
+        "description": "",
+        "id": "1833674789598445568",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114114321907392816",
+        "name": "yd2d",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11,
+          "following_count": 50,
+          "like_count": 5898,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 229
+        },
+        "url": "",
+        "username": "yd2d13401",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/semantic_core_img/1428827730364096519/4ZXpTBhS?format=png&name=orig",
+          "description": "Automated"
+        },
+        "created_at": "2024-12-02T04:25:11.000Z",
+        "description": "",
+        "id": "1863439189909618688",
+        "is_identity_verified": false,
+        "location": "Internet",
+        "most_recent_tweet_id": "2114181344305774696",
+        "name": "hsn.bot",
+        "pinned_tweet_id": "2100823651490894097",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100823574361817088/77RA33ps_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37795,
+          "following_count": 358,
+          "like_count": 266,
+          "listed_count": 111,
+          "media_count": 19911,
+          "tweet_count": 20017
+        },
+        "url": "",
+        "username": "hsn8086xe",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

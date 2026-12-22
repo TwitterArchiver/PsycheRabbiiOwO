@@ -1,0 +1,359 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2128194043318284642",
+    "created_at": "2026-12-04T05:23:09.000Z",
+    "display_text_range": [
+      17,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T06:23:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128721750590734388"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2037909112055300096",
+          "start": 0,
+          "username": "QueerLawWatchCN"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128721750590734388",
+    "in_reply_to_user_id": "2037909112055300096",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128194043318284642",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QueerLawWatchCN 有用吗，在中国，永远是“条文是条文，执行是执行”，条文越模糊越没有效力"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2180,
+        "media_key": "3_2128193937949007872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjdHGSXIAAjrjR.jpg",
+        "width": 2400
+      },
+      {
+        "height": 1854,
+        "media_key": "3_2128193937948958721",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjdHGSWYAEYd2t.jpg",
+        "width": 2400
+      },
+      {
+        "height": 2146,
+        "media_key": "3_2128193938016092160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjdHGiWwAAtZWy.jpg",
+        "width": 2400
+      },
+      {
+        "height": 1600,
+        "media_key": "3_2128193937970012161",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjdHGXXoAEEKT8.jpg",
+        "width": 2400
+      },
+      {
+        "height": 2320,
+        "media_key": "3_2128193937978372097",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYjdHGZXMAE6NHw.jpg",
+        "width": 2400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2128194043318284642",
+        "created_at": "2026-12-04T05:23:09.000Z",
+        "display_text_range": [
+          17,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T06:23:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128721750590734388"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2037909112055300096",
+              "start": 0,
+              "username": "QueerLawWatchCN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128721750590734388",
+        "in_reply_to_user_id": "2037909112055300096",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128194043318284642",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QueerLawWatchCN 有用吗，在中国，永远是“条文是条文，执行是执行”，条文越模糊越没有效力"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128193937949007872",
+            "3_2128193937948958721",
+            "3_2128193938016092160",
+            "3_2128193937970012161",
+            "3_2128193937978372097"
+          ]
+        },
+        "author_id": "2037909112055300096",
+        "conversation_id": "2128194043318284642",
+        "created_at": "2026-12-02T18:26:14.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T19:26:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128194043318284642"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J5SGeEmlZr",
+              "end": 53,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2128194043318284642/photo/1",
+              "media_key": "3_2128193937949007872",
+              "start": 30,
+              "url": "https://t.co/J5SGeEmlZr"
+            },
+            {
+              "display_url": "pic.x.com/J5SGeEmlZr",
+              "end": 53,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2128194043318284642/photo/2",
+              "media_key": "3_2128193937948958721",
+              "start": 30,
+              "url": "https://t.co/J5SGeEmlZr"
+            },
+            {
+              "display_url": "pic.x.com/J5SGeEmlZr",
+              "end": 53,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2128194043318284642/photo/3",
+              "media_key": "3_2128193938016092160",
+              "start": 30,
+              "url": "https://t.co/J5SGeEmlZr"
+            },
+            {
+              "display_url": "pic.x.com/J5SGeEmlZr",
+              "end": 53,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2128194043318284642/photo/4",
+              "media_key": "3_2128193937970012161",
+              "start": 30,
+              "url": "https://t.co/J5SGeEmlZr"
+            },
+            {
+              "display_url": "pic.x.com/J5SGeEmlZr",
+              "end": 53,
+              "expanded_url": "https://x.com/QueerLawWatchCN/status/2128194043318284642/photo/5",
+              "media_key": "3_2128193937978372097",
+              "start": 30,
+              "url": "https://t.co/J5SGeEmlZr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128194043318284642",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128193937949007872"
+          },
+          {
+            "media_key": "3_2128193937948958721"
+          },
+          {
+            "media_key": "3_2128193938016092160"
+          },
+          {
+            "media_key": "3_2128193937970012161"
+          },
+          {
+            "media_key": "3_2128193937978372097"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "rs.yiigle.com/cmaid/1705963",
+                "end": 275,
+                "expanded_url": "https://rs.yiigle.com/cmaid/1705963",
+                "start": 252,
+                "url": "https://t.co/5Pmd0xHqRx"
+              },
+              {
+                "display_url": "MtF.wiki",
+                "end": 368,
+                "expanded_url": "http://MtF.wiki",
+                "start": 345,
+                "url": "https://t.co/Fr74ZAhbFm"
+              },
+              {
+                "display_url": "mtf.wiki/zh-cn/docs/hrt…",
+                "end": 392,
+                "expanded_url": "https://mtf.wiki/zh-cn/docs/hrt/overview/",
+                "start": 369,
+                "url": "https://t.co/1EKCokwRkr"
+              },
+              {
+                "display_url": "mtf.wiki/zh-cn/docs/psy…",
+                "end": 416,
+                "expanded_url": "https://mtf.wiki/zh-cn/docs/psyco/overview/",
+                "start": 393,
+                "url": "https://t.co/uZ3jJtn6F1"
+              }
+            ]
+          },
+          "text": "中国医师协会学组发布成人性别肯定激素治疗指南🇨🇳🏳️‍⚧️\n\n2026年11月24日，中国医师协会内分泌代谢科医师分会性腺学组在《中华医学杂志》发表《成人性别肯定激素治疗指南（2026版）》，提出20条推荐意见，适用于成年性发育障碍患者和有治疗诉求的性别不一致成人。指南写明“不具备强制性”，仅供医护人员参考。\n\n此前国家层面的文件没有写明成人激素治疗的条件。指南与2022年专家共识、各地门诊做法相比，在亲属、心理治疗、合并精神疾病、超适应证用药、激素目标值五项上的对照见图。\n\n参考来源：\n指南全文 https://t.co/5Pmd0xHqRx\n《中国易性症多学科诊疗专家共识》，《临床精神医学杂志》2022年第32卷增刊\n潘柏林等《走出性别困境》，上海科学技术文献出版社，2023\nhttps://t.co/Fr74ZAhbFm https://t.co/1EKCokwRkr\nhttps://t.co/uZ3jJtn6F1"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 84,
+          "impression_count": 12946,
+          "like_count": 217,
+          "quote_count": 5,
+          "reply_count": 7,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "中国医师协会学组发布成人性别肯定激素治疗指南🇨🇳🏳️‍⚧️ https://t.co/J5SGeEmlZr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "死后",
+        "most_recent_tweet_id": "2128721750590734388",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1608,
+          "following_count": 2065,
+          "like_count": 25883,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4192
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:08:39.000Z",
+        "description": "这里是阿冬。\n联系/投稿请私信或邮箱📮queerlawwatchcn@gmail.com\n关注全球LGBTQ运动经验和法律实践🏳️‍🌈🏳️‍⚧️，为关注中国的LGBTQ行动者提供他山之石。\ntracking queer law & policy globally | personal",
+        "id": "2037909112055300096",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128489494877991094",
+        "name": "阿冬的酷儿法律观察",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037909112055300096/1774712007",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047360437906182144/TuWas3GX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3699,
+          "following_count": 1520,
+          "like_count": 2155,
+          "listed_count": 10,
+          "media_count": 69,
+          "tweet_count": 570
+        },
+        "url": "",
+        "username": "QueerLawWatchCN",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

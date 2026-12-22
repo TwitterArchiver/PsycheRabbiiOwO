@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2127311038983163944",
+    "created_at": "2026-11-30T07:57:29.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T08:57:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127311038983163944"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2109523787972739072",
+          "start": 3,
+          "username": "MeteorAlan2"
+        },
+        {
+          "end": 29,
+          "id": "1909175894381604864",
+          "start": 17,
+          "username": "tozyng11426"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127311038983163944",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126913605354590557",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MeteorAlan2: @tozyng11426 因为国内压力太大了，根本没有空间承受别人的感受；而且自杀者本身就很脆弱，有些人就通过攻击他人发泄情绪，自杀者就成为了一个很好的对象"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2127311038983163944",
+        "created_at": "2026-11-30T07:57:29.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:57:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127311038983163944"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2109523787972739072",
+              "start": 3,
+              "username": "MeteorAlan2"
+            },
+            {
+              "end": 29,
+              "id": "1909175894381604864",
+              "start": 17,
+              "username": "tozyng11426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127311038983163944",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126913605354590557",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MeteorAlan2: @tozyng11426 因为国内压力太大了，根本没有空间承受别人的感受；而且自杀者本身就很脆弱，有些人就通过攻击他人发泄情绪，自杀者就成为了一个很好的对象"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2109523787972739072",
+        "conversation_id": "2126738297376616562",
+        "created_at": "2026-11-29T05:38:14.000Z",
+        "display_text_range": [
+          13,
+          78
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T06:38:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126913605354590557"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1909175894381604864",
+              "start": 0,
+              "username": "tozyng11426"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126913605354590557",
+        "in_reply_to_user_id": "1909175894381604864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 22801,
+          "like_count": 335,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126738297376616562",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tozyng11426 因为国内压力太大了，根本没有空间承受别人的感受；而且自杀者本身就很脆弱，有些人就通过攻击他人发泄情绪，自杀者就成为了一个很好的对象"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2127311038983163944",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1592,
+          "following_count": 2039,
+          "like_count": 25611,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4145
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-12T05:58:23.000Z",
+        "description": "成分复杂：见证人、二刺螈、学生\n实事求是，有理有据\n不偏袒任何人，习惯以经济学角度看待问题\n批评&有意见可以礼貌讨论🤗，骂人的屏蔽😡👊\n联系方式置顶",
+        "id": "2109523787972739072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127184136486199506",
+        "name": "Meteor Alan",
+        "pinned_tweet_id": "2125651781099373026",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109523787972739072/1794868367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109524141565263872/7M4V7i-W_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40,
+          "following_count": 932,
+          "like_count": 5487,
+          "listed_count": 2,
+          "media_count": 17,
+          "tweet_count": 336
+        },
+        "url": "",
+        "username": "MeteorAlan2",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-07T09:27:21.000Z",
+        "description": "10🍥|无证含糖，hrt2026.1.21|双向+重抑|欢迎来找我贴贴|现居天津|割手|INFP|想当个女孩子|暂不圆角|无政治立场|努力rle中|鞋37）不要再问了）\n有任何心理问题什么哒都可以找我哦，跟我聊聊天之类哒，欢迎打扰喔",
+        "id": "1909175894381604864",
+        "is_identity_verified": false,
+        "location": "Chiyoda-ku, Tokyo",
+        "most_recent_tweet_id": "2127297315304300655",
+        "name": "桃沢桜🍥‌",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1909175894381604864/1744018514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114301425203482624/drxoqdEp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110,
+          "following_count": 44,
+          "like_count": 88,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 93
+        },
+        "url": "",
+        "username": "tozyng11426",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

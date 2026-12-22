@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2122902346158280974",
+    "created_at": "2026-11-18T03:58:55.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T04:58:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122902346158280974"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2068390546192879617",
+          "start": 3,
+          "username": "TranquilityQAQ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122902346158280974",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 84
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122647331736785205",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @TranquilityQAQ: 那些小学女教师大概率是中国大多数孩子人生中第一个霸凌者"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2122902346158280974",
+        "created_at": "2026-11-18T03:58:55.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T04:58:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122902346158280974"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2068390546192879617",
+              "start": 3,
+              "username": "TranquilityQAQ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122902346158280974",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 84
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122647331736785205",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @TranquilityQAQ: 那些小学女教师大概率是中国大多数孩子人生中第一个霸凌者"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2068390546192879617",
+        "conversation_id": "2122647331736785205",
+        "created_at": "2026-11-17T11:05:35.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T12:05:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122647331736785205"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122647331736785205",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 90,
+          "impression_count": 61446,
+          "like_count": 2465,
+          "quote_count": 20,
+          "reply_count": 153,
+          "retweet_count": 84
+        },
+        "reply_settings": "everyone",
+        "text": "那些小学女教师大概率是中国大多数孩子人生中第一个霸凌者"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/碎碎念就是疯了/你喜欢我=我喜欢你/在流浪\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 55,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 32,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2122902346158280974",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1564,
+          "following_count": 1940,
+          "like_count": 24579,
+          "listed_count": 1,
+          "media_count": 469,
+          "tweet_count": 4001
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-20T17:49:46.000Z",
+        "description": "以前是“欢迎理性友好平等交流(｡•̀ᴗ-)ok😸”\n原则上会这样，但是现在见了太多傻逼以后不想再这样了……该骂就骂回去\n润学|薄肌l英语|复利",
+        "id": "2068390546192879617",
+        "is_identity_verified": true,
+        "location": "巨婴国",
+        "most_recent_tweet_id": "2122829834787475575",
+        "name": "森屿",
+        "pinned_tweet_id": "2119292821773643916",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2068390546192879617/1791220859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103188144908816384/Wcq_Y4X6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5774,
+          "following_count": 4685,
+          "like_count": 6685,
+          "listed_count": 0,
+          "media_count": 294,
+          "tweet_count": 5428
+        },
+        "url": "",
+        "username": "TranquilityQAQ",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

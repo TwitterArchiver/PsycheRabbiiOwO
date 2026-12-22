@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2128366111968362955",
+    "created_at": "2026-12-03T05:49:58.000Z",
+    "display_text_range": [
+      0,
+      59
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T06:49:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128366111968362955"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2101682983103299584",
+          "start": 3,
+          "username": "ggerxiaojie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128366111968362955",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128147489425609207",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ggerxiaojie: 跨男床头的纸团是冲出来的\n\n跨女床头的纸团是哭出来的\n\n在这一点上你们pass的一批"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2128366111968362955",
+        "created_at": "2026-12-03T05:49:58.000Z",
+        "display_text_range": [
+          0,
+          59
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T06:49:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128366111968362955"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2101682983103299584",
+              "start": 3,
+              "username": "ggerxiaojie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128366111968362955",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128147489425609207",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ggerxiaojie: 跨男床头的纸团是冲出来的\n\n跨女床头的纸团是哭出来的\n\n在这一点上你们pass的一批"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101682983103299584",
+        "conversation_id": "2128147489425609207",
+        "created_at": "2026-12-02T15:21:15.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T16:20:46.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128147369669840974",
+          "2128147489425609207"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128147489425609207",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 5674,
+          "like_count": 87,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "跨男床头的纸团是冲出来的\n\n跨女床头的纸团是哭出来的\n\n在这一点上你们pass的一批"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你/一具尸体\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 48,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 25,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2128366111968362955",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2126408558778744922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1600,
+          "following_count": 2060,
+          "like_count": 25802,
+          "listed_count": 1,
+          "media_count": 479,
+          "tweet_count": 4179
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T14:41:37.000Z",
+        "description": "MtX纯药娘攻|西格玛药娘|hrt23.01.07",
+        "id": "2101682983103299584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128301319610060851",
+        "name": "乖乖哒二小姐🍥(蓝v互关)",
+        "pinned_tweet_id": "2101686624883183907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101682983103299584/1789915367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107048200649785344/mzuuwh64_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 647,
+          "following_count": 268,
+          "like_count": 1010,
+          "listed_count": 0,
+          "media_count": 98,
+          "tweet_count": 234
+        },
+        "url": "",
+        "username": "ggerxiaojie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

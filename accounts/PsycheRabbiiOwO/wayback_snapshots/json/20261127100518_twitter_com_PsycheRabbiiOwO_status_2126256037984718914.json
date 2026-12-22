@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1768935696646238208",
+    "conversation_id": "2126256037984718914",
+    "created_at": "2026-11-27T10:05:18.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T11:05:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126256037984718914"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1393065220323647494",
+          "start": 3,
+          "username": "dangshuang"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126256037984718914",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126243123047407977",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @dangshuang: 这个互联网有两种人，一种是把网络和所谓的“圈子”当成自己的家来看，觉得互联网是自己的基本全部，这种人都很可怜，很容易被影响。另一种就是把整个互联网当成galagame玩的，在大家的眼里肯定这种人是非常恶毒了，但是这种人大多数是乐在其中的，当然ga…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768935696646238208",
+        "conversation_id": "2126256037984718914",
+        "created_at": "2026-11-27T10:05:18.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T11:05:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126256037984718914"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1393065220323647494",
+              "start": 3,
+              "username": "dangshuang"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126256037984718914",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126243123047407977",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @dangshuang: 这个互联网有两种人，一种是把网络和所谓的“圈子”当成自己的家来看，觉得互联网是自己的基本全部，这种人都很可怜，很容易被影响。另一种就是把整个互联网当成galagame玩的，在大家的眼里肯定这种人是非常恶毒了，但是这种人大多数是乐在其中的，当然ga…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1393065220323647494",
+        "conversation_id": "2126243123047407977",
+        "created_at": "2026-11-27T09:13:58.000Z",
+        "display_text_range": [
+          0,
+          149
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:13:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126243123047407977"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/MinakoOikawa/s…",
+              "end": 173,
+              "expanded_url": "https://twitter.com/MinakoOikawa/status/2125844371644039173",
+              "start": 150,
+              "url": "https://t.co/3Xw8iaU9s1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126243123047407977",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "这个互联网有两种人，一种是把网络和所谓的“圈子”当成自己的家来看，觉得互联网是自己的基本全部，这种人都很可怜，很容易被影响。另一种就是把整个互联网当成galagame玩的，在大家的眼里肯定这种人是非常恶毒了，但是这种人大多数是乐在其中的，当然galagame也是很好玩就对了，有什么恶人善人的，不扯上大钱怎么玩都不算恶人。\n当然前一种人肯定会变成后面那种人的玩物。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 216,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125844371644039173",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个互联网有两种人，一种是把网络和所谓的“圈子”当成自己的家来看，觉得互联网是自己的基本全部，这种人都很可怜，很容易被影响。另一种就是把整个互联网当成galagame玩的，在大家的眼里肯定这种人是非常恶毒了，但是这种人大多数是乐在其中的，当然galagame也是很好玩就对了，有什么恶人善人的，不扯 https://t.co/3Xw8iaU9s1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T09:42:03.000Z",
+        "description": "🍥推推空间/你喜欢我=我喜欢你\n提问箱：https://t.co/EvAZCy4Miy",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/psycherabbii1",
+                "end": 43,
+                "expanded_url": "http://ngl.link/psycherabbii1",
+                "start": 20,
+                "url": "https://t.co/EvAZCy4Miy"
+              }
+            ]
+          }
+        },
+        "id": "1768935696646238208",
+        "is_identity_verified": false,
+        "location": "People's Dictatorship of China",
+        "most_recent_tweet_id": "2126256037984718914",
+        "name": "🤯凌月月🤯🙂🙂🙂",
+        "pinned_tweet_id": "2109613273704530250",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768935696646238208/1771968133",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2039739001217892352/AZWmDcG-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1575,
+          "following_count": 2014,
+          "like_count": 25077,
+          "listed_count": 1,
+          "media_count": 477,
+          "tweet_count": 4083
+        },
+        "url": "",
+        "username": "PsycheRabbiiOwO",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-05-14T04:46:55.000Z",
+        "description": "Life is so wonderful…/只精通4g63和2jz其他发动机别问我我不知道\n头像为Blotter on Rodeo #131\nhttps://t.co/Qa4sAkrdPF",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "opensea.io/item/base/0x12…",
+                "end": 94,
+                "expanded_url": "http://opensea.io/item/base/0x12d74e182690c03499e6b5e7964a3c215510a565/131",
+                "start": 71,
+                "url": "https://t.co/Qa4sAkrdPF"
+              }
+            ]
+          }
+        },
+        "id": "1393065220323647494",
+        "is_identity_verified": false,
+        "location": "Kuala Lumpur",
+        "most_recent_tweet_id": "2126248211807637528",
+        "name": "霜",
+        "pinned_tweet_id": "1864318595834237066",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1393065220323647494/1661589176",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098025840437329920/FOV1wFw9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1538,
+          "following_count": 670,
+          "like_count": 8465,
+          "listed_count": 6,
+          "media_count": 881,
+          "tweet_count": 7230
+        },
+        "url": "",
+        "username": "dangshuang",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
